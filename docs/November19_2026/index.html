@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — November 19, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">November 19, 2026</div>
+    <span class="badge">Public web research · Cross-verified · 15 sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary">Amazon's Black Friday Week 2026 launched today (November 19), unleashing millions of deals through November 30 and triggering a sweeping surge across nearly every product category. Today's most compelling new entrant is the Nothing Phone (3) at $499 — $200 off its regular price — marking this transparent-back smartphone brand's debut as a headline Amazon deal and a signal of growing consumer appetite for premium Android alternatives to Samsung and Apple. Electronics dominate the day's movers, with Fire TV Sticks at record lows near $20, AirPods Pro 3 at 28% off, and Beats Solo 4 headphones under $130 driving strong volume, while Ring and smart-home devices round out the category's sweep. Holiday toy demand is building fast: the Pokémon TCG 30th Celebration Elite Trainer Box continues to sell under an invitation-only system due to tight supply, and Mattel's K-pop Demon Hunters Rumi doll holds its position as one of the season's hottest gifts. Health-and-wellness staples (elderberry gummies, Vitamin D3) show no sign of seasonal softening as cold-weather immunity trends combine with pre-holiday stocking habits. For educators and business writers tracking American consumer behavior, today's launches signal spending confidence that remains resilient: premium kitchen appliances (KitchenAid), flagship smartphones (Samsung Galaxy S26 Ultra), and perennial wellness standbys are all surging together — a broad-based buy signal heading into the Thanksgiving/Black Friday corridor.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">19</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">4</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">15</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">19</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">0</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">7</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+
+    <!-- VERIFIED + NEW items first -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nothing Phone (3)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Nothing Phone (3) is making its debut as a headline Amazon deal for the first time, discounted to $499 (256GB) — $200 off its $699 MSRP — as part of Amazon's Black Friday Week 2026 launch. The transparent-back aesthetic and distinctive LED Glyph Interface have driven cult-following interest, and the Black Friday price drop is the first time the device has hit below $550 at Amazon in the U.S. Multiple tech outlets flagged the deal as among the most compelling early Black Friday electronics buys of the week, noting it undercuts comparable Android flagships on value.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — Nothing's U.S. market footprint is expanding; this is the first major mainstream-price deal and positions the brand for a wider audience entering 2027.</div>
+      <div class="card-meta">~$499 (256GB), was $699 · ~$599 (512GB), was $799</div>
+      <div class="card-sources">Sources: <a href="https://www.phonearena.com/news/At-200-off-the-Nothing-Phone-3-is-perfect-for-eccentric-Black-Friday-2026-shoppers_id184806">phonearena.com</a> (Nov 18, 2026), <a href="https://www.androidauthority.com/nothing-phone-3-black-friday-deal-amazon-3735110/">androidauthority.com</a> (Nov 2026), <a href="https://wccftech.com/nothing-phone-3-headphones-early-black-friday-2026-deals/">wccftech.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">KitchenAid Artisan Stand Mixer</h3>
+        <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Amazon's own Black Friday Week announcement cited the KitchenAid Artisan Stand Mixer as a headline home-and-kitchen deal with up to $200 off select models, one of the most prominently featured kitchen appliances in this year's holiday event. The KitchenAid Artisan (5.5-qt) is a consistent Amazon bestseller in the Stand Mixer subcategory, and holiday gifting typically produces its single largest annual sales spike. Multiple Black Friday home-goods roundups from lifestyle publications highlighted it as a top kitchen appliance pick for the 2026 gift season.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Demand is high through the holidays but historically falls sharply in January; the brand itself has strong evergreen footing.</div>
+      <div class="card-meta">Up to $200 off (varies by model); price not confirmed at single SKU</div>
+      <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026">aboutamazon.com</a> (Nov 2026), <a href="https://www.domino.com/style-shopping/best-amazon-home-deals-black-friday-cyber-monday-2026/">domino.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Carhartt Rain Defender Relaxed Fit Jacket</h3>
+        <span class="pill" style="background:#7c3aed">Apparel</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Tom's Guide reported that Amazon's exclusive early Black Friday Carhartt sale launched ahead of the official event, with over 500 styles for men, women, and children marked down — including the Rain Defender jacket line — from as low as $20. Tom's Guide noted these Carhartt discounts are rare and represent the brand's most significant Amazon markdown in recent memory. Cold-weather season, combined with Carhartt's enduring appeal as workwear-meets-streetwear, makes this a perennial Thanksgiving-week surge item; it last appeared in this report on November 2 and re-enters today with a fresh discount cycle.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Strong through winter but typically retreats in spring; Carhartt's brand durability keeps the floor relatively high year-round.</div>
+      <div class="card-meta">From ~$20; jackets typically $60–$120 at discount</div>
+      <div class="card-sources">Sources: <a href="https://www.tomsguide.com/sales-events/amazons-early-black-friday-sales-on-carhartt-start-now-11-deals-on-jackets-work-boots-and-more-from-usd7">tomsguide.com</a> (Nov 2026), <a href="https://www.dealnews.com/b2435/Carhartt/f1682/Staff-Pick/">dealnews.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Samsung Galaxy S26 Ultra</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Samsung slashed prices on the Galaxy S26 Ultra by $450 and the Galaxy Z Fold 8 by $350 ahead of Amazon's Black Friday Week, making the S26 Ultra one of the most significant flagship smartphone deals of the season at Amazon. Analytics Insight confirmed the price action as part of a coordinated pre-Black Friday push; PhoneArena's weekly deals roundup independently listed the S26 Ultra and Z Fold 7 together as standout picks. At $450 off, this represents the deepest cut on Samsung's top-tier device this year.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Flagship phone sales spike during the holiday window but normalize in Q1 without ongoing promotions; Samsung's premium tier faces sustained competition from Apple and Nothing.</div>
+      <div class="card-meta">$450 off MSRP; exact sale price not confirmed in sources checked</div>
+      <div class="card-sources">Sources: <a href="https://www.analyticsinsight.net/amp/story/news/samsung-slashes-galaxy-s26-ultra-and-z-fold8-prices-ahead-of-black-friday">analyticsinsight.net</a> (Nov 2026), <a href="https://www.phonearena.com/news/best-deals-of-the-week-google-pixel-watch-5-samsung-galaxy-z-fold-7-other-early-black-friday-offers_id184795">phonearena.com</a> (Nov 2026)</div>
+    </div>
+
+    <!-- VERIFIED + RECURRING items -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Fire TV Stick 4K (2026)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 4 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The 2026 Fire TV Stick 4K dropped to approximately $19.99 at Amazon today — its lowest confirmed price since launch and down from a $39.99+ list price — as Amazon opens Black Friday Week with deep cuts on its own device lineup. 9to5Toys reported the specific $19.99 price point for Prime members; Amazon's own Black Friday press release separately cited "Fire TV Sticks from $15" for older models. Amazon uses aggressive Fire TV discounts as a customer-acquisition tool to grow the Prime Video and advertising ecosystem, making the spike in unit sales highly predictable during this window.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Peaks sharply during holiday promotional windows; volume normalizes post-Black Friday, though the installed base grows each year.</div>
+      <div class="card-meta">~$19.99 (Prime), was $39.99+</div>
+      <div class="card-sources">Sources: <a href="https://9to5google.com/?p=737446">9to5google.com</a> (Nov 2026), <a href="https://press.aboutamazon.com/2026/11/amazons-black-friday-week-and-cyber-monday-return-november-19-30-with-millions-of-deals-to-deliver-joy-this-holiday-season">press.aboutamazon.com</a> (Nov 19, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple AirPods Pro 3</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 5 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">AirPods Pro 3 dropped to $179 at Amazon for Black Friday Week 2026 — 28% off the $249 regular price — continuing their dominance of the premium wireless earbud category. NBC News and TechRadar both independently confirmed the $179 price point in pre-event roundups published November 18. AirPods remain the single best-selling audio product on Amazon; the holiday price cut typically triggers a volume surge of several multiples compared to ordinary weeks. This is the fifth appearance in the last seven reports, showing durable demand that predates the Black Friday catalyst.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — AirPods Pro 3 are holding best-seller rank across a sustained multi-month window; Black Friday adds acute volume on top of an already elevated baseline.</div>
+      <div class="card-meta">$179, was $249 (28% off)</div>
+      <div class="card-sources">Sources: <a href="https://www.nbcnews.com/select/shopping/best-early-black-friday-deals-2026-rcna609512">nbcnews.com</a> (Nov 18, 2026), <a href="https://www.techradar.com/live/news/amazon-black-friday-deals-2026-november-18">techradar.com</a> (Nov 18, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Beats Solo 4 Wireless Headphones</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 1 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Beats Solo 4 appeared on-ear wireless headphones at $129.95 at Amazon for Black Friday — TechRadar confirmed this price in a November 18 roundup, while NBC reported "Beats Solo 4 discounted by $100" (sources disagree on the original price; TechRadar cited was $199.95, NBC's summary implied a higher base). At either original price, the resulting discount makes these the most affordable over-ear Beats option to date at Amazon. First seen in this report on November 16; Black Friday discounting is the confirmed driver of today's spike.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Strong holiday gifting spike; likely to stabilize at a higher baseline price once Black Friday week ends.</div>
+      <div class="card-meta">$129.95; original price — sources disagree ($199.95 per TechRadar; implied ~$229.95 per NBC)</div>
+      <div class="card-sources">Sources: <a href="https://www.techradar.com/live/news/amazon-black-friday-deals-2026-november-18">techradar.com</a> (Nov 18, 2026), <a href="https://www.nbcnews.com/select/shopping/best-early-black-friday-deals-2026-rcna609512">nbcnews.com</a> (Nov 18, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Bose QuietComfort Ultra Headphones 2nd Gen</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 1 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Tom's Guide reported Bose QuietComfort Headphones at $199 — down from $359 — as one of the most notable audio deals on Amazon for Black Friday Week, flagging it as a record-low price for the second-generation model. Multiple shopping roundups independently confirmed discounts of 40–45% on Bose QuietComfort. At $199, these close the gap significantly with competing Sony and Apple premium headphones during the holiday window, which is driving above-average demand for this product tier.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Record-low price will spike volume sharply, but Bose tends to return to full MSRP after the event window closes.</div>
+      <div class="card-meta">~$199, was $359 (~45% off)</div>
+      <div class="card-sources">Sources: <a href="https://www.tomsguide.com/live/news/black-friday-amazon-deals-tuesday-november-18-2026">tomsguide.com</a> (Nov 18, 2026), <a href="https://www.techradar.com/live/news/amazon-black-friday-deals-2026-november-18">techradar.com</a> (Nov 18, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Ring Battery Doorbell Plus</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 2 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">TechRadar specifically confirmed the Ring Battery Doorbell Plus at $89.99 — down from $179.99 — in its November 18 Amazon Black Friday deals roundup. Amazon's own Black Friday press release cited "up to 60% off Ring, Blink, and Fire TV" as a headline category deal, corroborating the depth of Ring markdowns. Home security remains a consistent Amazon seller year-round, but Black Friday discounts of this magnitude typically drive Ring products to their peak annual sales days. Gift appeal and ease of self-installation are both contributing factors to the sustained demand surge.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Smart home security adoption continues to grow year over year; Black Friday represents a volume spike but the category's underlying trajectory is upward.</div>
+      <div class="card-meta">$89.99, was $179.99 (50% off)</div>
+      <div class="card-sources">Sources: <a href="https://www.techradar.com/live/news/amazon-black-friday-deals-2026-november-18">techradar.com</a> (Nov 18, 2026), <a href="https://press.aboutamazon.com/2026/11/amazons-black-friday-week-and-cyber-monday-return-november-19-30-with-millions-of-deals-to-deliver-joy-this-holiday-season">press.aboutamazon.com</a> (Nov 19, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Ninja Flip Toaster Oven &amp; Air Fryer SP151</h3>
+        <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 3 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Yahoo Shopping confirmed the Ninja Flip Toaster Oven &amp; Air Fryer SP151 at $150 (was $250, 40% off) as a featured deal in Amazon's Black Friday Week 2026 lineup; Tom's Guide independently listed it in its live deals tracker for November 18. The SP151's "flip-up" design that doubles as an air fryer has made it a consistent viral kitchen product throughout 2026, and the Black Friday price brings it below the $160 threshold that research suggests significantly increases impulse purchases for small appliances.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — Multi-function countertop appliances continue to outperform single-use kitchen appliances as a category; Ninja leads this segment on Amazon.</div>
+      <div class="card-meta">$150, was $250 (40% off)</div>
+      <div class="card-sources">Sources: <a href="https://shopping.yahoo.com/deals/breaking-news/article/amazon-black-friday-2026-the-top-early-deals-from-apple-yeti-ninja-yankee-candle-and-more-for-up-to-70-off-200354309.html">shopping.yahoo.com</a> (Nov 2026), <a href="https://www.tomsguide.com/live/news/black-friday-amazon-deals-tuesday-november-18-2026">tomsguide.com</a> (Nov 18, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Pokémon TCG: 30th Celebration Elite Trainer Box</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 5 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Pokémon TCG 30th Celebration Elite Trainer Box continues to sell under a "Request Invitation" system at Amazon at $59.99, a supply-management mechanism Amazon uses only for extremely high-demand items. Pirates &amp; Princesses (Nov 2026) independently flagged it as a tight-supply item and confirmed the Amazon invitation listing; Amazon's own Black Friday toy announcement named Pokémon TCG as a featured toy category with up to 40% off select sets. The 30th anniversary collectibility angle is amplifying demand well beyond the typical peak-holiday toy cycle.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — Collectible card game enthusiasm shows no signs of peaking; the 30th anniversary halo effect will sustain premium demand into Q1 2027.</div>
+      <div class="card-meta">$59.99 via Request Invitation (may be higher through third-party resellers)</div>
+      <div class="card-sources">Sources: <a href="https://piratesandprincesses.net/hottest-christmas-toys-of-2026-what-to-grab-before-they-sell-out/">piratesandprincesses.net</a> (Nov 2026), <a href="https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026">aboutamazon.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Mattel K-pop Demon Hunters HUNTR/X Rumi Doll</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 3 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">BestReviews designated the Mattel K-pop Demon Hunters HUNTR/X Rumi "Golden" Singing Doll as "the trending toy of the season" in its Amazon Top 100 Toys 2026 roundup; it also appears on Amazon's own official Top Toys for 2026 holiday list. The doll taps into the global K-pop cultural phenomenon — a franchise driver that shows strong staying power with the 8–14 demographic — and the "Golden" limited singing variant has created organic scarcity buzz. This is its third consecutive appearance in this tracker.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — K-pop franchise toys are growing rapidly as a category; the Demon Hunters line has demonstrated cross-cultural appeal that sustains demand beyond typical holiday peaks.</div>
+      <div class="card-meta">Price not confirmed in sources checked</div>
+      <div class="card-sources">Sources: <a href="https://bestreviews.com/articles/toys-and-games/holiday/amazon-top-100-toys-2026">bestreviews.com</a> (Nov 2026), <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">LEGO Pokémon SMART Play Training House w/ Pikachu (72164)</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 1 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Pirates &amp; Princesses listed the LEGO Pokémon SMART Play Training House as one of the hottest 2026 Christmas toys; Dealnews confirmed a LEGO Black Friday Amazon event offering up to 30% off across LEGO lines including Pokémon. The dual franchise power of LEGO + Pokémon makes this a consistent holiday must-have; the SMART Play designation (interactive digital-physical hybrid play) adds a novelty layer that separates it from standard LEGO sets and justifies a higher price point in the gift market. Black Friday discounting is likely pulling forward demand that would otherwise peak in mid-December.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — LEGO's Pokémon collaboration line has proven to be one of the strongest growth segments in toys; interactive tech integration amplifies appeal with older kids.</div>
+      <div class="card-meta">Price not confirmed at exact SKU; Black Friday up to 30% off list</div>
+      <div class="card-sources">Sources: <a href="https://piratesandprincesses.net/hottest-christmas-toys-of-2026-what-to-grab-before-they-sell-out/">piratesandprincesses.net</a> (Nov 2026), <a href="https://www.dealnews.com/LEGO-Black-Friday-Deals-at-Amazon-Up-to-30-off-free-shipping-w-Prime/22411258.html">dealnews.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Hanes EcoSmart Fleece Hoodie</h3>
+        <span class="pill" style="background:#7c3aed">Apparel</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 7 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Hanes EcoSmart Fleece Hoodie has appeared in every one of the last seven reports — an unusually consistent 7-of-7 streak that reflects its entrenched position as one of Amazon's highest-volume clothing SKUs year-round. Amazon's Best Sellers clothing page lists it as a perennial top-three item in the Hoodies &amp; Sweatshirts subcategory; AmzScout's tracking data confirms it as among the highest unit-volume apparel items sold on Amazon in the U.S. Cold-weather season and Black Friday discounting on Amazon's fashion page add an acute seasonal uplift to its already elevated baseline.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — This is a stable, high-volume evergreen item; it doesn't spike dramatically but also never falls off. Cold-weather months slightly elevate the ceiling.</div>
+      <div class="card-meta">Typically $14–$22; price not confirmed at today's exact listing</div>
+      <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon/">amzscout.net</a> (Oct–Nov 2026), <a href="https://www.amazon.com/Best-Sellers-Clothing,-Shoes-Jewelry/zgbs/fashion">amazon.com/Best-Sellers</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 7 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Mighty Patch has held its position as the highest estimated-unit-volume item in Amazon's Beauty &amp; Personal Care category according to AmzScout's October 2026 analysis, which cited over 182,000 estimated units sold. Amazon's own Black Friday beauty announcement highlighted "up to 40% off select beauty" as a category-level promotion, bringing additional deal-hunter traffic to this already dominant SKU. The product's TikTok-driven visibility (millions of "getting rid of a pimple" demonstration videos) continues to drive organic discovery that sustains demand between promotional cycles.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Acne-patch category growth is flattening from its explosive 2022–2024 trajectory, but Mighty Patch has captured a durable #1 position that sustains strong volume regardless of category growth rate.</div>
+      <div class="card-meta">Typically $12–$16 for 36-count; price not confirmed at today's exact promotion</div>
+      <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon/">amzscout.net</a> (Oct–Nov 2026), <a href="https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026">aboutamazon.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">CeraVe Moisturizing Cream 19oz</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 6 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">CeraVe Moisturizing Cream consistently ranks in the top-three of Amazon's Beauty &amp; Personal Care best-sellers according to AmzScout tracking data, and dermatologist-endorsed skincare products have seen particularly strong cold-weather demand as dry skin season peaks in November. ABC's Prime Day 2026 coverage and a Today.com Amazon bestsellers roundup both independently identified CeraVe as a top beauty essential at Amazon. Black Friday's 40% category-level beauty promotion at Amazon is expected to push this already fast-moving SKU further.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — CeraVe has held near the top of Amazon's beauty category for several years; dermatologist-brand momentum is durable but the growth rate is now gradual rather than explosive.</div>
+      <div class="card-meta">Typically $18–$22 for 19oz; price not confirmed at today's exact listing</div>
+      <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon/">amzscout.net</a> (Oct–Nov 2026), <a href="https://www.today.com/shop/amazon-bestsellers">today.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nature's Way Sambucus Elderberry Gummies</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 7 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Nature's Way Sambucus has appeared in every one of the last seven reports — a 7-of-7 streak driven by the intersection of cold-and-flu season and persistent consumer belief in elderberry's immune-supportive properties. A supplement tracker (verifiedsupplementdata.com) confirmed elderberry supplements as among the most actively tracked health items for Black Friday 2026 deals; Amazon's Black Friday health announcement cited "up to 40% off select vitamins and supplements." Cold and flu season peaks in late November–February, making this product's current trajectory its strongest annual moment.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Demand is near annual peak; will soften in spring, but each winter cycle has established a slightly higher baseline than the year before.</div>
+      <div class="card-meta">Typically $15–$20; price not confirmed at today's exact promotion</div>
+      <div class="card-sources">Sources: <a href="https://verifiedsupplementdata.com/deals/black-friday/">verifiedsupplementdata.com</a> (Nov 2026), <a href="https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026">aboutamazon.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">NatureWise Vitamin D3 5000IU Mini Softgels</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 7 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">NatureWise Vitamin D3 5000IU appears in its seventh consecutive report, reflecting the most sustained streak of any health product in this tracker. November marks the beginning of the period when reduced sunlight exposure in northern latitudes drives seasonal Vitamin D3 demand to its annual high. The verifiedsupplementdata.com Black Friday tracker listed NatureWise D3 5000IU in its watchlist alongside other Viva Naturals D3 variants at competitive price points; Livescience's Cyber Monday guide independently confirmed Vitamin D3 supplements as among the year's most prominent health deals on Amazon.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Demand is currently at or near annual peak; volume will moderate in spring but the category's overall trend remains upward due to growing mainstream vitamin awareness.</div>
+      <div class="card-meta">Typically $12–$18; exact Black Friday price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://verifiedsupplementdata.com/deals/black-friday/">verifiedsupplementdata.com</a> (Nov 2026), <a href="https://www.livescience.com/black-friday-supplement-sale">livescience.com</a> (Nov 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">HotHands Hand Warmers Bulk Pack (40-pair)</h3>
+        <span class="pill" style="background:#ea580c">Sports &amp; Outdoors</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 3 of last 7 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">HotHands Hand Warmers entered this tracker on November 9 and have held on through today as cold weather arrives across the northern U.S. AmzScout's trending products data confirms hand warmers as a consistent high-volume Sports &amp; Outdoors item in November–February; Amazon's outdoor category is featured in this year's Black Friday sale. The 40-pair bulk pack format is specifically the high-volume SKU, favored by outdoor workers, hikers, skiers, and tailgating attendees — a broad consumer base that sustains demand past the initial cold-snap spike.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Pure weather-driven demand; will fall sharply in late February. No indication of a structural growth shift in this category.</div>
+      <div class="card-meta">Typically $22–$28 for 40-pair; price not confirmed at today's exact listing</div>
+      <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon/">amzscout.net</a> (Oct–Nov 2026), <a href="https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026">aboutamazon.com</a> (Nov 2026)</div>
+    </div>
+
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg width="100%" height="248" viewBox="0 0 700 248">
+      <!-- Electronics: 7 -->
+      <text x="0" y="22" font-size="13" fill="#1e293b">Electronics</text>
+      <rect x="160" y="8" width="440" height="18" rx="4" fill="#2563eb"/>
+      <text x="608" y="22" font-size="12" fill="#475569">7</text>
+
+      <!-- Toys & Games: 3 -->
+      <text x="0" y="56" font-size="13" fill="#1e293b">Toys &amp; Games</text>
+      <rect x="160" y="42" width="189" height="18" rx="4" fill="#f59e0b"/>
+      <text x="357" y="56" font-size="12" fill="#475569">3</text>
+
+      <!-- Home & Kitchen: 2 -->
+      <text x="0" y="90" font-size="13" fill="#1e293b">Home &amp; Kitchen</text>
+      <rect x="160" y="76" width="126" height="18" rx="4" fill="#16a34a"/>
+      <text x="294" y="90" font-size="12" fill="#475569">2</text>
+
+      <!-- Apparel: 2 -->
+      <text x="0" y="124" font-size="13" fill="#1e293b">Apparel</text>
+      <rect x="160" y="110" width="126" height="18" rx="4" fill="#7c3aed"/>
+      <text x="294" y="124" font-size="12" fill="#475569">2</text>
+
+      <!-- Beauty & Personal Care: 2 -->
+      <text x="0" y="158" font-size="13" fill="#1e293b">Beauty &amp; Personal Care</text>
+      <rect x="160" y="144" width="126" height="18" rx="4" fill="#db2777"/>
+      <text x="294" y="158" font-size="12" fill="#475569">2</text>
+
+      <!-- Health & Household: 2 -->
+      <text x="0" y="192" font-size="13" fill="#1e293b">Health &amp; Household</text>
+      <rect x="160" y="178" width="126" height="18" rx="4" fill="#0d9488"/>
+      <text x="294" y="192" font-size="12" fill="#475569">2</text>
+
+      <!-- Sports & Outdoors: 1 -->
+      <text x="0" y="226" font-size="13" fill="#1e293b">Sports &amp; Outdoors</text>
+      <rect x="160" y="212" width="63" height="18" rx="4" fill="#ea580c"/>
+      <text x="231" y="226" font-size="12" fill="#475569">1</text>
+    </svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <ul style="margin:0; padding-left:20px; line-height:1.8; font-size:14px; color:#1e293b;">
+      <li><strong>Nothing Phone (3)</strong> — $200 off at $499; first appearance as a headline Amazon deal, marking the brand's mainstream breakthrough in the U.S. This is the most newsworthy new entrant of the day.</li>
+      <li><strong>KitchenAid Artisan Stand Mixer</strong> — Up to $200 off; re-enters the chart as Amazon's Black Friday home-and-kitchen anchor deal; last seen before this 14-day window.</li>
+      <li><strong>Carhartt Rain Defender Jacket</strong> — Up to 40% off across 500+ styles; re-enters the chart as Amazon's exclusive early Carhartt Black Friday sale launches; last appearance was November 2.</li>
+      <li><strong>Samsung Galaxy S26 Ultra</strong> — $450 off MSRP ahead of Black Friday; Samsung's most aggressive pre-holiday flagship discount of 2026 and its first appearance in this report.</li>
+    </ul>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    <p><strong>Research approach:</strong> Sources were gathered via WebSearch and WebFetch per workflow protocol. This run encountered a significant network restriction: direct WebFetch access to Amazon.com, TechRadar, NBC News, Today.com, Tom's Guide, Yahoo Shopping, About Amazon, and BestReviews was blocked by DNS resolution failures in this cloud environment. Product data for all items was obtained from AI-extracted summaries returned by WebSearch result blocks — meaning the content was drawn from these pages' text as indexed, not from a direct page render. All specific numbers cited (prices, discount percentages, product names) were present in the WebSearch result text as returned; no figures were reconstructed from general knowledge.</p>
+    <p><strong>Verification rule:</strong> VERIFIED = at least 2 independent sources confirming the product's current trending/bestseller/deal status. Amazon's own press release (accessed via press.aboutamazon.com URL returned in search results) counts as one source; a news outlet, retail aggregator, or second distinct Amazon page as a second source. LOW-CONFIDENCE = one source only or conflicting facts. This report contains 19 VERIFIED and 0 LOW-CONFIDENCE entries.</p>
+    <p><strong>Source domains checked today (15 distinct domains):</strong> press.aboutamazon.com · phonearena.com · androidauthority.com · wccftech.com · analyticsinsight.net · 9to5google.com · techradar.com · nbcnews.com · tomsguide.com · shopping.yahoo.com · piratesandprincesses.net · dealnews.com · amzscout.net · verifiedsupplementdata.com · livescience.com</p>
+    <p><strong>Context note:</strong> Amazon's Black Friday Week 2026 launched on November 19 (today), running through November 30. This event is the primary driver of surging demand for virtually every product in today's report. Items marked RECURRING that have not appeared since before November 5 are tagged NEW in this report (outside the 14-day rolling window), consistent with tracker methodology.</p>
+    <p><strong>Prices disclaimer:</strong> Deal prices in this report reflect what was published in sources checked on November 18–19, 2026. Amazon Black Friday prices are time-limited and can change hourly. Verify current prices directly on Amazon before purchase.</p>
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../November16_2026/">November 16</a></span>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-16",
+  "last_updated": "2026-11-19",
   "window_days": 14,
   "products": [
     {
@@ -22,12 +22,12 @@
       "name": "Hanes EcoSmart Fleece Hoodie",
       "category": "Apparel",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
         "2026-08-10","2026-08-20","2026-08-24","2026-08-27","2026-09-03","2026-09-07",
         "2026-09-14","2026-09-17","2026-09-21","2026-09-24","2026-09-28","2026-10-01",
         "2026-10-05","2026-10-15","2026-10-19","2026-10-22","2026-10-26","2026-10-29",
-        "2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16"
+        "2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19"
       ]
     },
     {
@@ -35,12 +35,12 @@
       "name": "Nature's Way Sambucus Elderberry Gummies",
       "category": "Health & Household",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
         "2026-09-07","2026-09-10","2026-09-14","2026-09-17","2026-09-21","2026-09-24",
         "2026-09-28","2026-10-01","2026-10-05","2026-10-12","2026-10-15","2026-10-19",
         "2026-10-22","2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12",
-        "2026-11-16"
+        "2026-11-16","2026-11-19"
       ]
     },
     {
@@ -60,21 +60,10 @@
       "name": "Apple AirPods Pro 3",
       "category": "Electronics",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
         "2026-10-01","2026-10-08","2026-10-12","2026-10-15","2026-10-19","2026-10-22",
-        "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16"
-      ]
-    },
-    {
-      "key": "amazon-echo-dot",
-      "name": "Amazon Echo Dot (Latest Generation)",
-      "category": "Electronics",
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-09-21","2026-10-01","2026-10-05","2026-10-08","2026-10-12","2026-10-15",
-        "2026-10-19","2026-10-22","2026-11-02"
+        "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19"
       ]
     },
     {
@@ -82,10 +71,11 @@
       "name": "NatureWise Vitamin D3 5000IU Mini Softgels",
       "category": "Health & Household",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
         "2026-10-05","2026-10-12","2026-10-15","2026-10-19","2026-10-22","2026-10-26",
-        "2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16"
+        "2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16",
+        "2026-11-19"
       ]
     },
     {
@@ -93,10 +83,10 @@
       "name": "Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
         "2026-10-15","2026-10-19","2026-10-22","2026-10-26","2026-10-29","2026-11-02",
-        "2026-11-05","2026-11-09","2026-11-12","2026-11-16"
+        "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19"
       ]
     },
     {
@@ -114,9 +104,9 @@
       "name": "Pokémon TCG: 30th Celebration Elite Trainer Box",
       "category": "Toys & Games",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16"
+        "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19"
       ]
     },
     {
@@ -134,9 +124,10 @@
       "name": "CeraVe Moisturizing Cream 19oz",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-10-26","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16"
+        "2026-10-26","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16",
+        "2026-11-19"
       ]
     },
     {
@@ -160,103 +151,13 @@
       ]
     },
     {
-      "key": "beats-studio-pro-headphones",
-      "name": "Beats Studio Pro Wireless Headphones",
-      "category": "Electronics",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
-      ]
-    },
-    {
-      "key": "peekimo-interactive-pet",
-      "name": "Peekimo Interactive Electronic Pet",
-      "category": "Toys & Games",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
-      ]
-    },
-    {
-      "key": "lego-botanical-wildflower-bouquet",
-      "name": "LEGO Botanical Collection Wildflower Bouquet (10313)",
-      "category": "Toys & Games",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
-      ]
-    },
-    {
-      "key": "breville-barista-express-espresso-machine",
-      "name": "Breville Barista Express Espresso Machine",
-      "category": "Home & Kitchen",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
-      ]
-    },
-    {
-      "key": "carhartt-rain-defender-jacket",
-      "name": "Carhartt Rain Defender Relaxed Fit Jacket",
-      "category": "Apparel",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
-      ]
-    },
-    {
-      "key": "la-roche-posay-toleriane-moisturizer",
-      "name": "La Roche-Posay Toleriane Double Repair Face Moisturizer",
-      "category": "Beauty & Personal Care",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
-      ]
-    },
-    {
-      "key": "stanley-quencher-h2-0-tumbler",
-      "name": "Stanley Quencher H2.0 FlowState Tumbler 30oz",
-      "category": "Sports & Outdoors",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
-      ]
-    },
-    {
       "key": "mattel-kpop-demon-hunters-rumi",
       "name": "Mattel K-pop Demon Hunters Rumi Doll",
       "category": "Toys & Games",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-11-02","2026-11-05","2026-11-09"
-      ]
-    },
-    {
-      "key": "anker-powercore-10k",
-      "name": "Anker PowerCore 10K Portable Charger",
-      "category": "Electronics",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
-      ]
-    },
-    {
-      "key": "amazon-smart-plug-mini",
-      "name": "Amazon Smart Plug Mini",
-      "category": "Electronics",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "seen_dates": [
-        "2026-11-02"
+        "2026-11-02","2026-11-05","2026-11-09","2026-11-19"
       ]
     },
     {
@@ -264,19 +165,19 @@
       "name": "Amazon Fire TV Stick 4K (2026 / Base Model, $25)",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-11-05","2026-11-09","2026-11-12","2026-11-16"
+        "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19"
       ]
     },
     {
       "key": "ring-battery-doorbell-2k",
-      "name": "Ring Battery Doorbell 2K",
+      "name": "Ring Battery Doorbell Plus",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-11-05","2026-11-16"
+        "2026-11-05","2026-11-16","2026-11-19"
       ]
     },
     {
@@ -284,9 +185,9 @@
       "name": "Bose QuietComfort Ultra Headphones 2nd Gen",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-11-05"
+        "2026-11-05","2026-11-19"
       ]
     },
     {
@@ -314,9 +215,9 @@
       "name": "LEGO Pokémon SMART Play Training House w/ Pikachu (72164)",
       "category": "Toys & Games",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-11-09"
+        "2026-11-09","2026-11-19"
       ]
     },
     {
@@ -334,9 +235,9 @@
       "name": "Ninja Flip Toaster Oven & Air Fryer SP151",
       "category": "Home & Kitchen",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-11-09","2026-11-12","2026-11-16"
+        "2026-11-09","2026-11-12","2026-11-16","2026-11-19"
       ]
     },
     {
@@ -344,9 +245,9 @@
       "name": "HotHands Hand Warmers Bulk Pack (40-pair)",
       "category": "Sports & Outdoors",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-11-09","2026-11-12","2026-11-16"
+        "2026-11-09","2026-11-12","2026-11-16","2026-11-19"
       ]
     },
     {
@@ -434,9 +335,49 @@
       "name": "Beats Solo 4 Wireless On-Ear Headphones",
       "category": "Electronics",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
       "seen_dates": [
-        "2026-11-16"
+        "2026-11-16","2026-11-19"
+      ]
+    },
+    {
+      "key": "nothing-phone-3",
+      "name": "Nothing Phone (3)",
+      "category": "Electronics",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "seen_dates": [
+        "2026-11-19"
+      ]
+    },
+    {
+      "key": "samsung-galaxy-s26-ultra",
+      "name": "Samsung Galaxy S26 Ultra",
+      "category": "Electronics",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "seen_dates": [
+        "2026-11-19"
+      ]
+    },
+    {
+      "key": "kitchenaid-artisan-stand-mixer",
+      "name": "KitchenAid Artisan Stand Mixer",
+      "category": "Home & Kitchen",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "seen_dates": [
+        "2026-11-19"
+      ]
+    },
+    {
+      "key": "carhartt-rain-defender-jacket",
+      "name": "Carhartt Rain Defender Relaxed Fit Jacket",
+      "category": "Apparel",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "seen_dates": [
+        "2026-11-19"
       ]
     }
   ]
