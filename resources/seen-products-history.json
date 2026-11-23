@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-19",
+  "last_updated": "2026-11-23",
   "window_days": 14,
   "products": [
     {
@@ -60,10 +60,11 @@
       "name": "Apple AirPods Pro 3",
       "category": "Electronics",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-23",
       "seen_dates": [
         "2026-10-01","2026-10-08","2026-10-12","2026-10-15","2026-10-19","2026-10-22",
-        "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19"
+        "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
+        "2026-11-23"
       ]
     },
     {
@@ -104,9 +105,10 @@
       "name": "Pokémon TCG: 30th Celebration Elite Trainer Box",
       "category": "Toys & Games",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-23",
       "seen_dates": [
-        "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19"
+        "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
+        "2026-11-23"
       ]
     },
     {
@@ -114,9 +116,9 @@
       "name": "Ninja CREAMi Ice Cream Maker (NC299AMZ)",
       "category": "Home & Kitchen",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-23",
       "seen_dates": [
-        "2026-10-26","2026-11-05","2026-11-09"
+        "2026-10-26","2026-11-05","2026-11-09","2026-11-23"
       ]
     },
     {
@@ -135,19 +137,9 @@
       "name": "Apple Watch Series 12",
       "category": "Electronics",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-23",
       "seen_dates": [
-        "2026-10-29","2026-11-09"
-      ]
-    },
-    {
-      "key": "clean-skin-club-clean-towels-xl",
-      "name": "Clean Skin Club Clean Towels XL",
-      "category": "Beauty & Personal Care",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-05",
-      "seen_dates": [
-        "2026-10-29","2026-11-05"
+        "2026-10-29","2026-11-09","2026-11-23"
       ]
     },
     {
@@ -155,9 +147,9 @@
       "name": "Mattel K-pop Demon Hunters Rumi Doll",
       "category": "Toys & Games",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-23",
       "seen_dates": [
-        "2026-11-02","2026-11-05","2026-11-09","2026-11-19"
+        "2026-11-02","2026-11-05","2026-11-09","2026-11-19","2026-11-23"
       ]
     },
     {
@@ -185,29 +177,9 @@
       "name": "Bose QuietComfort Ultra Headphones 2nd Gen",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-23",
       "seen_dates": [
-        "2026-11-05","2026-11-19"
-      ]
-    },
-    {
-      "key": "dyson-hot-cool-hp1",
-      "name": "Dyson Purifier Hot+Cool HP1",
-      "category": "Home & Kitchen",
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-05",
-      "seen_dates": [
-        "2026-11-05"
-      ]
-    },
-    {
-      "key": "crunklabs-crunchinator",
-      "name": "CrunchLabs Crunchinator by Mark Rober",
-      "category": "Toys & Games",
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-05",
-      "seen_dates": [
-        "2026-11-05"
+        "2026-11-05","2026-11-19","2026-11-23"
       ]
     },
     {
@@ -215,9 +187,9 @@
       "name": "LEGO Pokémon SMART Play Training House w/ Pikachu (72164)",
       "category": "Toys & Games",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-23",
       "seen_dates": [
-        "2026-11-09","2026-11-19"
+        "2026-11-09","2026-11-19","2026-11-23"
       ]
     },
     {
@@ -365,9 +337,9 @@
       "name": "KitchenAid Artisan Stand Mixer",
       "category": "Home & Kitchen",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-23",
       "seen_dates": [
-        "2026-11-19"
+        "2026-11-19","2026-11-23"
       ]
     },
     {
@@ -375,9 +347,99 @@
       "name": "Carhartt Rain Defender Relaxed Fit Jacket",
       "category": "Apparel",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-23",
       "seen_dates": [
-        "2026-11-19"
+        "2026-11-19","2026-11-23"
+      ]
+    },
+    {
+      "key": "amazon-echo-time",
+      "name": "Amazon Echo Time (Smart Alarm & Home Hub)",
+      "category": "Electronics",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
+      ]
+    },
+    {
+      "key": "apple-macbook-air-m5-13in",
+      "name": "Apple MacBook Air 13\" (M5 Chip)",
+      "category": "Electronics",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
+      ]
+    },
+    {
+      "key": "beats-studio-pro",
+      "name": "Beats Studio Pro Wireless Headphones",
+      "category": "Electronics",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
+      ]
+    },
+    {
+      "key": "oura-ring-5",
+      "name": "Oura Ring 5",
+      "category": "Electronics",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
+      ]
+    },
+    {
+      "key": "kindle-scribe-colorsoft",
+      "name": "Kindle Scribe Colorsoft (Color E-Ink Writer)",
+      "category": "Electronics",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
+      ]
+    },
+    {
+      "key": "shark-depuffi",
+      "name": "Shark DePuffi Instant Contrast Therapy Tool",
+      "category": "Beauty & Personal Care",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
+      ]
+    },
+    {
+      "key": "bluey-cruise-ship-playset",
+      "name": "Bluey Cruise Ship Playset (with Slide, 15 Accessories, 2 Figures)",
+      "category": "Toys & Games",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
+      ]
+    },
+    {
+      "key": "hexclad-10in-nonstick-pan",
+      "name": "HexClad 10-Inch Hybrid Nonstick Pan",
+      "category": "Home & Kitchen",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
+      ]
+    },
+    {
+      "key": "stanley-quencher-h20-tumbler",
+      "name": "Stanley Quencher H2.0 FlowState Tumbler (40 oz)",
+      "category": "Home & Kitchen",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "seen_dates": [
+        "2026-11-23"
       ]
     }
   ]
