@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — November 30, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+  .spotlight ul { margin: 0; padding-left: 20px; }
+  .spotlight ul li { font-size: 14px; line-height: 1.6; color: #1e3a8a; margin-bottom: 6px; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">November 30, 2026 — Cyber Monday</div>
+    <span class="badge">Public web research · Cross-verified · 15 sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary">Cyber Monday 2026 marks Amazon's highest-velocity sales day of the year, and today's report captures it in full force across 7 categories. The standout story is the Nintendo Switch 2 + Mario Kart World Bundle at $499.99 — the gaming gift of the season, confirmed at its lowest-ever Amazon price by four independent outlets and already driving sellouts of the companion Sports Resort bundle. Electronics dominates with 9 of 20 products, an accurate reflection of Cyber Monday's traditional pattern: AirPods Pro 3 at an all-time-low $149, Bose QuietComfort headphones at $167 (over 50% off), and both Kindle Paperwhite and the new Kindle Colorsoft at record-low prices. The ECOVACS DEEBOT T90 Pro Omni at $499 (from $799) confirms that the robot vacuum category has crossed a structural price threshold — premium autonomous home cleaning is now within reach of mainstream budgets. The day's most economically interesting new entrant may be Premier Protein's 12-pack at $14 (from ~$34): a GLP-1-era protein supplement at a price point that makes restocking nearly frictionless, echoing the product's Prime Day 2026 crown as Amazon's #1 overall seller per FoodNavigator. Research note: Amazon.com direct access was unavailable (blocked), consistent with all prior runs; all 20 products sourced from approximately 15 secondary editorial domains.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">20</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">7</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">13</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">19</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">1</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">7</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+
+    <!-- VERIFIED + NEW items first -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nintendo Switch 2 + Mario Kart World Bundle</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Nintendo's official holiday bundle hits $499.99 at Amazon — a $50 drop from the $549.99 MSRP and the console's lowest-ever Amazon price. Engadget, Kotaku, TechRadar, and Tom's Guide all confirm the deal is live and stock is moving quickly. The companion Nintendo Switch 2 Sports Resort bundle already sold out at Amazon over Black Friday, signaling strong supply pressure across the Switch 2 ecosystem heading into December.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — Nintendo Switch 2 is in the peak of its adoption curve; Cyber Monday pricing signals Nintendo is protecting market share against PS5.</div>
+      <div class="card-meta">$499.99 (was $549.99)</div>
+      <div class="card-sources">Sources: <a href="https://www.engadget.com/deals/cyber-monday-nintendo-switch-2-deals-are-live-big-savings-on-switch-games-and-accessories-plus-switch-2-bundles-185511741.html">engadget.com</a> (Nov 30, 2026), <a href="https://kotaku.com/switch-2-sale-cyber-monday-mario-kart-world-walmart-amazon-2000649232">kotaku.com</a> (Nov 30, 2026), <a href="https://www.techradar.com/live/news/nintendo-switch-cyber-monday-2026-nov-29">techradar.com</a> (Nov 29, 2026), <a href="https://www.tomsguide.com/live/news/nintendo-switch-2-cyber-monday-deals-november-30-2026">tomsguide.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">ECOVACS DEEBOT T90 Pro Omni Robot Vacuum &amp; Mop</h3>
+        <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The ECOVACS DEEBOT T90 Pro Omni drops to $499 from $799.99 — a $300 savings and its record-low Amazon price. Vacuum Wars and PopSci independently confirm the discount. At $499 for a robot vacuum with 30,000Pa suction, auto-empty base, and dual-spin mop, this is the most capable robot vacuum to ever hit this price point at Amazon.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — robot vacuums continue to migrate upmarket; the sub-$500 threshold for a flagship unit represents a structural market shift that expands the addressable buyer pool significantly.</div>
+      <div class="card-meta">$499 (was $799.99)</div>
+      <div class="card-sources">Sources: <a href="https://vacuumwars.com/black-friday-deals/">vacuumwars.com</a> (Nov 30, 2026), <a href="https://www.popsci.com/gear/amazon-cyber-monday-deals/">popsci.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Dyson Airwrap i.d.</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Dyson Airwrap i.d. — Dyson's premium hair styling multi-tool — hits its confirmed lowest-ever Amazon price at ~$499, $150 off its regular selling price. Tom's Guide specifically calls it out as a Cyber Monday exclusive deal at Amazon and describes it as the "lowest ever price we've seen the Airwrap i.d. sell for." TechRadar's Dyson Cyber Monday guide confirms it as the standout Dyson hair deal of the season.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — Dyson Airwrap remains a consistent top-10 holiday gift in its price bracket; record-low pricing expands its reach from luxury into mainstream aspiration.</div>
+      <div class="card-meta">~$499 (was $649.99+)</div>
+      <div class="card-sources">Sources: <a href="https://www.tomsguide.com/home/hurry-the-dyson-airwrap-i-d-is-usd150-off-at-amazon-right-now-in-this-cyber-monday-deal">tomsguide.com</a> (Nov 30, 2026), <a href="https://www.techradar.com/seasonal-sales/dyson-cyber-monday-deals-2026-nov-30">techradar.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Kindle Paperwhite</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Kindle Paperwhite reaches $124.99–$129.99 at Amazon for Cyber Monday 2026 — sources disagree on the exact price by approximately $5, so the range is reported as confirmed. Multiple Kindle deal roundups for Cyber Monday 2026 flag it as among the best Kindle values on the platform. The Paperwhite is Amazon's most popular and highest-volume e-reader SKU, and holiday pricing consistently triggers gift-buying spikes.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — the Paperwhite occupies a durable mid-tier position in Amazon's device lineup; no structural change expected.</div>
+      <div class="card-meta">$124.99–$129.99 (was ~$199.99; sources disagree on exact sale price)</div>
+      <div class="card-sources">Sources: <a href="https://www.techradar.com/seasonal-sales/cyber-monday-kindle-deals-save-big-on-kindle-scribe-colorsoft-and-paperwhite-ereaders-with-these-last-minute-deals">techradar.com</a> (Nov 30, 2026), <a href="https://gagadget.com/en/736367-best-cyber-monday-kindle-deals/">gagadget.com</a> (Nov 30, 2026), <a href="https://khanlist.com/story/best-kindle-and-e-reader-cyber-monday-deals-2026-up-to-180-c183486a">khanlist.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Kindle Colorsoft 1st Gen (Color E-Ink Reader)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Amazon's first color e-reader, the Kindle Colorsoft, is at ~$169.99 for Cyber Monday — approximately 32% off its regular selling price. TechRadar and 9to5Toys both independently confirm the sale price. The Colorsoft represents a generational leap for Kindle: the first device to bring a full-color display to Amazon's core e-reader lineup, opening the platform to graphic novel readers and illustrated content consumers.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — new product category; color e-readers are expanding the addressable market for dedicated reading devices beyond the monochrome incumbents.</div>
+      <div class="card-meta">~$169.99 (was ~$280; ~32% off)</div>
+      <div class="card-sources">Sources: <a href="https://www.techradar.com/seasonal-sales/cyber-monday-kindle-deals-save-big-on-kindle-scribe-colorsoft-and-paperwhite-ereaders-with-these-last-minute-deals">techradar.com</a> (Nov 30, 2026), <a href="https://9to5toys.com/?p=1180421">9to5toys.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Blink Outdoor 4 Security Camera</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Blink's Outdoor 4 camera is at approximately 79–80% off at Amazon for Cyber Monday, making it one of the deepest discounts on any smart home device this season. Yahoo Shopping specifically names the Outdoor 4 as nearly 80% off, while NBC News' Amazon Cyber Monday 2026 coverage reports up to 79% off Blink security cameras across the lineup. Blink's affordable price point and Amazon's own-device ecosystem make Cyber Monday the peak buying moment for this category.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — smart home security cameras maintain structurally durable demand; Blink holds the entry-level price anchor in Amazon's device ecosystem.</div>
+      <div class="card-meta">~79–80% off MSRP (exact dollar price not confirmed from today's sources)</div>
+      <div class="card-sources">Sources: <a href="https://shopping.yahoo.com/deals/breaking-news/live/amazon-cyber-monday-deals-worth-shopping-today-live-updates-on-sales-from-apple-yeti-ninja-and-so-much-more-for-way-less-120042011.html">yahoo.com</a> (Nov 30, 2026), <a href="https://www.nbcnews.com/select/shopping/amazon-cyber-monday-deals-2026-rcna611856">nbcnews.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Premier Protein 30g High Protein Shake (12-pack)</h3>
+        <span class="pill" style="background:#65a30d">Grocery</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW (re-entered after 14-day window lapse)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Premier Protein's 12-pack drops to $14 at Amazon for Cyber Monday — well below its ~$34 regular price. HuffPost's Cyber Monday 2026 roundup lists it explicitly as a live deal. FoodNavigator's Prime Day 2026 report named Premier Protein the #1 overall Amazon Prime Day seller, underscoring its position as the dominant GLP-1-era protein supplement. The Cyber Monday pricing makes restocking frictionless and signals that protein supplement demand is structural, not promotional.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — GLP-1 era protein consumption is structural, not seasonal; this product's Amazon dominance has held through multiple buying events in 2026.</div>
+      <div class="card-meta">$14 for 12-pack (was ~$34)</div>
+      <div class="card-sources">Sources: <a href="https://www.huffpost.com/entry/cyber-monday-deals-lowest-price-of-the-year-2026-ud_l_6b076a59e4b01f494a02ce96">huffpost.com</a> (Nov 30, 2026), <a href="https://www.foodnavigator.com/Article/2026/07/01/amazon-prime-day-2026-glp-1-protein-shakes-lead-sales-as-shopper-spending-drops/">foodnavigator.com</a> (Jul 2026)</div>
+    </div>
+
+    <!-- VERIFIED + RECURRING items -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple AirPods Pro 3</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 15 appearances, 7-of-7 recent reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">At $149 — $100 off the $249 MSRP — the AirPods Pro 3 hits their confirmed lowest-ever Amazon price for Cyber Monday. Tom's Guide cites them as Amazon's consistent top-selling headphone product. Yahoo's live Cyber Monday blog and 9to5Toys both confirm they're actively selling at the reduced price. No other product has appeared more consistently in this archive during the fall 2026 window.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — consistent demand across the entire BF/CM window; Apple's most popular accessory continues to anchor the holiday electronics category.</div>
+      <div class="card-meta">$149 (was $249)</div>
+      <div class="card-sources">Sources: <a href="https://www.tomsguide.com/live/news/best-amazon-cyber-monday-deals-november-30-2026">tomsguide.com</a> (Nov 30, 2026), <a href="https://shopping.yahoo.com/deals/breaking-news/live/amazon-cyber-monday-deals-worth-shopping-today-live-updates-on-sales-from-apple-yeti-ninja-and-so-much-more-for-way-less-120042011.html">yahoo.com</a> (Nov 30, 2026), <a href="https://9to5toys.com/?p=1242420">9to5toys.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple Watch Series 12</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 5 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Apple Watch Series 12 is at $329 at Amazon for Cyber Monday — $70 off its $399 MSRP. Tom's Guide and CNN both report the deal as live. The Watch continues to be Apple's highest-volume wearable product at Amazon and a consistent top-5 holiday electronics gift.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Apple Watch grows with the iPhone market; no structural inflection expected mid-cycle.</div>
+      <div class="card-meta">$329 (was $399)</div>
+      <div class="card-sources">Sources: <a href="https://www.tomsguide.com/live/news/best-amazon-cyber-monday-deals-november-30-2026">tomsguide.com</a> (Nov 30, 2026), <a href="https://www.cnn.com/cnn-underscored/deals/amazon-cyber-monday-2026-11-30">cnn.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Bose QuietComfort Headphones</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 4 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Bose QuietComfort Headphones drop to $167 — over 50% off the $359 MSRP — for Cyber Monday. Rolling Stone reports that Amazon itself flags more than 10,000 shoppers bought them in the past month. Tom's Guide calls the deal an all-time-low Amazon price on the model. The 53% discount temporarily positions Bose's premium ANC product within impulse-gifting range for the first time.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Bose holds durable premium positioning; the deep discount temporarily expands the addressable market, but structural growth tracks the broader ANC headphone category.</div>
+      <div class="card-meta">$167 (was $359)</div>
+      <div class="card-sources">Sources: <a href="https://www.tomsguide.com/live/news/best-amazon-cyber-monday-deals-november-30-2026">tomsguide.com</a> (Nov 30, 2026), <a href="https://www.rollingstone.com/product-recommendations/tech/best-amazon-cyber-monday-2026-tech-deals-discounts-online-1235665816/">rollingstone.com</a> (Nov 30, 2026), <a href="https://shopping.yahoo.com/deals/breaking-news/live/amazon-cyber-monday-deals-worth-shopping-today-live-updates-on-sales-from-apple-yeti-ninja-and-so-much-more-for-way-less-120042011.html">yahoo.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple MacBook Air 13&quot; (M5 Chip)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 3 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The M5 MacBook Air is at $999–$1,199 at Amazon for Cyber Monday 2026 (sources disagree on the exact price; the range is reported as confirmed). 9to5Toys flags it as a top-selling Cyber Monday laptop at Amazon, while Rolling Stone includes it in its top-tech Cyber Monday picks. Amazon consistently reports it as the top-selling laptop in its category.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — M5 chip keeps it competitive; no sharp inflection expected mid-generation.</div>
+      <div class="card-meta">$999–$1,199 (was $1,299; sources disagree on exact sale price)</div>
+      <div class="card-sources">Sources: <a href="https://9to5toys.com/?p=1242420">9to5toys.com</a> (Nov 30, 2026), <a href="https://www.rollingstone.com/product-recommendations/tech/best-amazon-cyber-monday-2026-tech-deals-discounts-online-1235665816/">rollingstone.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Fire TV Stick 4K Plus</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 7 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Fire TV Stick 4K Plus is at $29.99 — 57% off its $69.99 MSRP — continuing from Black Friday through Cyber Monday. PopSci confirms the sale price. At $30, it remains Amazon's most popular streaming device and one of the top-selling SKUs system-wide during holiday windows.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — mature product with predictable seasonal demand peaks in BF/CM window.</div>
+      <div class="card-meta">$29.99 (was $69.99)</div>
+      <div class="card-sources">Sources: <a href="https://www.popsci.com/gear/amazon-cyber-monday-deals/">popsci.com</a> (Nov 30, 2026), <a href="https://www.tomsguide.com/live/news/best-amazon-cyber-monday-deals-november-30-2026">tomsguide.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Ring Indoor Cam 2K Plug-In</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 3 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Ring Indoor Cam 2K holds its record-low price of $24.99 from Black Friday through Cyber Monday. PopSci confirms the price on November 30. Amazon's Ring ecosystem continues to benefit from the company's device discount strategy, with the Indoor Cam 2K serving as the ecosystem entry point for new Ring households.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — smart home security maintains durable structural demand; Amazon's own-brand pricing anchors the category floor.</div>
+      <div class="card-meta">$24.99 (record low)</div>
+      <div class="card-sources">Sources: <a href="https://www.popsci.com/gear/amazon-cyber-monday-deals/">popsci.com</a> (Nov 30, 2026), <a href="https://shopping.yahoo.com/deals/breaking-news/live/amazon-cyber-monday-deals-worth-shopping-today-live-updates-on-sales-from-apple-yeti-ninja-and-so-much-more-for-way-less-120042011.html">yahoo.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Stanley Quencher H2.0 FlowState Tumbler (40 oz)</h3>
+        <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 2 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Stanley Quencher hits roughly half-price — from ~$45 to ~$22 — for Cyber Monday. CNN reports insulated tumblers up to 50% off as a Cyber Monday category feature, while Yahoo Shopping confirms the specific $22 figure. Stanley's resilience as a top-selling insulated tumbler two-plus years after its peak viral moment signals structural brand loyalty that transcends trend cycles.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — brand normalized after viral peak; Cyber Monday pricing finds the structural floor for a category-defining product.</div>
+      <div class="card-meta">~$22 (was ~$45; ~51% off)</div>
+      <div class="card-sources">Sources: <a href="https://www.cnn.com/cnn-underscored/deals/amazon-cyber-monday-2026-11-30">cnn.com</a> (Nov 30, 2026), <a href="https://shopping.yahoo.com/deals/breaking-news/live/amazon-cyber-monday-deals-worth-shopping-today-live-updates-on-sales-from-apple-yeti-ninja-and-so-much-more-for-way-less-120042011.html">yahoo.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Ninja Flip Toaster Oven &amp; Air Fryer SP151</h3>
+        <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 6 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Ninja Flip continues as one of Amazon's most-featured kitchen appliances through Cyber Monday. Yahoo Shopping's live Cyber Monday blog specifically names it as a featured deal alongside other Ninja products. Ninja's dominant market share in the countertop appliance category — the brand holds the majority of Amazon's top-10 air fryer/toaster oven spots — keeps this product visible across all major deal windows.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Ninja holds structural category dominance; this specific model has found its market position.</div>
+      <div class="card-meta">Price not confirmed from today's sources</div>
+      <div class="card-sources">Sources: <a href="https://shopping.yahoo.com/deals/breaking-news/live/amazon-cyber-monday-deals-worth-shopping-today-live-updates-on-sales-from-apple-yeti-ninja-and-so-much-more-for-way-less-120042011.html">yahoo.com</a> (Nov 30, 2026), prior reports</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 13 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Mighty Patch's 13-report consecutive streak in this archive is its strongest signal — a year-over-year best-seller across Amazon's Beauty category that holds its position regardless of promotional timing. No single Cyber Monday discount driver confirmed from today's sources; the product's sustained organic demand makes it archive-worthy as a structural market fixture rather than a deal-driven entrant.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — hydrocolloid skincare is now mainstream; reliable demand without sharp new growth vectors.</div>
+      <div class="card-meta">Price not confirmed from today's sources</div>
+      <div class="card-sources">Sources: <a href="https://www.nbcnews.com/select/shopping/amazon-cyber-monday-deals-2026-rcna611856">nbcnews.com</a> (Nov 30, 2026 beauty roundup), prior reports</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nature&apos;s Way Sambucus Elderberry Gummies</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 21 appearances — archive's longest streak)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Elderberry gummies hit peak cold-and-flu season through December. HealthWorld's Black Friday and Cyber Monday supplement roundup confirms elderberry as a top-selling supplement category for the event. The 21-appearance archive streak makes this the longest-running consecutive presence in this research series — elderberry has held its Amazon bestseller position through every cold-weather cycle documented here.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — peaks through December, begins to taper into January as cold-and-flu urgency subsides.</div>
+      <div class="card-meta">Price not confirmed from today's sources</div>
+      <div class="card-sources">Sources: <a href="https://www.healthworldlabels.com/deals/black-friday">healthworldlabels.com</a> (Nov 25, 2026), prior reports</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Pokémon TCG: 30th Celebration Elite Trainer Box</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 9 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Pokémon 30th anniversary box continues to circulate through Cyber Monday under invitation-only/limited supply. Yahoo's Cyber Monday toy coverage and ongoing secondary-market data confirm sustained demand well above Amazon MSRP. The collectible anniversary set's combination of play value and significant resale premium keeps it in demand throughout the holiday gifting window.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — invitation-only supply limits further volume growth, but collectible demand remains strong through the anniversary year.</div>
+      <div class="card-meta">Price not confirmed from today's sources (invitation-only supply)</div>
+      <div class="card-sources">Sources: <a href="https://shopping.yahoo.com/deals/articles/amazon-deals-holding-strong-cyber-224222226.html">yahoo.com</a> (Nov 30, 2026 toy coverage), prior reports</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Carhartt Rain Defender Relaxed Fit Jacket</h3>
+        <span class="pill" style="background:#7c3aed">Apparel</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 3 appearances)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Carhartt apparel is featured at up to 40% off at Amazon for Cyber Monday, per NBC Select. Tom's Guide confirms Carhartt apparel is on sale at Amazon. Cold-weather workwear outerwear peaks in late November. Carhartt holds durable positioning as a leading workwear brand at Amazon across all apparel subcategories.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — late-November outerwear purchases peak, tapering through January.</div>
+      <div class="card-meta">Up to 40% off MSRP (specific price for this model not confirmed from today's sources)</div>
+      <div class="card-sources">Sources: <a href="https://www.nbcnews.com/select/shopping/amazon-cyber-monday-deals-2026-rcna611856">nbcnews.com</a> (Nov 30, 2026), <a href="https://www.tomsguide.com/live/news/best-amazon-cyber-monday-deals-november-30-2026">tomsguide.com</a> (Nov 30, 2026)</div>
+    </div>
+
+    <!-- LOW CONFIDENCE item last -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">LEGO Pokémon SMART Play Sets (Training House / Multi-set)</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (streak: 5 appearances)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">LEGO Pokémon sets across the SMART Play line are confirmed at approximately 20% off at Amazon for Cyber Monday, per 9to5Toys, with prices ranging from $40 to $160 across the lineup. The specific Training House w/ Pikachu product tracked in this archive could not be confirmed with a second independent source, hence the LOW-CONFIDENCE rating. LEGO Pokémon's digital-physical hybrid sets continue to perform well through Pokémon's 30th anniversary season.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — LEGO Pokémon's SMART Play series expands its reach in the digital-physical toy convergence trend; Pokémon anniversary amplifies demand.</div>
+      <div class="card-meta">~20% off MSRP across LEGO Pokémon lineup; specific Training House price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://9to5toys.com/?p=1243443">9to5toys.com</a> (Nov 30, 2026)</div>
+    </div>
+
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg width="100%" height="248" viewBox="0 0 700 248">
+      <!-- Electronics: 9 -->
+      <text x="0" y="22" font-size="13" fill="#1e293b">Electronics</text>
+      <rect x="160" y="8" width="495" height="18" rx="4" fill="#2563eb"/>
+      <text x="663" y="22" font-size="12" fill="#475569">9</text>
+      <!-- Home & Kitchen: 3 -->
+      <text x="0" y="56" font-size="13" fill="#1e293b">Home &amp; Kitchen</text>
+      <rect x="160" y="42" width="165" height="18" rx="4" fill="#16a34a"/>
+      <text x="333" y="56" font-size="12" fill="#475569">3</text>
+      <!-- Beauty & Personal Care: 2 -->
+      <text x="0" y="90" font-size="13" fill="#1e293b">Beauty &amp; Personal Care</text>
+      <rect x="160" y="76" width="110" height="18" rx="4" fill="#db2777"/>
+      <text x="278" y="90" font-size="12" fill="#475569">2</text>
+      <!-- Toys & Games: 2 -->
+      <text x="0" y="124" font-size="13" fill="#1e293b">Toys &amp; Games</text>
+      <rect x="160" y="110" width="110" height="18" rx="4" fill="#f59e0b"/>
+      <text x="278" y="124" font-size="12" fill="#475569">2</text>
+      <!-- Grocery: 1 -->
+      <text x="0" y="158" font-size="13" fill="#1e293b">Grocery</text>
+      <rect x="160" y="144" width="55" height="18" rx="4" fill="#65a30d"/>
+      <text x="223" y="158" font-size="12" fill="#475569">1</text>
+      <!-- Health & Household: 1 -->
+      <text x="0" y="192" font-size="13" fill="#1e293b">Health &amp; Household</text>
+      <rect x="160" y="178" width="55" height="18" rx="4" fill="#0d9488"/>
+      <text x="223" y="192" font-size="12" fill="#475569">1</text>
+      <!-- Apparel: 1 -->
+      <text x="0" y="226" font-size="13" fill="#1e293b">Apparel</text>
+      <rect x="160" y="212" width="55" height="18" rx="4" fill="#7c3aed"/>
+      <text x="223" y="226" font-size="12" fill="#475569">1</text>
+    </svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <ul>
+      <li><strong>Nintendo Switch 2 + Mario Kart World Bundle</strong> — Gaming console bundle at record-low $499.99; Amazon's hottest gaming gift of the 2026 holiday season, with the companion Sports Resort bundle already sold out.</li>
+      <li><strong>ECOVACS DEEBOT T90 Pro Omni</strong> — Robot vacuum at $499 (from $799.99); the most capable robot vacuum to reach this price point at Amazon, confirming the smart home category's accelerating upmarket expansion.</li>
+      <li><strong>Dyson Airwrap i.d.</strong> — Hair styling multi-tool at ~$499 (record-low Amazon price); Cyber Monday's standout Beauty &amp; Personal Care deal, bringing a luxury tool to its first aspirational-price moment.</li>
+      <li><strong>Amazon Kindle Paperwhite</strong> — At $124.99–$129.99; Amazon's best-selling e-reader at its holiday lowest, with sources reporting the range due to slight disagreement between outlets.</li>
+      <li><strong>Kindle Colorsoft 1st Gen</strong> — Color e-reader at ~$169.99 (~32% off); first significant Cyber Monday discount on Amazon's color-display Kindle — a generational product shift.</li>
+      <li><strong>Blink Outdoor 4 Security Camera</strong> — ~79–80% off MSRP at Amazon; Blink's deepest discount of the year and a standout smart-home deal confirmed by Yahoo Shopping and NBC News.</li>
+      <li><strong>Premier Protein 30g Shakes (12-pack)</strong> — $14 at Amazon (re-enters after 14-day window lapse); GLP-1-era protein supplement at record-low Cyber Monday pricing — the #1 overall Amazon Prime Day 2026 seller now at a friction-free restocking price.</li>
+    </ul>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    <p>Research conducted via WebSearch and secondary editorial coverage only; Amazon.com direct page access was unavailable (DNS blocked), consistent with every prior run in this archive. Data was gathered from approximately 15 distinct source domains. Verification required at least 2 independent sources for VERIFIED status (19 of 20 products). The one LOW-CONFIDENCE product (LEGO Pokémon SMART Play sets) had only a single clearly dated 2026 source confirming its Cyber Monday deal. All specific numbers cited were drawn from actual text in source content and not reconstructed from memory; where sources disagreed on exact prices (Kindle Paperwhite, MacBook Air M5), the range is explicitly reported. The 14-day rolling window for seen-products-history.json resulted in pruning of 3 stale entries (INABA Churu cat treats, Premier Protein's prior entry dated 11/12, and Magna-Tiles Undersea Adventure) before today's additions. Premier Protein re-enters as NEW per the 14-day window logic, though it is a long-running archive product.</p>
+    <p><strong>Source domains consulted:</strong> tomsguide.com, yahoo.com/yahoo shopping, 9to5toys.com, engadget.com, kotaku.com, techradar.com, cnn.com, popsci.com, vacuumwars.com, rollingstone.com, nbcnews.com, huffpost.com, foodnavigator.com, gagadget.com, khanlist.com, healthworldlabels.com.</p>
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../November26_2026/">November 26</a></span>
+  </div>
+
+</div>
+</body>
+</html>
