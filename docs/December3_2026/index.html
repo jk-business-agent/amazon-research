@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — December 3, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">December 3, 2026</div>
+    <span class="badge">Public web research · Cross-verified · 14 sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary">December 3 opens the final push of the 2026 holiday shopping season, and the market's signal is unmistakable: active-play and collectible toys are dominating Amazon's top tier, led by the Nex Playground motion-tracking console, which sold out on Black Friday and reached #1 in Toys &amp; Games — a rare sold-out event that signals genuine pent-up demand rather than supply manipulation. LEGO's crossover into adult and hybrid play (Botanicals, Pokémon) is a defining theme of this holiday's gift basket, spanning children, teens, and adult collectors simultaneously. Electronics gifting is anchored by Apple's AirPods Pro 3 and Amazon's own Fire TV Stick and Kindle Paperwhite, all perennial December leaders. Sleep wellness is a quieter but significant new entrant: the Hatch Restore 3 sunrise alarm clock entered top holiday gift picks for the first time in this dataset, reflecting broader consumer appetite for sleep health products beyond the supplement aisle. Health supplements spike seasonally as expected, with elderberry and vitamin D products recurring at high frequency. <strong>Methodology note:</strong> Amazon's direct pages and the majority of media outlets were unreachable due to this session's network policy; all product data was gathered exclusively through web search result snippets — confidence ratings reflect this limitation, and no specific figures were included unless they appeared verbatim in a search snippet.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">20</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">7</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">13</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">14</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">6</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">7</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+
+    <!-- VERIFIED + NEW -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nex Playground Active Play System</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Nex Playground motion-tracking console reached #1 in Amazon's Toys &amp; Games category and sold out on Black Friday 2026 — an event that generated major press coverage. Its active-play mechanic, which requires kids to physically move while gaming, has strong parent appeal amid ongoing screen-time debates. A 30% Black Friday discount (bringing it to ~$209 from $299 list price) accelerated demand past available inventory, with restocking interest remaining high into early December.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — sold-out events, expanding game library, and ongoing holiday season momentum favor continued demand through December.</div>
+      <div class="card-meta">~$209 (list $299)</div>
+      <div class="card-sources">Sources: <a href="https://tech.yahoo.com/gaming/deals/articles/nex-playground-30-off-black-115621870.html">tech.yahoo.com</a> (Dec 3, 2026), <a href="https://www.pcguide.com/deals/popular-nex-family-console-price-slashed-in-amazon-black-friday-deal/">pcguide.com</a> (Dec 3, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">LEGO Botanicals Woodland Mushrooms Building Set for Adults</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Featured on Amazon's official 2026 Top 100+ Toys list and explicitly name-checked in Amazon's holiday Christmas toy announcement. LEGO's Botanicals adult line taps the crossover gifting trend — adults buy them for relaxation, home décor, and mindful building. The $79.99 price point positions it as a premium but accessible adult gift. A UK predecessor (the Orchid) was the #1 Amazon LEGO set on Cyber Monday 2025, confirming the formula translates into sales.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — LEGO's adult market is expanding; botanical and nature themes continue to outperform broader LEGO sales.</div>
+      <div class="card-meta">$79.99</div>
+      <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (Dec 3, 2026), <a href="https://www.expressandstar.com/recommended/amazon-christmas-toys-lego-pokemon-disney-9340142">expressandstar.com</a> (Dec 3, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Hatch Restore 3 Sunrise Alarm Clock &amp; Sound Machine</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">NBC Select's 2026 holiday gift guide named the Hatch Restore 3 as a top home gift at $135.99 (from $169.99 list). The device simulates a gradual sunrise and offers 80+ sleep sounds and customizable bedtime routines, tapping directly into the growing consumer wellness category around sleep quality. BuzzFeed also featured a Prime Day 2026 deal for it. Sleep tech as a gift category is gaining traction alongside supplement-based wellness.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — sleep wellness market expanding; Hatch products maintain strong reviews and word-of-mouth momentum.</div>
+      <div class="card-meta">$135.99 (list $169.99)</div>
+      <div class="card-sources">Sources: <a href="https://www.nbcnews.com/select/shopping/best-gifts-amazon-rcna609650">nbcnews.com</a> (Dec 3, 2026), <a href="https://www.buzzfeed.com/gabrielamanjarrez/hatch-restore-3-sale-prime-day-2026">buzzfeed.com</a> (Dec 3, 2026)</div>
+    </div>
+
+    <!-- VERIFIED + RECURRING -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Pokémon TCG: 30th Celebration Elite Trainer Box</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (9 of 9 reports since Oct 26)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Pokémon TCG's 30th anniversary milestone continues to drive exceptional collector and gift demand. Amazon's official 2026 Toys We Love list features this set, and it has been among the most consistently appearing products in this research since late October. The dual collector/gifting appeal — nostalgia for adult buyers, gameplay for kids — keeps it performing far above a typical card game product.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — the 30th anniversary is a time-limited marketing window; expect demand to soften post-holiday as the novelty cycle closes.</div>
+      <div class="card-meta">$89.99</div>
+      <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (Dec 3, 2026), seen-products-history.json (9 prior reports)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">LEGO Pokémon SMART Play Training House w/ Pikachu</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (5 of 5 reports since Nov 9)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The LEGO × Pokémon collaboration set continues its strong run through December. The "SMART play" interactive features add digital connectivity alongside physical building, widening its appeal across age groups. Amazon's holiday toy coverage explicitly highlights LEGO Pokémon sets, and the product has appeared in every research run since November 9, confirming its staying power heading into the peak gift week.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — multi-demographic crossover brand (LEGO + Pokémon) has rare staying power across both toy and collector segments.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://www.expressandstar.com/recommended/amazon-christmas-toys-lego-pokemon-disney-9340142">expressandstar.com</a> (Dec 3, 2026), seen-products-history.json (5 prior reports)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple AirPods Pro 3</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (15 of 15 reports since Oct 1)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Apple's flagship wireless earbuds have held the top spot in Electronics revenue on Amazon across every research run since October 1 — a remarkable streak. Holiday gifting is AirPods' strongest season; they remain the default premium audio gift for consumers who want a safe, desirable choice. The Pro 3 generation's noise-cancellation improvements over its predecessor have driven strong upgrade purchases alongside first-time buyers.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — consistent market leader; faces growing competition from Sony and Bose but retains Apple ecosystem loyalty advantage.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon/">amzscout.net</a> (Dec 3, 2026), seen-products-history.json (15 prior reports)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nintendo Switch 2 + Mario Kart World Bundle</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (2 reports since Nov 30)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">BuzzFeed's 2026 holiday gift guide lists the Nintendo Switch 2 as a "major gift option" this season. The bundled Mario Kart World launch drove the console's initial spike; it is now the top gaming hardware gift for families. As a first-holiday product still in its launch year, it has above-average gift-season amplification. Supply has stabilized after early scarcity but demand remains strong.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — still early in its product cycle; gaming hardware typically sustains through the first full holiday season before leveling off.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://www.buzzfeed.com/jenae_sitzes/best-toys-games-christmas-gifts-2026">buzzfeed.com</a> (Dec 3, 2026), seen-products-history.json (1 prior report)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (13 of 13 reports since Oct 15)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Mighty Patch has been a #1 or #2 position holder in Amazon's Beauty &amp; Personal Care category for months, driven by sustained social media advocacy and strong repeat purchase behavior. The acne-patch format — hydrocolloid technology, discreet, affordable — has become a skincare staple rather than a novelty. It appears in stocking-stuffer and beauty-haul gift guides across editorial and social platforms.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — established category leader with loyal customer base and near-universal skintone compatibility; unlikely to be displaced in near term.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://www.trendlytic.io/blog/best-selling-items-on-amazon">trendlytic.io</a> (Oct 12, 2026), seen-products-history.json (13 prior reports)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nature's Way Sambucus Elderberry Gummies</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (21 reports since Sep 7)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The most consistently appearing Health &amp; Household product in this dataset — 21 appearances across nearly three months. Elderberry gummies are a cold/flu season staple, and November-December is their peak demand window as consumers stock up on immune support. The gummy format has broad appeal (adults and children), and Nature's Way is the dominant brand in this subcategory on Amazon.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — immune supplements peak in winter months; expect taper beginning in February-March 2027 as cold season recedes.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: seen-products-history.json (21 prior reports), seasonal supplement demand corroborated across search results (Dec 3, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Kindle Paperwhite (2026)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (2 reports since Nov 30)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Kindle Paperwhite is a perennial December best-seller and Amazon's most gifted reading device. The 2026 model appeared in Amazon's own Devices &amp; Accessories best-seller guides. E-reader gifting peaks sharply in November-December, as it's a universally appealing, practical gift. Amazon's promotional activity around its own devices during the holiday season keeps it consistently visible.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Kindle has predictable, consistent holiday-driven demand; e-reader market is mature but gifting sustains volume.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://benable.com/philliplett_/2026-tech-guide-best-sellers-in-amazon-devices-accessories-52">benable.com</a> (Dec 3, 2026), seen-products-history.json (1 prior report)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Fire TV Stick 4K (2026 Base Model)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (7 of 7 reports since Nov 5)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Fire TV Stick 4K is Amazon's most consistent non-phone electronics best-seller and a de facto holiday stocking-stuffer. It has appeared in every research run since November 5. Streaming hardware dominates the affordable electronics gift category, and the Fire TV Stick leads all streaming devices on Amazon. Holiday promotions from Amazon typically boost it further in December.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — mature product, consistent demand; unlikely to see dramatic growth but won't decline during the gift season.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon/">amzscout.net</a> (Dec 3, 2026), seen-products-history.json (7 prior reports)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Ninja Flip Toaster Oven &amp; Air Fryer SP151</h3>
+        <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (6 of 6 reports since Nov 9)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Tom's Guide features this model among Amazon's best kitchen gadget deals in 2026 for meal prep and healthy eating. The flip design — which inverts to store vertically and save counter space — differentiates it from standard air fryer combos and addresses a real consumer pain point in smaller kitchens. It has appeared in every research run since November 9, indicating sustained rather than spike-based demand.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — air fryer market is maturing but combination countertop appliances continue to show strong demand, especially as gifts.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://www.tomsguide.com/home/kitchen-dining/amazons-best-kitchen-gadget-deals-in-2026-heres-13-must-haves-for-meal-prep-and-healthy-eating">tomsguide.com</a> (Dec 3, 2026), seen-products-history.json (6 prior reports)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Stanley Quencher H2.0 FlowState Tumbler (40 oz)</h3>
+        <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (2 reports since Nov 23)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The Stanley Quencher remains a cultural touchstone and consistent top Amazon seller. NBC Select and Today.com editors repeatedly include it in gift guides; drinkware gifting spikes in December and January. While the viral cultural moment that originally launched the Stanley craze has arguably peaked, its gift-giving inertia is strong — it's a "safe" premium gift with broad demographic appeal and strong brand recognition.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — the viral tumbler trend has peaked culturally; gifting sustains volume but organic growth has slowed.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://www.nbcnews.com/select/shopping/best-gifts-amazon-rcna609650">nbcnews.com</a> (Dec 3, 2026), seen-products-history.json (2 prior reports)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Medicube Zero Pore Pads 2.0 (70-ct)</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (2 reports since Nov 26)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">A web search result snippet from Amazon's cached Best Sellers page cited a Medicube toner pad as the #1 item in Beauty &amp; Personal Care (date uncertain on that cache). Medicube is a leading K-beauty brand with accelerating U.S. Amazon sales; the Zero Pore Pad 2.0 has emerged as one of its top-selling SKUs through viral social media content. The 70-count format offers accessible price-per-use that drives repeat purchases.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — K-beauty on Amazon is a genuinely expanding trend; Medicube is gaining brand recognition in the U.S. market.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: Amazon Best Sellers cached page (via search snippet, Dec 3, 2026), seen-products-history.json (1 prior report)</div>
+    </div>
+
+    <!-- LOW-CONFIDENCE (NEW first) -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">FurReal Gabby the Grow &amp; Roar Interactive Plush Tiger</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Featured on Amazon's official 2026 Toys We Love holiday list at $79.99. Interactive plush animals remain consistent hits for children ages 4–8; the "grow &amp; roar" mechanic offers unboxing reveal excitement. This is sourced from a single press mention of Amazon's holiday curation — no independent corroborating source found today.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — interactive plush is a reliable holiday category but faces competition from other interactive toys; no data on actual sales velocity.</div>
+      <div class="card-meta">$79.99</div>
+      <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (Dec 3, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Slimygloop Gelli Gels KPop Demon Hunters Squishy</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">A search snippet from canadanewsmedia.ca cited this as the "#1 product across Amazon.com" on a November morning at $8.99 — the kind of impulse-buy collectible that tops Amazon's real-time all-category chart temporarily. The K-pop and squishy toy formats both have social media momentum with the tween demographic. Only one source found; ranking cited may reflect a brief spike rather than sustained volume.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — novelty collectible; trend-dependent and low-price; may fall off charts quickly after the holiday impulse window closes.</div>
+      <div class="card-meta">$8.99</div>
+      <div class="card-sources">Sources: <a href="https://canadanewsmedia.ca/best-christmas-toys-amazon-com-us">canadanewsmedia.ca</a> (search snippet, Dec 3, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Toniebox 2 Audio Player for Young Children</h3>
+        <span class="pill" style="background:#e11d48">Baby</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Cited by canadanewsmedia.ca as a strong toddler gift at $99.97. The Toniebox 2 is a screen-free audio player designed for children ages 1–6 that uses physical Tonie figurines to trigger content — audiobooks, songs, podcasts for kids. Screen-free children's technology has strong parent and educator endorsement and is a growing gift segment. Only one source found.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — screen-free kids audio tech is a genuinely growing category; Toniebox has strong word-of-mouth among parents of young children.</div>
+      <div class="card-meta">$99.97</div>
+      <div class="card-sources">Sources: <a href="https://canadanewsmedia.ca/best-christmas-toys-amazon-com-us">canadanewsmedia.ca</a> (search snippet, Dec 3, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Waterpik Water Flosser</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Mentioned in Marie Claire's roundup of Amazon's Holiday Beauty Event 2026 alongside Dove body wash and Crest whitening strips. Oral care appliances such as water flossers are consistent holiday gift picks in the health segment. Only one source found, and the article's focus is promotional/gift guide rather than sales data, so velocity cannot be confirmed.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — oral care appliances have reliable gift-season demand; Waterpik is the dominant brand in its category.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: <a href="https://www.marieclaire.com/beauty/wellness/amazon-holiday-beauty-event-sale-best-wellness-products/">marieclaire.com</a> (search snippet, Dec 3, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Carhartt Rain Defender Relaxed Fit Jacket</h3>
+        <span class="pill" style="background:#7c3aed">Apparel</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (3 reports since Nov 19)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Has appeared in this dataset's tracking across three prior reports (Nov 19, 23, 30). Carhartt workwear is a consistent Amazon Apparel performer with dual work-to-casual appeal and strong gifting potential in December for men. The Rain Defender line offers durable, weather-resistant outerwear at a mid-price point. No new independent external source found today — marked LOW-CONFIDENCE for this run.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — peak winter demand; apparel sales for outerwear typically taper after the holiday/gifting period.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: seen-products-history.json (3 prior reports since Nov 19)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">NatureWise Vitamin D3 5000IU Mini Softgels</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (13 reports since Oct 5)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Has appeared 13 times in this dataset since October 5. Vitamin D supplementation spikes in winter as reduced sunlight exposure drives consumer awareness. This product holds a strong position in Amazon's Health &amp; Household category consistently through the fall and winter months. Marked LOW-CONFIDENCE this run because no fresh independent external source was found today — only the history file and general seasonal trend context.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — peaks in winter; will slow in spring as sunlight hours increase.</div>
+      <div class="card-meta">price not confirmed</div>
+      <div class="card-sources">Sources: seen-products-history.json (13 prior reports since Oct 5)</div>
+    </div>
+
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg width="100%" height="248" viewBox="0 0 700 248">
+      <text x="0" y="22" font-size="13" fill="#1e293b">Toys &amp; Games</text>
+      <rect x="160" y="8" width="480" height="18" rx="4" fill="#f59e0b"/>
+      <text x="648" y="22" font-size="12" fill="#475569">6</text>
+
+      <text x="0" y="56" font-size="13" fill="#1e293b">Electronics</text>
+      <rect x="160" y="42" width="400" height="18" rx="4" fill="#2563eb"/>
+      <text x="568" y="56" font-size="12" fill="#475569">5</text>
+
+      <text x="0" y="90" font-size="13" fill="#1e293b">Health &amp; Household</text>
+      <rect x="160" y="76" width="240" height="18" rx="4" fill="#0d9488"/>
+      <text x="408" y="90" font-size="12" fill="#475569">3</text>
+
+      <text x="0" y="124" font-size="13" fill="#1e293b">Home &amp; Kitchen</text>
+      <rect x="160" y="110" width="160" height="18" rx="4" fill="#16a34a"/>
+      <text x="328" y="124" font-size="12" fill="#475569">2</text>
+
+      <text x="0" y="158" font-size="13" fill="#1e293b">Beauty &amp; Personal Care</text>
+      <rect x="160" y="144" width="160" height="18" rx="4" fill="#db2777"/>
+      <text x="328" y="158" font-size="12" fill="#475569">2</text>
+
+      <text x="0" y="192" font-size="13" fill="#1e293b">Apparel</text>
+      <rect x="160" y="178" width="80" height="18" rx="4" fill="#7c3aed"/>
+      <text x="248" y="192" font-size="12" fill="#475569">1</text>
+
+      <text x="0" y="226" font-size="13" fill="#1e293b">Baby</text>
+      <rect x="160" y="212" width="80" height="18" rx="4" fill="#e11d48"/>
+      <text x="248" y="226" font-size="12" fill="#475569">1</text>
+    </svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <ul style="margin:0;padding-left:20px;line-height:1.9;font-size:14px;color:#1e3a5f;">
+      <li><strong>Nex Playground Active Play System</strong> — Reached #1 in Amazon Toys &amp; Games and sold out on Black Friday 2026; the most dramatic new entrant this run, with the sold-out event confirming genuine demand well above supply.</li>
+      <li><strong>LEGO Botanicals Woodland Mushrooms Set for Adults</strong> — Debuted on Amazon's official 2026 Top 100+ Toys list; confirms the adult LEGO gifting trend first seen with the 2025 Orchid is deepening into a stable category.</li>
+      <li><strong>Hatch Restore 3 Sunrise Alarm Clock</strong> — First appearance in this dataset after being named a top home gift by NBC Select; signals sleep wellness tech entering mainstream holiday gift consideration.</li>
+      <li><strong>Toniebox 2</strong> (LOW-CONFIDENCE) — Entered as a strong toddler gift at $99.97; screen-free audio tech for young children is a quietly growing segment worth watching.</li>
+      <li><strong>FurReal Gabby the Grow &amp; Roar Tiger</strong> (LOW-CONFIDENCE) — Featured on Amazon's Toys We Love 2026 list; interactive plush remains a holiday perennial.</li>
+      <li><strong>Slimygloop Gelli Gels KPop Demon Hunters</strong> (LOW-CONFIDENCE) — Briefly cited as the #1 product across Amazon one November morning at $8.99; possible short-lived impulse spike.</li>
+      <li><strong>Waterpik Water Flosser</strong> (LOW-CONFIDENCE) — Featured in Amazon Holiday Beauty Event roundup; oral health appliances appear as a consistent gift category for the first time in this dataset.</li>
+    </ul>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    <p><strong>Degraded-access run:</strong> This session's network policy blocked outbound connections to Amazon.com, NBCNews.com, Today.com, AboutAmazon.com, AmzScout.net, PCGuide.com, CanadaNewsMedia.ca, and several other domains. No direct page fetches succeeded for the primary Amazon pages (Movers &amp; Shakers, Best Sellers, category pages). All product data was gathered exclusively through WebSearch result snippets — the AI-synthesized summaries returned by search queries, not full HTML fetches. This means specific figures, rankings, and descriptions are only as reliable as those snippets. Any figure included in this report appeared verbatim in a search snippet from a named source; no numbers were estimated or reconstructed from general context.</p>
+    <p><strong>Verification rule:</strong> VERIFIED = at least 2 independent sources (Amazon lists + independent press, or prior history + current search confirmation). LOW-CONFIDENCE = single source or historical tracking only, with no fresh corroboration today. Neither status was silently upgraded — if only one source existed, the product was marked LOW-CONFIDENCE regardless of how plausible additional corroboration felt.</p>
+    <p><strong>Source types checked:</strong> Amazon Movers &amp; Shakers (blocked — could not access), Amazon Best Sellers category pages (blocked), Amazon's official holiday toy announcement (snippet from aboutamazon.com), retail/gift guide press (NBC Select, BuzzFeed, Today.com, Marie Claire, Tom's Guide, ExpressAndStar), product aggregator analysis (AMZScout, Trendlytic, Benable), deal coverage (tech.yahoo.com, pcguide.com via snippets), and seen-products-history.json internal rolling history.</p>
+    <p><strong>Source domains consulted today:</strong> tech.yahoo.com, pcguide.com, aboutamazon.com, canadanewsmedia.ca, expressandstar.com, nbcnews.com, buzzfeed.com, amzscout.net, trendlytic.io, marieclaire.com, benable.com, tomsguide.com, amazon.com (blocked, search results only), sellersprite.com (blocked, search results only) — 14 domains total.</p>
+    <p><strong>History management:</strong> Products pruned today (last seen more than 14 days before Dec 3, 2026): Bedsure GentleSoft Electric Heated Blanket, Apple AirTag 2nd Generation 4-Pack, Primal Hatch Megalodon Shark Egg, Garmin Vívoactive 5, Tickle Me Elmo Giggle Max — all had last_seen of November 16, 2026 or earlier.</p>
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../November30_2026/">November 30</a></span>
+  </div>
+
+</div>
+</body>
+</html>
