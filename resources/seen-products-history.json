@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-07",
   "window_days": 14,
   "products": [
     {
@@ -21,12 +21,12 @@
       "name": "Nature's Way Sambucus Elderberry Gummies",
       "category": "Health & Household",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-09-07","2026-09-10","2026-09-14","2026-09-17","2026-09-21","2026-09-24",
         "2026-09-28","2026-10-01","2026-10-05","2026-10-12","2026-10-15","2026-10-19",
         "2026-10-22","2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12",
-        "2026-11-16","2026-11-19","2026-11-30","2026-12-03"
+        "2026-11-16","2026-11-19","2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -34,11 +34,11 @@
       "name": "Apple AirPods Pro 3",
       "category": "Electronics",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-10-01","2026-10-08","2026-10-12","2026-10-15","2026-10-19","2026-10-22",
         "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
-        "2026-11-23","2026-11-26","2026-11-30","2026-12-03"
+        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -46,11 +46,11 @@
       "name": "NatureWise Vitamin D3 5000IU Mini Softgels",
       "category": "Health & Household",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-10-05","2026-10-12","2026-10-15","2026-10-19","2026-10-22","2026-10-26",
         "2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16",
-        "2026-11-19","2026-12-03"
+        "2026-11-19","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -58,11 +58,11 @@
       "name": "Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-10-15","2026-10-19","2026-10-22","2026-10-26","2026-10-29","2026-11-02",
         "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19","2026-11-26",
-        "2026-11-30","2026-12-03"
+        "2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -70,10 +70,10 @@
       "name": "Pokémon TCG: 30th Celebration Elite Trainer Box",
       "category": "Toys & Games",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
-        "2026-11-23","2026-11-26","2026-11-30","2026-12-03"
+        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -84,17 +84,6 @@
       "last_seen": "2026-11-26",
       "seen_dates": [
         "2026-10-26","2026-11-05","2026-11-09","2026-11-23","2026-11-26"
-      ]
-    },
-    {
-      "key": "cerave-moisturizing-cream-19oz",
-      "name": "CeraVe Moisturizing Cream 19oz",
-      "category": "Beauty & Personal Care",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19",
-      "seen_dates": [
-        "2026-10-26","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16",
-        "2026-11-19"
       ]
     },
     {
@@ -122,10 +111,10 @@
       "name": "Amazon Fire TV Stick 4K (2026 / Base Model)",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19","2026-11-26",
-        "2026-11-30","2026-12-03"
+        "2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -143,9 +132,9 @@
       "name": "Bose QuietComfort Ultra Headphones 2nd Gen",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-11-05","2026-11-19","2026-11-23","2026-11-30"
+        "2026-11-05","2026-11-19","2026-11-23","2026-11-30","2026-12-07"
       ]
     },
     {
@@ -153,9 +142,10 @@
       "name": "LEGO Pokémon SMART Play Training House w/ Pikachu (72164)",
       "category": "Toys & Games",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-11-09","2026-11-19","2026-11-23","2026-11-26","2026-11-30","2026-12-03"
+        "2026-11-09","2026-11-19","2026-11-23","2026-11-26","2026-11-30","2026-12-03",
+        "2026-12-07"
       ]
     },
     {
@@ -163,20 +153,10 @@
       "name": "Ninja Flip Toaster Oven & Air Fryer SP151",
       "category": "Home & Kitchen",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-11-09","2026-11-12","2026-11-16","2026-11-19","2026-11-26","2026-11-30",
-        "2026-12-03"
-      ]
-    },
-    {
-      "key": "hothands-hand-warmers-bulk-pack",
-      "name": "HotHands Hand Warmers Bulk Pack (40-pair)",
-      "category": "Sports & Outdoors",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-11-19",
-      "seen_dates": [
-        "2026-11-09","2026-11-12","2026-11-16","2026-11-19"
+        "2026-12-03","2026-12-07"
       ]
     },
     {
@@ -200,36 +180,6 @@
       ]
     },
     {
-      "key": "beats-solo-4-wireless-headphones",
-      "name": "Beats Solo 4 Wireless On-Ear Headphones",
-      "category": "Electronics",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-19",
-      "seen_dates": [
-        "2026-11-16","2026-11-19"
-      ]
-    },
-    {
-      "key": "nothing-phone-3",
-      "name": "Nothing Phone (3)",
-      "category": "Electronics",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
-      "seen_dates": [
-        "2026-11-19"
-      ]
-    },
-    {
-      "key": "samsung-galaxy-s26-ultra",
-      "name": "Samsung Galaxy S26 Ultra",
-      "category": "Electronics",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
-      "seen_dates": [
-        "2026-11-19"
-      ]
-    },
-    {
       "key": "kitchenaid-artisan-stand-mixer",
       "name": "KitchenAid Artisan Stand Mixer",
       "category": "Home & Kitchen",
@@ -244,9 +194,9 @@
       "name": "Carhartt Rain Defender Relaxed Fit Jacket",
       "category": "Apparel",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-11-19","2026-11-23","2026-11-30","2026-12-03"
+        "2026-11-19","2026-11-23","2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -334,9 +284,9 @@
       "name": "Stanley Quencher H2.0 FlowState Tumbler (40 oz)",
       "category": "Home & Kitchen",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-11-23","2026-11-30","2026-12-03"
+        "2026-11-23","2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -374,9 +324,9 @@
       "name": "Medicube Zero Pore Pads 2.0 (70-ct)",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-11-26","2026-12-03"
+        "2026-11-26","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -394,9 +344,9 @@
       "name": "Nintendo Switch 2 + Mario Kart World Bundle",
       "category": "Electronics",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-11-30","2026-12-03"
+        "2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -424,9 +374,9 @@
       "name": "Amazon Kindle Paperwhite",
       "category": "Electronics",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-11-30","2026-12-03"
+        "2026-11-30","2026-12-03","2026-12-07"
       ]
     },
     {
@@ -454,9 +404,9 @@
       "name": "Premier Protein 30g High Protein Shake (12-pack)",
       "category": "Grocery",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-11-30"
+        "2026-11-30","2026-12-07"
       ]
     },
     {
@@ -464,9 +414,9 @@
       "name": "Nex Playground Active Play System",
       "category": "Toys & Games",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-12-03"
+        "2026-12-03","2026-12-07"
       ]
     },
     {
@@ -474,9 +424,9 @@
       "name": "LEGO Botanicals Woodland Mushrooms Building Set for Adults",
       "category": "Toys & Games",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-07",
       "seen_dates": [
-        "2026-12-03"
+        "2026-12-03","2026-12-07"
       ]
     },
     {
@@ -527,6 +477,66 @@
       "last_seen": "2026-12-03",
       "seen_dates": [
         "2026-12-03"
+      ]
+    },
+    {
+      "key": "owala-freesip-water-bottle",
+      "name": "Owala FreeSip Stainless Steel Water Bottle",
+      "category": "Sports & Outdoors",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "key": "laneige-lip-sleeping-mask",
+      "name": "LANEIGE Lip Sleeping Mask",
+      "category": "Beauty & Personal Care",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "key": "flip-7-card-game",
+      "name": "Flip 7 Card Game",
+      "category": "Toys & Games",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "key": "crayola-globbles",
+      "name": "Crayola Globbles 16-ct Squish & Fidget Toys",
+      "category": "Toys & Games",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "key": "lego-botanicals-rocking-plants",
+      "name": "LEGO Botanicals Rocking Plants 11506",
+      "category": "Toys & Games",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ]
+    },
+    {
+      "key": "ninja-dualzone-air-fryer",
+      "name": "Ninja DualZone 8-Qt Air Fryer",
+      "category": "Home & Kitchen",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
       ]
     }
   ]
