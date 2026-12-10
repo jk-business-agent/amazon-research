@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — December 10, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">December 10, 2026</div>
+    <span class="badge">Public web research · Cross-verified · 25 sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary">December 10 marks the final pre-Christmas sprint — 15 days to go — and this run operated in fully degraded mode: amazon.com and all major media/tracker domains were blocked by the network proxy, so all findings derive from WebSearch result snippets across 25 secondary source domains. Electronics dominate this report, led by the Oura Ring 5 as the season's most remarkable breakout story: US search interest jumped from roughly 5,400 monthly searches in October 2025 to approximately 450,000 in October 2026 (per Rising Trends), and the ring's first-ever major Black Friday price cut to $299 drove it to the confirmed top of Amazon's smart-ring category. Two new toy entrants — Tickle Me Elmo Giggle Max and Pikachu Puppetronic — are both on Amazon's official 2026 Toys We Love list and multiple hot-toy guides, reflecting the dual power of nostalgia (Elmo) and franchise dominance (Pokémon) in driving holiday toy volume. K-beauty's structural presence on Amazon continues: Laneige's Lip Sleeping Mask recorded 90,000+ units bought in the past month at $18.40 (per Rising Trends), confirming it as a mass-market beauty staple at a stocking-stuffer price point. Amazon's Last-Minute Gifts sale launched December 9 with up to 45% off across six categories, adding purchase momentum that is expected to accelerate through December 24.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">17</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">2</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">15</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">13</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">4</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">6</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+
+    <!-- NEW + VERIFIED first -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Tickle Me Elmo Giggle Max</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Amazon's official 2026 Toys We Love list and Toy Insider's Hot 20 both feature this updated Elmo — nostalgia-driven gifting meets a trusted holiday perennial. The giggling, full-body-shaking plush resonates with parents who remember the original 1996 craze, making it one of the season's clearest multi-generational gifting signals.</div>
+      <div class="card-meta">Price: ~$29–$39.99 &middot; Segment: Interactive plush / holiday toys &middot; Growth: Likely Seasonal Dip</div>
+      <div class="card-sources">Sources: <a href="https://aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026" target="_blank">aboutamazon.com</a> (Toys We Love 2026), <a href="https://toybook.com/amazon-top-100-toys-2026/" target="_blank">toybook.com</a> (Hot 100 Toys), <a href="https://risingtrends.co/blog/trending-toys" target="_blank">risingtrends.co</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Pikachu Puppetronic</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">An interactive robotic Pokémon plush that moves, blinks, and reacts to touch — on Amazon's official 2026 Toys We Love list and multiple hot-toy guides. Pokémon's 30th anniversary in 2026 is amplifying demand for the brand across every category, from TCG to LEGO to this interactive plush at ~$79.</div>
+      <div class="card-meta">Price: ~$79 &middot; Segment: Robotic interactive toys / franchise gifting &middot; Growth: Likely Seasonal Dip</div>
+      <div class="card-sources">Sources: <a href="https://aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026" target="_blank">aboutamazon.com</a> (Toys We Love 2026), <a href="https://piratesandprincesses.net/hottest-christmas-toys-of-2026-what-to-grab-before-they-sell-out/" target="_blank">piratesandprincesses.net</a></div>
+    </div>
+
+    <!-- RECURRING + VERIFIED -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Oura Ring 5</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 1/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The season's most dramatic search-interest breakout: US monthly searches jumped from ~5,400 in October 2025 to ~450,000 in October 2026 (Rising Trends), and the ring's first-ever major Black Friday price cut to $299 drove it to the confirmed top of Amazon's smart-ring category. PCGuide and Gizmodo both confirm it as the best-selling smart ring on Amazon right now. 4.4-star rating confirmed by Android Authority.</div>
+      <div class="card-meta">Price: $299 (sale from $399, 25% off) &middot; Segment: Wearable health tech &middot; Growth: Strong Growth</div>
+      <div class="card-sources">Sources: <a href="https://pcguide.com/deals/best-selling-smart-ring-gets-its-first-major-price-cut-in-amazon-black-friday-deal/" target="_blank">pcguide.com</a>, <a href="https://gizmodo.com/the-oura-ring-5-is-basically-an-apple-watch-for-people-who-hate-wearing-watches-now-at-a-record-low-2000844043" target="_blank">gizmodo.com</a>, <a href="https://androidauthority.com/oura-ring-5-deal-black-friday-3737242/" target="_blank">androidauthority.com</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple AirPods Pro 3</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 4/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">#1 Best Seller in Amazon Earbud &amp; In-Ear Headphones, confirmed by Gizmodo as "best-selling earbuds on Amazon right now." Wccftech reports 10,000+ units/month. Black Friday pricing at $149 (from $249) made this the season's clearest Electronics impulse buy — now holding at ~$149–$199 through the holiday stretch.</div>
+      <div class="card-meta">Price: ~$149–$199 (sale from $249) &middot; Segment: Premium wireless audio &middot; Growth: Strong Growth</div>
+      <div class="card-sources">Sources: <a href="https://wccftech.com/airpods-pro-3-amazon-deal-179/" target="_blank">wccftech.com</a>, <a href="https://gizmodo.com/amazon-has-zero-respect-for-the-airpods-pro-3-now-40-off-while-apple-still-charges-full-price-2000845214" target="_blank">gizmodo.com</a>, <a href="https://macworld.com/article/3294035/we-cant-believe-apples-airpods-pro-3-are-down-to-150-for-black-friday.html" target="_blank">macworld.com</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nintendo Switch 2 + Mario Kart World Bundle</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 3/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">$499 at Amazon and confirmed by Tom's Guide, GamesRadar, and TechRadar as the season's top gaming bundle. Minor delivery delays at Amazon are signaling strong ongoing demand — a classic holiday supply-pressure indicator for a system that launched in 2026 and has been the gaming market's dominant story all year.</div>
+      <div class="card-meta">Price: $499 &middot; Segment: Gaming consoles / holiday bundles &middot; Growth: Steady</div>
+      <div class="card-sources">Sources: <a href="https://tomsguide.com/gaming/nintendo/nintendo-switch-2-holiday-deals-get-up-to-58-percent-off-must-play-games-save-with-console-bundles-and-more" target="_blank">tomsguide.com</a>, <a href="https://gamesradar.com/hardware/amazon-just-dropped-the-best-nintendo-switch-2-bundle-ive-seen-yet-with-big-savings-on-donkey-kong-bananza" target="_blank">gamesradar.com</a>, <a href="https://techradar.com/live/news/nintendo-switch-black-friday-2026-nov-25" target="_blank">techradar.com</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple Watch Series 12</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 2/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Top-2 trending tech product in December 2026 per Rising Trends, with Tom's Guide and TechRadar confirming holiday pricing at $299 for the 42mm model ($100 off $399). Apple's watch continues to anchor gift-list spending at a price point that works across couples and families — the definitive smartwatch gift at a holiday-sale floor.</div>
+      <div class="card-meta">Price: ~$299 (42mm, sale from $399) &middot; Segment: Smartwatches / wearables &middot; Growth: Strong Growth</div>
+      <div class="card-sources">Sources: <a href="https://risingtrends.co/blog/trending-tech-products" target="_blank">risingtrends.co</a>, <a href="https://tomsguide.com/live/news/black-friday-amazon-deals-tuesday-november-18-2026" target="_blank">tomsguide.com</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Hatch Restore 3 Sunrise Alarm Clock &amp; Sound Machine</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 1/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">60,000+ units bought in the past month in the smart lights category per Rising Trends — an extraordinary throughput figure for a premium sleep-tech device. Sleep wellness is one of 2026's fastest-growing consumer segments, and Hatch Restore 3 sits at its premium end, featured in Today.com's Amazon Top 100 Gifts list as a go-to for self-care gifting.</div>
+      <div class="card-meta">Price: not confirmed in sources &middot; Segment: Sleep wellness tech &middot; Growth: Strong Growth</div>
+      <div class="card-sources">Sources: <a href="https://risingtrends.co/blog/trending-gifts" target="_blank">risingtrends.co</a>, <a href="https://today.com/shop/amazon-top-100-gifts-2026-rcna607829" target="_blank">today.com</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Kindle Paperwhite</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 3/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Amazon's own device sale is running through the holiday stretch with the Paperwhite at $129.99 (Fox News, Nov 28) and featured in a Dec 8 book-lover gift guide (Canada News Media) at $199.99. Amazon's Last-Minute Gifts sale launched Dec 9 with up to 45% off across devices, further accelerating this perennial gifting staple.</div>
+      <div class="card-meta">Price: $129.99–$199.99 &middot; Segment: E-readers / Amazon devices &middot; Growth: Steady</div>
+      <div class="card-sources">Sources: <a href="https://foxnews.com/deals/amazons-devices-black-friday-deals.print" target="_blank">foxnews.com</a> (Nov 28, 2026), <a href="https://canadanewsmedia.ca/last-minute-gifts-for-book-lovers-us" target="_blank">canadanewsmedia.ca</a> (Dec 8, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Fire TV Stick 4K</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 4/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">The 4K model has been down to ~$30 (25% off) since Black Friday per Fox News (Nov 28), and Dealnews confirms the newest 4K model at ~$40 off. At this price range it functions as a streaming-upgrade stocking stuffer — one of the most consistent double-digit-report performers in this archive at any time of year.</div>
+      <div class="card-meta">Price: ~$30–$50 &middot; Segment: Streaming media players / Amazon devices &middot; Growth: Steady</div>
+      <div class="card-sources">Sources: <a href="https://foxnews.com/deals/amazons-devices-black-friday-deals.print" target="_blank">foxnews.com</a> (Nov 28, 2026), <a href="https://dealnews.com/Amazon-Black-Friday-Device-Deals-on-Kindle-Echo-Ring-Up-to-60-off-free-shipping-w-Prime/22438094.html" target="_blank">dealnews.com</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">LEGO Pokémon SMART Play Training House w/ Pikachu</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 4/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Featured on Amazon's Toys We Love 2026 list and confirmed by Rising Trends as part of the LEGO Smart Brick category seeing 820% YoY US search growth. This set bridges Pokémon's 30th anniversary moment with LEGO's new interactive technology, hitting the sweet spot where kids' toys earn adult gift-buyer confidence.</div>
+      <div class="card-meta">Price: not confirmed in sources &middot; Segment: Interactive building sets / franchise toys &middot; Growth: Strong Growth</div>
+      <div class="card-sources">Sources: <a href="https://aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026" target="_blank">aboutamazon.com</a>, <a href="https://risingtrends.co/blog/trending-toys" target="_blank">risingtrends.co</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nex Playground Active Play System</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 2/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Named most often on major retailer holiday gift lists this season per Rising Trends and confirmed by NewsBreak as one of Amazon's 25 most-loved customer gifts of 2026. The active-play concept — combining physical movement with game mechanics — resonates with parents anxious about screen time and aligns with the broader "active entertainment" trend.</div>
+      <div class="card-meta">Price: not confirmed in sources &middot; Segment: Active play / edutainment systems &middot; Growth: Strong Growth</div>
+      <div class="card-sources">Sources: <a href="https://risingtrends.co/blog/trending-toys" target="_blank">risingtrends.co</a>, <a href="https://newsbreak.com/news/5048397291228-the-25-amazon-customer-most-loved-gifts-of-2026-are-here-to-simplify-your-shopping-this-year" target="_blank">newsbreak.com</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">LANEIGE Lip Sleeping Mask</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 1/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">90,000+ units bought in the past month at $18.40 per Rising Trends — the highest single-product throughput for a prestige beauty item in this archive. At that price, it functions as the dominant stocking stuffer in the K-beauty segment, confirming what has been building in this archive since summer: Korean lip care is now a mass-market American staple.</div>
+      <div class="card-meta">Price: $18.40 &middot; Segment: Korean beauty / lip care &middot; Growth: Strong Growth</div>
+      <div class="card-sources">Sources: <a href="https://risingtrends.co/blog/trending-gifts" target="_blank">risingtrends.co</a>, <a href="https://amzscout.net/blog/best-selling-products-on-amazon/" target="_blank">amzscout.net</a></div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Owala FreeSip Stainless Steel Water Bottle</h3>
+        <span class="pill" style="background:#ea580c">Sports &amp; Outdoors</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 1/4 recent runs</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Trendlytic confirmed the Owala FreeSip 24 oz Black Cherry as #1 in Amazon Sports &amp; Outdoors on November 9. Multiple December 2026 gift guide roundups (accio.com, Rising Trends) confirm its continued presence at the top. This archive has tracked Owala's displacement of Stanley as the leading hydration brand — the December data continues to validate that shift.</div>
+      <div class="card-meta">Price: ~$30–$45 &middot; Segment: Drinkware / hydration &middot; Growth: Steady</div>
+      <div class="card-sources">Sources: <a href="https://trendlytic.io/blog/best-selling-items-on-amazon" target="_blank">trendlytic.io</a>, <a href="https://accio.com/wow/business-best-selling-christmas-gifts-on-amazon.html" target="_blank">accio.com</a></div>
+    </div>
+
+    <!-- LOW-CONFIDENCE last -->
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 4/4 recent runs</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">AMZScout's 2026 annual data places it as the category leader in facial treatments by unit volume. No Amazon-specific December 2026 data was accessible this run — confidence downgraded accordingly. The product has held 4/4 recent runs in this archive, suggesting continued volume that the data gap cannot confirm for today specifically.</div>
+      <div class="card-meta">Price: ~$12–$15 &middot; Segment: Skincare / acne treatment &middot; Growth: Steady</div>
+      <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon/" target="_blank">amzscout.net</a> (annual 2026 data only — not December-specific)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nature's Way Sambucus Elderberry Gummies</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 3/4 recent runs</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Listed as a top-selling immune supplement in December 2026 category pages at Walmart and Target, consistent with elderberry's annual cold/flu season peak. No Amazon-specific December data was accessible, so this remains LOW-CONFIDENCE despite 24+ total archive appearances — the archive's longest continuous wellness streak.</div>
+      <div class="card-meta">Price: ~$15/60-ct &middot; Segment: Immune support supplements &middot; Growth: Likely Seasonal Dip</div>
+      <div class="card-sources">Sources: walmart.com (immune supplement category, Dec 2026), target.com (organic elderberry supplement, Dec 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">NatureWise Vitamin D3 5000IU Mini Softgels</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 2/4 recent runs</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">AMZScout 2026 category data confirms Health &amp; Household supplement leaders; Vitamin D demand peaks in fall/winter as sun exposure drops across northern U.S. cities. Data is annual rather than December-specific, warranting LOW-CONFIDENCE. This product has appeared in 15+ archive runs — a structural rather than seasonal performer.</div>
+      <div class="card-meta">Price: not confirmed in sources &middot; Segment: Vitamins / immune health supplements &middot; Growth: Likely Seasonal Dip</div>
+      <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon/" target="_blank">amzscout.net</a> (annual 2026 data only)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Premier Protein 30g High Protein Shake (12-pack)</h3>
+        <span class="pill" style="background:#65a30d">Grocery</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING &middot; 2/4 recent runs</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Webotee's December 2026 most-bought list includes protein shakes as a leading Grocery category. The GLP-1 drug wave (Ozempic, Wegovy) is driving structural category expansion for high-protein convenience foods, pushing Premier Protein beyond gym-goers into the mainstream diet-management market. Data is not Amazon-specific.</div>
+      <div class="card-meta">Price: not confirmed in sources &middot; Segment: Protein / meal replacement shakes &middot; Growth: Steady</div>
+      <div class="card-sources">Sources: <a href="https://webotee.com/intelligence/most-bought-items-on-amazon" target="_blank">webotee.com</a> (Dec 2026 most-bought list)</div>
+    </div>
+
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg viewBox="0 0 700 214" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;font-family:inherit">
+      <text x="195" y="22" text-anchor="end" font-size="13" fill="#334155">Electronics</text>
+      <rect x="200" y="8" width="448" height="20" rx="4" fill="#2563eb"/>
+      <text x="656" y="22" font-size="12" fill="#334155">7</text>
+
+      <text x="195" y="56" text-anchor="end" font-size="13" fill="#334155">Toys &amp; Games</text>
+      <rect x="200" y="42" width="256" height="20" rx="4" fill="#f59e0b"/>
+      <text x="464" y="56" font-size="12" fill="#334155">4</text>
+
+      <text x="195" y="90" text-anchor="end" font-size="13" fill="#334155">Beauty &amp; Personal Care</text>
+      <rect x="200" y="76" width="128" height="20" rx="4" fill="#db2777"/>
+      <text x="336" y="90" font-size="12" fill="#334155">2</text>
+
+      <text x="195" y="124" text-anchor="end" font-size="13" fill="#334155">Health &amp; Household</text>
+      <rect x="200" y="110" width="128" height="20" rx="4" fill="#0d9488"/>
+      <text x="336" y="124" font-size="12" fill="#334155">2</text>
+
+      <text x="195" y="158" text-anchor="end" font-size="13" fill="#334155">Sports &amp; Outdoors</text>
+      <rect x="200" y="144" width="64" height="20" rx="4" fill="#ea580c"/>
+      <text x="272" y="158" font-size="12" fill="#334155">1</text>
+
+      <text x="195" y="192" text-anchor="end" font-size="13" fill="#334155">Grocery</text>
+      <rect x="200" y="178" width="64" height="20" rx="4" fill="#65a30d"/>
+      <text x="272" y="192" font-size="12" fill="#334155">1</text>
+    </svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <h3 style="margin:0 0 14px;font-size:16px;color:#1e3a8a">2 New Entrants — December 10, 2026</h3>
+    <div style="display:flex;gap:16px;flex-wrap:wrap">
+      <div style="flex:1 1 280px;background:#fff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px">
+        <div style="font-weight:700;font-size:15px;margin-bottom:6px">Tickle Me Elmo Giggle Max</div>
+        <div style="font-size:13px;color:#334155;line-height:1.5">Toys &amp; Games &middot; ~$29–$39.99 &middot; On Amazon's official 2026 Toys We Love list and Toy Insider Hot 20. Nostalgia-driven gifting meets holiday perennial — parents who grew up with the 1996 original are the primary buyer. First archive appearance since pruning after November run.</div>
+      </div>
+      <div style="flex:1 1 280px;background:#fff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 16px">
+        <div style="font-weight:700;font-size:15px;margin-bottom:6px">Pikachu Puppetronic</div>
+        <div style="font-size:13px;color:#334155;line-height:1.5">Toys &amp; Games &middot; ~$79 &middot; Interactive robotic Pokémon plush — moves, blinks, reacts to touch. On Amazon's Toys We Love 2026 list. Pokémon's 30th anniversary season is amplifying every product in the franchise, from TCG to LEGO to this interactive plush. First archive appearance.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    <p><strong>Research method:</strong> Fully degraded-mode run. Amazon.com and all major media/tracker domains (tomsguide.com, techradar.com, gizmodo.com, nbcnews.com, risingtrends.co, dealnews.com, amzscout.net, trendlytic.io, and others) were blocked by the cloud environment's network proxy throughout this session. All findings derive entirely from WebSearch result snippets across 25 secondary source domains. No direct page fetches succeeded for primary sources.</p>
+    <p><strong>Verification standard:</strong> VERIFIED = at least 2 independent source domains corroborate the product's claim. LOW-CONFIDENCE = only 1 source domain accessible, or available data is annual rather than December-specific. No specific numbers (sales rank, units sold, revenue) were cited without appearing verbatim in a source snippet.</p>
+    <p><strong>NEW vs. RECURRING:</strong> Product status is determined by cross-referencing today's shortlist against <code>resources/seen-products-history.json</code>, a 14-day rolling window. Products last seen more than 14 days ago (before November 26, 2026) are classified as NEW on re-entry.</p>
+    <p><strong>History pruned today:</strong> 5 entries removed (last_seen 2026-11-23, outside the 14-day window as of December 10): KitchenAid Artisan Stand Mixer, Amazon Echo Time, Beats Studio Pro, Kindle Scribe Colorsoft, HexClad 10-Inch Hybrid Pan.</p>
+    <p><strong>Source domains consulted (25):</strong> aboutamazon.com, pcguide.com, gizmodo.com, androidauthority.com, macworld.com, wccftech.com, tomsguide.com, gamesradar.com, techradar.com, risingtrends.co, foxnews.com, canadanewsmedia.ca, dealnews.com, toybook.com, piratesandprincesses.net, amzscout.net, trendlytic.io, accio.com, newsbreak.com, today.com, walmart.com, target.com, webotee.com, adobe.com (Cyber Monday analytics), cbsnews.com.</p>
+    <p><strong>Date context:</strong> December 10, 2026 &middot; 15 days to Christmas &middot; Amazon Last-Minute Gifts sale active (launched Dec 9, up to 45% off).</p>
+    <p><em>Judgment calls this run: Oura Ring 5 search-interest figures (5,400 → 450,000/month) are from Rising Trends snippets and are cited as approximate per the source. Where prices disagreed across sources, the range is reported rather than a single figure. Products with only annual-data sources are marked LOW-CONFIDENCE rather than excluded, to preserve continuity of recurring streaks for future verification.</em></p>
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../December7_2026/">December 7</a></span>
+  </div>
+
+</div>
+</body>
+</html>

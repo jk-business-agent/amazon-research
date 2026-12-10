@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-10",
   "window_days": 14,
   "products": [
     {
@@ -21,12 +21,12 @@
       "name": "Nature's Way Sambucus Elderberry Gummies",
       "category": "Health & Household",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
         "2026-09-07","2026-09-10","2026-09-14","2026-09-17","2026-09-21","2026-09-24",
         "2026-09-28","2026-10-01","2026-10-05","2026-10-12","2026-10-15","2026-10-19",
         "2026-10-22","2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12",
-        "2026-11-16","2026-11-19","2026-11-30","2026-12-03","2026-12-07"
+        "2026-11-16","2026-11-19","2026-11-30","2026-12-03","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -34,11 +34,11 @@
       "name": "Apple AirPods Pro 3",
       "category": "Electronics",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
         "2026-10-01","2026-10-08","2026-10-12","2026-10-15","2026-10-19","2026-10-22",
         "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
-        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07"
+        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -46,11 +46,11 @@
       "name": "NatureWise Vitamin D3 5000IU Mini Softgels",
       "category": "Health & Household",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
         "2026-10-05","2026-10-12","2026-10-15","2026-10-19","2026-10-22","2026-10-26",
         "2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16",
-        "2026-11-19","2026-12-03","2026-12-07"
+        "2026-11-19","2026-12-03","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -58,11 +58,11 @@
       "name": "Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
         "2026-10-15","2026-10-19","2026-10-22","2026-10-26","2026-10-29","2026-11-02",
         "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19","2026-11-26",
-        "2026-11-30","2026-12-03","2026-12-07"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -91,9 +91,9 @@
       "name": "Apple Watch Series 12",
       "category": "Electronics",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-10-29","2026-11-09","2026-11-23","2026-11-26","2026-11-30"
+        "2026-10-29","2026-11-09","2026-11-23","2026-11-26","2026-11-30","2026-12-10"
       ]
     },
     {
@@ -111,10 +111,10 @@
       "name": "Amazon Fire TV Stick 4K (2026 / Base Model)",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
         "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19","2026-11-26",
-        "2026-11-30","2026-12-03","2026-12-07"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -142,10 +142,10 @@
       "name": "LEGO Pokémon SMART Play Training House w/ Pikachu (72164)",
       "category": "Toys & Games",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
         "2026-11-09","2026-11-19","2026-11-23","2026-11-26","2026-11-30","2026-12-03",
-        "2026-12-07"
+        "2026-12-07","2026-12-10"
       ]
     },
     {
@@ -180,16 +180,6 @@
       ]
     },
     {
-      "key": "kitchenaid-artisan-stand-mixer",
-      "name": "KitchenAid Artisan Stand Mixer",
-      "category": "Home & Kitchen",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-23",
-      "seen_dates": [
-        "2026-11-19","2026-11-23"
-      ]
-    },
-    {
       "key": "carhartt-rain-defender-jacket",
       "name": "Carhartt Rain Defender Relaxed Fit Jacket",
       "category": "Apparel",
@@ -197,16 +187,6 @@
       "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-11-19","2026-11-23","2026-11-30","2026-12-03","2026-12-07"
-      ]
-    },
-    {
-      "key": "amazon-echo-time",
-      "name": "Amazon Echo Time (Smart Alarm & Home Hub)",
-      "category": "Electronics",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_dates": [
-        "2026-11-23"
       ]
     },
     {
@@ -220,33 +200,13 @@
       ]
     },
     {
-      "key": "beats-studio-pro",
-      "name": "Beats Studio Pro Wireless Headphones",
-      "category": "Electronics",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_dates": [
-        "2026-11-23"
-      ]
-    },
-    {
       "key": "oura-ring-5",
       "name": "Oura Ring 5",
       "category": "Electronics",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-11-23","2026-11-26"
-      ]
-    },
-    {
-      "key": "kindle-scribe-colorsoft",
-      "name": "Kindle Scribe Colorsoft (Color E-Ink Writer)",
-      "category": "Electronics",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_dates": [
-        "2026-11-23"
+        "2026-11-23","2026-11-26","2026-12-10"
       ]
     },
     {
@@ -267,16 +227,6 @@
       "last_seen": "2026-11-26",
       "seen_dates": [
         "2026-11-23","2026-11-26"
-      ]
-    },
-    {
-      "key": "hexclad-10in-nonstick-pan",
-      "name": "HexClad 10-Inch Hybrid Nonstick Pan",
-      "category": "Home & Kitchen",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "seen_dates": [
-        "2026-11-23"
       ]
     },
     {
@@ -344,9 +294,9 @@
       "name": "Nintendo Switch 2 + Mario Kart World Bundle",
       "category": "Electronics",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-11-30","2026-12-03","2026-12-07"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -374,9 +324,9 @@
       "name": "Amazon Kindle Paperwhite",
       "category": "Electronics",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-11-30","2026-12-03","2026-12-07"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -404,9 +354,9 @@
       "name": "Premier Protein 30g High Protein Shake (12-pack)",
       "category": "Grocery",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-11-30","2026-12-07"
+        "2026-11-30","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -414,9 +364,9 @@
       "name": "Nex Playground Active Play System",
       "category": "Toys & Games",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-12-03","2026-12-07"
+        "2026-12-03","2026-12-07","2026-12-10"
       ]
     },
     {
@@ -434,9 +384,9 @@
       "name": "Hatch Restore 3 Sunrise Alarm Clock & Sound Machine",
       "category": "Electronics",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-12-03"
+        "2026-12-03","2026-12-10"
       ]
     },
     {
@@ -484,9 +434,9 @@
       "name": "Owala FreeSip Stainless Steel Water Bottle",
       "category": "Sports & Outdoors",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-12-07"
+        "2026-12-07","2026-12-10"
       ]
     },
     {
@@ -494,9 +444,9 @@
       "name": "LANEIGE Lip Sleeping Mask",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "seen_dates": [
-        "2026-12-07"
+        "2026-12-07","2026-12-10"
       ]
     },
     {
@@ -537,6 +487,26 @@
       "last_seen": "2026-12-07",
       "seen_dates": [
         "2026-12-07"
+      ]
+    },
+    {
+      "key": "tickle-me-elmo-giggle-max",
+      "name": "Tickle Me Elmo Giggle Max",
+      "category": "Toys & Games",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "seen_dates": [
+        "2026-12-10"
+      ]
+    },
+    {
+      "key": "pikachu-puppetronic",
+      "name": "Pikachu Puppetronic",
+      "category": "Toys & Games",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "seen_dates": [
+        "2026-12-10"
       ]
     }
   ]
