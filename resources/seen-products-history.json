@@ -1,32 +1,19 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-14",
   "window_days": 14,
   "products": [
-    {
-      "key": "hanes-ecosmart-fleece-hoodie",
-      "name": "Hanes EcoSmart Fleece Hoodie",
-      "category": "Apparel",
-      "first_seen": "2026-08-10",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-08-10","2026-08-20","2026-08-24","2026-08-27","2026-09-03","2026-09-07",
-        "2026-09-14","2026-09-17","2026-09-21","2026-09-24","2026-09-28","2026-10-01",
-        "2026-10-05","2026-10-15","2026-10-19","2026-10-22","2026-10-26","2026-10-29",
-        "2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
-        "2026-11-26"
-      ]
-    },
     {
       "key": "natures-way-sambucus-elderberry-gummies",
       "name": "Nature's Way Sambucus Elderberry Gummies",
       "category": "Health & Household",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
         "2026-09-07","2026-09-10","2026-09-14","2026-09-17","2026-09-21","2026-09-24",
         "2026-09-28","2026-10-01","2026-10-05","2026-10-12","2026-10-15","2026-10-19",
         "2026-10-22","2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12",
-        "2026-11-16","2026-11-19","2026-11-30","2026-12-03","2026-12-07","2026-12-10"
+        "2026-11-16","2026-11-19","2026-11-30","2026-12-03","2026-12-07","2026-12-10",
+        "2026-12-14"
       ]
     },
     {
@@ -34,11 +21,12 @@
       "name": "Apple AirPods Pro 3",
       "category": "Electronics",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
         "2026-10-01","2026-10-08","2026-10-12","2026-10-15","2026-10-19","2026-10-22",
         "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
-        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07","2026-12-10"
+        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07","2026-12-10",
+        "2026-12-14"
       ]
     },
     {
@@ -46,11 +34,11 @@
       "name": "NatureWise Vitamin D3 5000IU Mini Softgels",
       "category": "Health & Household",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
         "2026-10-05","2026-10-12","2026-10-15","2026-10-19","2026-10-22","2026-10-26",
         "2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16",
-        "2026-11-19","2026-12-03","2026-12-07","2026-12-10"
+        "2026-11-19","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -58,11 +46,11 @@
       "name": "Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
         "2026-10-15","2026-10-19","2026-10-22","2026-10-26","2026-10-29","2026-11-02",
         "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19","2026-11-26",
-        "2026-11-30","2026-12-03","2026-12-07","2026-12-10"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -70,20 +58,10 @@
       "name": "Pokémon TCG: 30th Celebration Elite Trainer Box",
       "category": "Toys & Games",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "seen_dates": [
         "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
-        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07"
-      ]
-    },
-    {
-      "key": "ninja-creami-ice-cream-maker",
-      "name": "Ninja CREAMi Ice Cream Maker (NC299AMZ)",
-      "category": "Home & Kitchen",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-10-26","2026-11-05","2026-11-09","2026-11-23","2026-11-26"
+        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07","2026-12-14"
       ]
     },
     {
@@ -91,19 +69,10 @@
       "name": "Apple Watch Series 12",
       "category": "Electronics",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-10-29","2026-11-09","2026-11-23","2026-11-26","2026-11-30","2026-12-10"
-      ]
-    },
-    {
-      "key": "mattel-kpop-demon-hunters-rumi",
-      "name": "Mattel K-pop Demon Hunters Rumi Doll",
-      "category": "Toys & Games",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-02","2026-11-05","2026-11-09","2026-11-19","2026-11-23","2026-11-26"
+        "2026-10-29","2026-11-09","2026-11-23","2026-11-26","2026-11-30","2026-12-10",
+        "2026-12-14"
       ]
     },
     {
@@ -111,20 +80,10 @@
       "name": "Amazon Fire TV Stick 4K (2026 / Base Model)",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
         "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19","2026-11-26",
-        "2026-11-30","2026-12-03","2026-12-07","2026-12-10"
-      ]
-    },
-    {
-      "key": "ring-battery-doorbell-2k",
-      "name": "Ring Battery Doorbell Plus",
-      "category": "Electronics",
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-05","2026-11-16","2026-11-19","2026-11-26"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -142,10 +101,10 @@
       "name": "LEGO Pokémon SMART Play Training House w/ Pikachu (72164)",
       "category": "Toys & Games",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
         "2026-11-09","2026-11-19","2026-11-23","2026-11-26","2026-11-30","2026-12-03",
-        "2026-12-07","2026-12-10"
+        "2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -167,16 +126,6 @@
       "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-12","2026-11-16","2026-11-30"
-      ]
-    },
-    {
-      "key": "dyson-v9-motorbar",
-      "name": "Dyson V9 Motorbar Cordless Stick Vacuum",
-      "category": "Home & Kitchen",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-16","2026-11-26"
       ]
     },
     {
@@ -210,26 +159,6 @@
       ]
     },
     {
-      "key": "shark-depuffi",
-      "name": "Shark DePuffi Instant Contrast Therapy Tool",
-      "category": "Beauty & Personal Care",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-23","2026-11-26"
-      ]
-    },
-    {
-      "key": "bluey-cruise-ship-playset",
-      "name": "Bluey Cruise Ship Playset (with Slide, 15 Accessories, 2 Figures)",
-      "category": "Toys & Games",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-23","2026-11-26"
-      ]
-    },
-    {
       "key": "stanley-quencher-h20-tumbler",
       "name": "Stanley Quencher H2.0 FlowState Tumbler (40 oz)",
       "category": "Home & Kitchen",
@@ -240,53 +169,13 @@
       ]
     },
     {
-      "key": "roborock-q7-m5-plus",
-      "name": "Roborock Q7 M5+ Robot Vacuum & Mop",
-      "category": "Electronics",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-26"
-      ]
-    },
-    {
-      "key": "paw-patrol-megasaurus",
-      "name": "PAW Patrol: The Dino Movie Megasaurus Dino Vehicle",
-      "category": "Toys & Games",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-26"
-      ]
-    },
-    {
-      "key": "crunchlabs-crunchinator",
-      "name": "CrunchLabs Crunchinator by Mark Rober",
-      "category": "Toys & Games",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-26"
-      ]
-    },
-    {
       "key": "medicube-zero-pore-pads",
       "name": "Medicube Zero Pore Pads 2.0 (70-ct)",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-11-26","2026-12-03","2026-12-07"
-      ]
-    },
-    {
-      "key": "amazon-echo-dot",
-      "name": "Amazon Echo Dot (Newest Model)",
-      "category": "Electronics",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "seen_dates": [
-        "2026-11-26"
+        "2026-11-26","2026-12-03","2026-12-07","2026-12-14"
       ]
     },
     {
@@ -294,9 +183,9 @@
       "name": "Nintendo Switch 2 + Mario Kart World Bundle",
       "category": "Electronics",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-11-30","2026-12-03","2026-12-07","2026-12-10"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -324,9 +213,9 @@
       "name": "Amazon Kindle Paperwhite",
       "category": "Electronics",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-11-30","2026-12-03","2026-12-07","2026-12-10"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -354,9 +243,9 @@
       "name": "Premier Protein 30g High Protein Shake (12-pack)",
       "category": "Grocery",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-11-30","2026-12-07","2026-12-10"
+        "2026-11-30","2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -364,9 +253,9 @@
       "name": "Nex Playground Active Play System",
       "category": "Toys & Games",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-12-03","2026-12-07","2026-12-10"
+        "2026-12-03","2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -384,9 +273,9 @@
       "name": "Hatch Restore 3 Sunrise Alarm Clock & Sound Machine",
       "category": "Electronics",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-12-03","2026-12-10"
+        "2026-12-03","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -434,9 +323,9 @@
       "name": "Owala FreeSip Stainless Steel Water Bottle",
       "category": "Sports & Outdoors",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-12-07","2026-12-10"
+        "2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -444,9 +333,9 @@
       "name": "LANEIGE Lip Sleeping Mask",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-12-07","2026-12-10"
+        "2026-12-07","2026-12-10","2026-12-14"
       ]
     },
     {
@@ -484,9 +373,9 @@
       "name": "Ninja DualZone 8-Qt Air Fryer",
       "category": "Home & Kitchen",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-12-07"
+        "2026-12-07","2026-12-14"
       ]
     },
     {
@@ -494,9 +383,9 @@
       "name": "Tickle Me Elmo Giggle Max",
       "category": "Toys & Games",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "seen_dates": [
-        "2026-12-10"
+        "2026-12-10","2026-12-14"
       ]
     },
     {
@@ -507,6 +396,26 @@
       "last_seen": "2026-12-10",
       "seen_dates": [
         "2026-12-10"
+      ]
+    },
+    {
+      "key": "apple-airpods-5",
+      "name": "Apple AirPods 5",
+      "category": "Electronics",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ]
+    },
+    {
+      "key": "amazon-echo-dot-2026",
+      "name": "Amazon Echo Dot (2026, with Smart Home Hub)",
+      "category": "Electronics",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
       ]
     }
   ]

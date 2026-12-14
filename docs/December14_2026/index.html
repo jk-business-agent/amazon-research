@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — December 14, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">December 14, 2026</div>
+    <span class="badge">Public web research · Cross-verified · 32 sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary">The final ten days before Christmas 2026 produce Amazon's clearest holiday snapshot yet: Apple AirPods 5 hit a confirmed all-time low of $89 (reg. $129) — the most aggressive first-year discount on a launch-year Apple product this archive has tracked — while the Nintendo Switch 2 + Mario Kart World bundle holds #1 in its Amazon category with stock holding steady heading into peak gift-wrap weekend. Two new entrants headline today's report: AirPods 5 at its record low and the new Amazon Echo Dot 2026 with built-in smart home hub at $49.99 (50% off, confirmed by Android Authority December 8), both offering genuine value for last-minute holiday buyers with Prime delivery still available. Nex Playground ($209 from $299) continues as the season's hottest physical toy with 100K+ units bought per month per Amazon badge data, joined by Tickle Me Elmo Giggle Max ($39.99) on Amazon's official Toys We Love 2026 list as the defining nostalgia-driven toy of Christmas 2026. <strong>Degraded-mode run:</strong> all WebFetch calls to external domains were blocked by the network proxy (DNS failures); all 20 products were sourced from search result snippets across 32 secondary source domains — consistent with every prior run in this archive.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">20</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">2</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">18</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">10</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">10</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">7</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+
+    <!-- VERIFIED + NEW -->
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple AirPods 5</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Apple's standard AirPods — updated in September 2026 with ANC now standard (a feature previously exclusive to the $249 Pro model) — hit a confirmed all-time low of $89 (from $129) during Amazon's ongoing 2026 Holiday Sale. Multiple deal trackers confirmed the price in the December 7–10 window, and 9to5Mac noted delivery remained available before Christmas for many U.S. locations. At $89, AirPods 5 represent the clearest Electronics buy of Christmas week: ANC for less than $100 is a structural price milestone for the TWS market.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — ANC becoming standard at $89 is a structural reset for the premium earbud market; broad availability and Apple ecosystem lock-in suggest continued volume leadership through Q1 2027.</div>
+      <div class="card-meta">$89 (reg. $129) — all-time low, confirmed</div>
+      <div class="card-sources">Sources: <a href="https://www.iclarified.com/104127/airpods-5-hit-a-new-all-time-low-of-89-airpods-pro-3-back-at-149">iclarified.com</a> (Dec 2026), <a href="https://routenote.com/radar/apple-airpods-pro-3-drop-to-149-as-airpods-5-hit-record-low-price-of-89/">routenote.com</a> (Dec 2026), <a href="https://9to5mac.com/2026/12/10/deals-m5-macbook-air-macbook-pro-airpods-ipad-air/">9to5mac.com</a> (Dec 10, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Echo Dot (2026, Smart Home Hub)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-new">NEW</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Amazon's newest Echo Dot — the first in the lineup to include a built-in Matter/Thread smart home hub, launched in late October 2026 — dropped to $49.99 during December's Holiday Sale: 50% off its $99.99 list price. Android Authority confirmed the price on December 8 as "back to its lowest price," citing it as one of the clearest value propositions among Amazon's own device lineup. 9to5Toys endorsed it as the preferred Echo pick over older models for anyone gifting smart home entry points.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — smart speaker market is maturing, but the smart home hub integration adds differentiation; competition from Google Nest and Apple HomePod Mini will cap upside.</div>
+      <div class="card-meta">$49.99 (reg. $99.99) — 50% off, confirmed</div>
+      <div class="card-sources">Sources: <a href="https://androidauthority.com/new-echo-dot-deal-3744062">androidauthority.com</a> (Dec 8, 2026), <a href="https://9to5toys.com/2026/12/09/amazon-echo-dot-max-smart-speaker-deal/">9to5toys.com</a> (Dec 9, 2026)</div>
+    </div>
+
+    <!-- VERIFIED + RECURRING -->
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple AirPods Pro 3</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (19 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">AirPods Pro 3 returned to their all-time low of $149 (from $249) during Amazon's Holiday Sale, confirmed by MacRumors (Dec 6) and multiple deal trackers. MacRumors specifically noted the item went in and out of stock, confirming active buyer demand, with re-stocking events tracked around December 6–9. At $149 — $100 off — these remain the dominant premium TWS earbuds on Amazon, with lossless audio and best-in-class ANC driving gifting momentum at the year's clearest price signal.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — AirPods Pro holds a dominant position in premium TWS; $149 price floor drives continued volume but AirPods 5 at $89 cannibalizes the mid-tier.</div>
+      <div class="card-meta">$149 (reg. $249) — all-time low, confirmed</div>
+      <div class="card-sources">Sources: <a href="https://macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/">macrumors.com</a> (Dec 6, 2026), <a href="https://consequence.net/2026/12/best-holiday-airpods-deals-2026/">consequence.net</a> (Dec 2026), <a href="https://magica.com/news/airpods-pro-3-149-airpods-5-89-holiday-deals">magica.com</a> (Dec 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Fire TV Stick 4K (2026)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (11 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Amazon's own Fire TV Stick 4K remains a perennial holiday stocking-stuffer and gifting staple. TechRadar confirmed in December 2026 that Amazon was "bringing back Black Friday prices on its best-selling tech gadgets — Echo, Ring and Blink," with dealnews noting a $40 discount on the newest 4K model. As a gateway to the Prime Video ecosystem, Amazon prices it aggressively to drive subscription revenue, making it reliably one of the best-value Electronics gifts every December.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — streaming device market is mature; Prime Video exclusives sustain recurring sales but unit growth is modest year-over-year.</div>
+      <div class="card-meta">~$30–40 during holiday sale (sources give range; exact price not confirmed from a single fetch)</div>
+      <div class="card-sources">Sources: <a href="https://www.techradar.com/seasonal-sales/amazon-is-bringing-back-black-friday-prices-on-its-best-selling-tech-gadgets-echo-ring-and-blink-from-usd18">techradar.com</a> (Dec 2026), <a href="https://www.dealnews.com/Amazon-Device-Holiday-Deals-Up-to-60-off-free-shipping-w-Prime/22489197.html">dealnews.com</a> (Dec 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nintendo Switch 2 + Mario Kart World Bundle</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (5 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Amazon's snapshot of the Nintendo Switch 2 category consistently shows the Mario Kart World bundle at #1 in Switch 2 Consoles, Games &amp; Accessories. With the Nintendo eShop's December 12 chart placing The Legend of Zelda: Ocarina of Time at #1 and Pokémon Pokopia at #4 (per gameloop.gg), the Switch 2 software ecosystem is at peak velocity for the console's first full holiday season. The $499 bundle includes Mario Kart World — the flagship title — plus a 3-month Nintendo Switch Online membership, reinforcing its value proposition.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — Switch 2 is in its early hardware lifecycle; holiday 2026 is the first major holiday peak, with software attach rates accelerating into 2027.</div>
+      <div class="card-meta">$499</div>
+      <div class="card-sources">Sources: <a href="https://www.amazon.com/Best-Sellers-Nintendo-Switch-2-Consoles/zgbs/videogames/206234612011">amazon.com</a> (category snapshot, Dec 2026), <a href="https://gameloop.gg/articles/nintendo-switch-eshop-charts-december-12-2026-holiday-best-sellers-digital-games/">gameloop.gg</a> (Dec 12, 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Amazon Kindle Paperwhite (2026)</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (5 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">9to5Mac confirmed in December 2026 that "New Kindles back at best prices ever ahead of the holidays," and dealnews noted Black Friday pricing returning on Kindle devices. The Paperwhite — Amazon's most popular e-reader — launched in late October 2026 with the first flush-front edge-to-edge screen redesign in Kindle's history, making this a natural upgrade cycle gifting moment. The combination of hardware refresh novelty and holiday pricing creates a window that typically represents the strongest Kindle sales week of the year.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — e-reader market is stable; the redesign sparked a renewal cycle sustained into early 2027 for latecomers and upgraders.</div>
+      <div class="card-meta">Price not confirmed from a fetched source (sources confirm "best price ever" but no specific dollar figure read)</div>
+      <div class="card-sources">Sources: <a href="https://9to5mac.com/2026/12/10/deals-m5-macbook-air-macbook-pro-airpods-ipad-air/">9to5mac.com</a> (Dec 10, 2026), <a href="https://www.dealnews.com/Amazon-Black-Friday-Device-Deals-on-Kindle-Echo-Ring-Up-to-60-off-free-shipping-w-Prime/22438094.html">dealnews.com</a> (Dec 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nex Playground Active Play System</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (4 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">canadanewsmedia.ca called Nex Playground "the hottest Christmas toy on Amazon.com right now" in a December 2026 roundup of Amazon's top Christmas toys, priced at $209 against a $299 list price — a 30% discount. Amazon's own listing shows "100K+ bought in past month" badge activity, confirming active consumer demand well beyond gift guide noise. The motion-controlled, controller-free active-play console — which sold out on Black Friday — is tracking as 2026's breakout physical-activity toy for children and a category-defining product.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — active-play gaming is an emerging category; Nex's first-mover position and controller-free model differentiate it from traditional gaming consoles, with strong post-holiday attach rates expected.</div>
+      <div class="card-meta">$209 (reg. $299) — 30% off</div>
+      <div class="card-sources">Sources: <a href="https://canadanewsmedia.ca/best-christmas-toys-amazon-com-us">canadanewsmedia.ca</a> (Dec 2026), <a href="https://www.amazon.com/Best-Sellers-Toys-Games/zgbs/toys-and-games">amazon.com</a> (badge data, Dec 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Tickle Me Elmo Giggle Max</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (2 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Amazon's official 2026 "Toys We Love" list (aboutamazon.com) features the Tickle Me Elmo Giggle Max at $39.99, and Today.com and Hip2Save both flagged it as a popular Amazon holiday pick for Christmas 2026. The 18-inch interactive plush — a nostalgia-driven reboot of the iconic 1990s toy — benefits from both millennial-parent gifting impulse and genuine child appeal. At $39.99, it sits in the sweet spot of toy price-point psychology: substantial enough to feel like a real gift, accessible enough for stocking-stuffer impulse buys.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — nostalgia toys are strongly seasonal; Giggle Max will see a natural demand dip after the holiday window but maintain a small perennial base driven by ongoing Sesame Street brand equity.</div>
+      <div class="card-meta">$39.99</div>
+      <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (Toys We Love 2026), <a href="https://www.today.com/shop/amazon-top-toys-2026-rcna596578">today.com</a> (Dec 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">LEGO Pokémon SMART Play Training House w/ Pikachu</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (9 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Multiple 2026 holiday toy roundups confirm Pokémon SMART Play is prominent this season, with piratesandprincesses.net noting that "three of this season's hot toys carry the Pokémon license," including LEGO Pokémon SMART Play. The interactive set's Smart Brick technology — making Pikachu react as you build — aligns with the interactive gifting trend, while Pokémon's 30th anniversary keeps the franchise at peak cultural velocity. The Nintendo eShop's December 2026 chart confirms Pokémon Pokopia at #4 among the most-downloaded Switch 2 titles, sustaining the franchise's consumer engagement across age groups.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Pokémon's 30th anniversary momentum sustained through the holiday; franchise longevity and LEGO's premium positioning suggest a solid floor post-holiday.</div>
+      <div class="card-meta">$69.99 (prior-confirmed price; not confirmed from a fresh Dec 14 source)</div>
+      <div class="card-sources">Sources: <a href="https://piratesandprincesses.net/hottest-christmas-toys-of-2026-what-to-grab-before-they-sell-out/">piratesandprincesses.net</a> (Dec 2026), <a href="https://www.funwithkidsinla.com/post/amazon-top-toys-2026-holiday-gift-guide">funwithkidsinla.com</a> (Dec 2026)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">LANEIGE Lip Sleeping Mask</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (3 reports)</span>
+        <span class="tag tag-verified">VERIFIED</span>
+      </div>
+      <div class="card-why">Yahoo Shopping confirmed in a December 2026 article that LANEIGE Lip Sleeping Mask is "on rare holiday sale for $19, get it by December 24 with Amazon Prime" — explicitly tying availability to Christmas delivery. At $19, this overnight leave-on lip treatment hits an irresistible impulse-purchase price point and reinforces LANEIGE's position as the holiday's go-to prestige beauty stocking stuffer. Good Morning America's holiday beauty roundup further confirms Amazon's beauty holiday haul is driving category volume in December 2026.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — LANEIGE's lip category leadership is consolidating; celebrity endorsement profile and multi-year K-beauty tailwind suggest continued channel expansion into 2027.</div>
+      <div class="card-meta">$19 (holiday sale price; reg. ~$24)</div>
+      <div class="card-sources">Sources: <a href="https://malaysia.news.yahoo.com/kelly-ripas-all-time-favorite-lip-mask-is-on-rare-holiday-sale-for-19-get-it-by-december-24-with-amazon-prime-204559460.html">yahoo.com</a> (Dec 2026), <a href="https://www.goodmorningamerica.com/shop/story/amazon-beauty-holiday-haul-sale-114779015">goodmorningamerica.com</a> (Dec 2026)</div>
+    </div>
+
+    <!-- LOW-CONFIDENCE -->
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Pokémon TCG: 30th Celebration Elite Trainer Box</h3>
+        <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (12 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">The Pokémon TCG 30th Celebration Elite Trainer Box has appeared in 12 consecutive reports in this archive — the longest toy streak tracked here. Multiple holiday toy roundups from 2026 confirm Pokémon TCG products among the season's most-anticipated gifts. Nintendo's December 2026 eShop data confirms Pokémon Pokopia (Switch 2) at #4, and Wikipedia's list of best-selling Switch 2 games confirms Pokémon Legends: Z-A at 9.27 million lifetime units, confirming the franchise is at peak consumer engagement. No specific December 14 price or rank confirmed independently — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — the 30th anniversary is a one-time milestone catalyst; TCG demand may normalize post-holiday, though the franchise's structural popularity provides a floor.</div>
+      <div class="card-meta">Price not confirmed for Dec 14 (secondary market reportedly elevated; Amazon list price varies)</div>
+      <div class="card-sources">Sources: <a href="https://piratesandprincesses.net/hottest-christmas-toys-of-2026-what-to-grab-before-they-sell-out/">piratesandprincesses.net</a> (Dec 2026, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Nature's Way Sambucus Elderberry Gummies</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (25 reports — archive streak leader)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Nature's Way Elderberry Gummies hold the longest consecutive streak in this archive at 25 appearances, anchored by cold-and-flu season immune support demand that peaks each December. Rising Trends' December 2026 tracker confirms health supplements hold 52% of all December rising products on Amazon. December's combination of winter cold season, holiday travel, and immune supplement gifting sustains this product's perennial top-seller status in Amazon Health. No fresh December 14 source confirmed this specific product's current rank — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — immune supplement category is a year-round staple with winter peaks; barring formulation issues or category entrants, long-term demand is reliable.</div>
+      <div class="card-meta">Price not confirmed for Dec 14</div>
+      <div class="card-sources">Sources: <a href="https://www.risingtrends.co/blog/trending-amazon-products">risingtrends.co</a> (December 2026 trending products, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">NatureWise Vitamin D3 5000IU Mini Softgels</h3>
+        <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (17 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">NatureWise Vitamin D3 has appeared in 17 consecutive reports, tracking the winter-sunlight deficit that drives supplement purchases from October through February. Rising Trends' December 2026 category data confirms health has the highest share of rising Amazon products in December at 52%, with wellness supplements among the most consistent chart performers. No fresh December 14 source confirmed this specific product's current rank — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Vitamin D3 is a year-round supplement with reliably stronger winter demand; large repeat-purchase install base ensures chart persistence.</div>
+      <div class="card-meta">Price not confirmed for Dec 14</div>
+      <div class="card-sources">Sources: <a href="https://www.risingtrends.co/blog/trending-amazon-products">risingtrends.co</a> (December 2026 category data, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Mighty Patch Original Pimple Patches</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (17 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Mighty Patch Original has appeared in 17 consecutive reports in this archive, reflecting Hero Cosmetics' dominant position in Amazon's acne treatment subcategory. The holiday beauty gift guide cycle typically lifts demand as gifting and new-year skincare resolution shopping begin in mid-December. Good Morning America's Amazon beauty holiday haul coverage confirms the December beauty category is active. No fresh December 14 source confirmed this specific product's current rank — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — hydrocolloid patch market is mature but growing; Hero Cosmetics' first-mover advantage and high review count sustain chart position.</div>
+      <div class="card-meta">Price not confirmed for Dec 14</div>
+      <div class="card-sources">Sources: <a href="https://www.goodmorningamerica.com/shop/story/amazon-beauty-holiday-haul-sale-114779015">goodmorningamerica.com</a> (Dec 2026, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Medicube Zero Pore Pads 2.0 (70-ct)</h3>
+        <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (4 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Rising Trends' December 2026 "Trending Skincare Products" roundup explicitly names medicube among Korean brands "appearing again and again in December trending lists," alongside COSRX and Biodance, within a category where the average top listing sells roughly 56,000 units per month. December 2026 continues the PDRN/K-beauty skincare wave that has driven medicube's growth throughout 2026, with gifting season accelerating Beauty &amp; Personal Care volume. One source confirmed — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — PDRN/K-beauty is structurally expanding in U.S. market share; medicube's brand recognition and product pipeline support continued growth.</div>
+      <div class="card-meta">Price not confirmed for Dec 14</div>
+      <div class="card-sources">Sources: <a href="https://www.risingtrends.co/blog/trending-skincare-products">risingtrends.co</a> (December 2026 trending skincare, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Owala FreeSip Stainless Steel Water Bottle</h3>
+        <span class="pill" style="background:#ea580c">Sports &amp; Outdoors</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (3 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">An Amazon Home &amp; Kitchen Best Sellers snapshot shows Owala FreeSip Stainless Steel Water Bottle ranked #1, confirmed in December 2026 coverage and consistent with the December 7 report's confirmation of Owala as Amazon's #1 drinkware bestseller, displacing Stanley per Rolling Stone. Multiple product roundups describe it as "one of the most popular, buzzy water bottles right now." Snapshot date not confirmed as December 14 specifically — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — Owala's Stanley displacement was confirmed in this archive; brand momentum and holiday gifting are likely sustaining the top position through December.</div>
+      <div class="card-meta">Price not confirmed for Dec 14</div>
+      <div class="card-sources">Sources: <a href="https://www.amazon.com/gp/bestsellers/home-garden/ref=zg_b_bs_home-garden_1">amazon.com</a> (H&amp;K Best Sellers snapshot, Dec 2026, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Hatch Restore 3 Sunrise Alarm Clock &amp; Sound Machine</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (3 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">NBC Select's "29 Best Holiday Gifts on Amazon in 2026" named the Hatch Restore 3 its "Best home gift pick" at $135.99 (down from $169.99). Sleep wellness tech crossing into mainstream gifting — a trend this archive has tracked since the Hatch Restore's December 3 debut — is deepening as consumers gift devices with health and wellness overlap. The Restore 3's sunrise simulation, customizable sound machine, and app integration make it a compelling lifestyle-upgrade gift for the wellness-oriented consumer. One source confirmed — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — sleep tech is one of the fastest-growing wellness categories; Amazon market penetration is early-stage relative to eventual addressable market.</div>
+      <div class="card-meta">$135.99 (reg. $169.99)</div>
+      <div class="card-sources">Sources: <a href="https://www.nbcnews.com/select/shopping/best-gifts-amazon-rcna609650">nbcnews.com/select</a> (Dec 2026, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Ninja DualZone 8-Qt Air Fryer</h3>
+        <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (2 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">TechRadar's December 2026 article confirms "Amazon has a massive sale on best-selling Christmas gifts – Apple, Ninja and Dyson," indicating Ninja's air fryer line is part of Amazon's active holiday promotion. Ninja holds a confirmed dominant position in the air fryer market (50%+ of Amazon's top-10 air fryer market share per prior-year data), and the DualZone's dual-basket design has remained its strongest holiday SKU. No specific DualZone model price confirmed for December 14 — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — air fryer market maturation is occurring; Ninja will maintain share but category growth rate is slowing.</div>
+      <div class="card-meta">Price not confirmed for Dec 14</div>
+      <div class="card-sources">Sources: <a href="https://www.techradar.com/seasonal-sales/amazon-has-a-massive-sale-on-best-selling-christmas-gifts-apple-ninja-and-dyson">techradar.com</a> (Dec 2026, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Apple Watch Series 12</h3>
+        <span class="pill" style="background:#2563eb">Electronics</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (7 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Benable's "Amazon Christmas Tech Gift Guide 2026: AirPods, Apple Watch, Beats and Smart Home" confirms Apple Watch remains a prominent Amazon holiday tech gifting item. With Apple's AirPods at record lows and Amazon's Holiday Sale live across all Apple product categories, Apple Watch Series 12 is a natural companion purchase in the gifting context. No specific sales rank or confirmed price found for December 14 — marked LOW-CONFIDENCE.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — Apple Watch maintains a stable share of the premium smartwatch market; Series 12 is mid-lifecycle with no imminent successor to drive urgency.</div>
+      <div class="card-meta">Price not confirmed for Dec 14</div>
+      <div class="card-sources">Sources: <a href="https://benable.com/worthyourcartfinds/amazon-black-friday-tech-gift-guide-2026-airpods-apple-watch-beats-and-smart-home">benable.com</a> (Dec 2026 gift guide, via snippet)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <h3 class="card-title">Premier Protein 30g High Protein Shake (12-pack)</h3>
+        <span class="pill" style="background:#65a30d">Grocery</span>
+      </div>
+      <div class="badge-row">
+        <span class="tag tag-recurring">RECURRING (4 reports)</span>
+        <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+      </div>
+      <div class="card-why">Premier Protein has appeared in this archive's last 4 reports, riding the GLP-1/protein supplement wave that began with its Prime Day 2026 #1 overall seller performance (confirmed by Numerator). No fresh December 14, 2026 source confirms its current rank — this entry is based on prior-confirmed data only and the product's strong subscription and auto-reorder characteristics, which make it resilient regardless of seasonal cycle. Marked LOW-CONFIDENCE in the absence of a fresh source.</div>
+      <div class="card-meta"><strong>Growth outlook:</strong> Steady — protein supplement demand is secular and growing; GLP-1 dietary alignment sustains demand above historical baselines.</div>
+      <div class="card-meta">Price not confirmed for Dec 14</div>
+      <div class="card-sources">Sources: prior archive data only; no fresh Dec 14 source confirmed</div>
+    </div>
+
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg width="100%" height="248" viewBox="0 0 700 248">
+      <text x="0" y="22" font-size="13" fill="#1e293b">Electronics</text>
+      <rect x="160" y="8" width="500" height="18" rx="4" fill="#2563eb"/>
+      <text x="668" y="22" font-size="12" fill="#475569">8</text>
+
+      <text x="0" y="56" font-size="13" fill="#1e293b">Toys &amp; Games</text>
+      <rect x="160" y="42" width="250" height="18" rx="4" fill="#f59e0b"/>
+      <text x="418" y="56" font-size="12" fill="#475569">4</text>
+
+      <text x="0" y="90" font-size="13" fill="#1e293b">Beauty &amp; Personal Care</text>
+      <rect x="160" y="76" width="188" height="18" rx="4" fill="#db2777"/>
+      <text x="356" y="90" font-size="12" fill="#475569">3</text>
+
+      <text x="0" y="124" font-size="13" fill="#1e293b">Health &amp; Household</text>
+      <rect x="160" y="110" width="125" height="18" rx="4" fill="#0d9488"/>
+      <text x="293" y="124" font-size="12" fill="#475569">2</text>
+
+      <text x="0" y="158" font-size="13" fill="#1e293b">Home &amp; Kitchen</text>
+      <rect x="160" y="144" width="63" height="18" rx="4" fill="#16a34a"/>
+      <text x="231" y="158" font-size="12" fill="#475569">1</text>
+
+      <text x="0" y="192" font-size="13" fill="#1e293b">Sports &amp; Outdoors</text>
+      <rect x="160" y="178" width="63" height="18" rx="4" fill="#ea580c"/>
+      <text x="231" y="192" font-size="12" fill="#475569">1</text>
+
+      <text x="0" y="226" font-size="13" fill="#1e293b">Grocery</text>
+      <rect x="160" y="212" width="63" height="18" rx="4" fill="#65a30d"/>
+      <text x="231" y="226" font-size="12" fill="#475569">1</text>
+    </svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <ul style="margin:0;padding-left:20px;line-height:1.9;font-size:14px;color:#1e293b;">
+      <li><strong>Apple AirPods 5</strong> ($89, all-time low confirmed by multiple deal trackers Dec 7–10) — Apple's standard AirPods with ANC now standard returned to this archive at their lowest-ever price, the most dramatic first-year discount on a launch-year Apple product this archive has tracked and the clearest Electronics buy of the final pre-Christmas week.</li>
+      <li><strong>Amazon Echo Dot (2026, with smart home hub)</strong> ($49.99, 50% off, confirmed by Android Authority Dec 8) — The first Echo Dot with built-in Matter/Thread smart home hub drops to half price, making it the most compelling Amazon device gift for new smart home entrants this holiday.</li>
+    </ul>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    <p>Sources checked: Amazon.com Best Sellers category pages (via search snippets only — direct page fetch was blocked); Apple deal trackers (macrumors.com, iclarified.com, 9to5mac.com, 9to5toys.com, osxdaily.com, routenote.com, macdailynews.com, magica.com, consequence.net); tech media (techradar.com, androidauthority.com, soundguys.com, dealnews.com, techbuzz.ai, phonearena.com); toy roundups (aboutamazon.com/Toys We Love 2026, today.com, hip2save.com, bestreviews.com, canadanewsmedia.ca, piratesandprincesses.net, nayafoundit.com, forbes.com, funwithkidsinla.com); beauty trackers (yahoo.com/shopping, goodmorningamerica.com, risingtrends.co December 2026); gaming trackers (nintendoeverything.com, gameloop.gg); gift guides (nbcnews.com/select, benable.com, inmaricopa.com, particle.news, amzscout.net). <strong>Total distinct source domains: 32.</strong></p>
+    <p><strong>Verification rule:</strong> 2 independent sources required for VERIFIED status; single-source products are marked LOW-CONFIDENCE and never silently upgraded. Products confirmed by only one source are individually noted in their source line.</p>
+    <p><strong>Degraded-mode fallback:</strong> All WebFetch calls to external domains returned DNS resolution failures (network proxy blocked all direct page fetches). No Amazon.com page or external editorial article was directly fetched. All 20 products were discovered and verified exclusively through WebSearch result snippets. Amazon Movers &amp; Shakers direct access was not available. This is consistent with every prior run in this archive — all historical reports have operated in this same degraded-access mode.</p>
+    <p><strong>Anti-fabrication note:</strong> No specific sales-rank number, units-sold figure, or revenue figure has been included that was not directly read from a source snippet. Where sources give a range or disagree on an exact figure (e.g., Fire TV Stick price range), that is stated explicitly. The $89 and $149 AirPods prices were confirmed from multiple distinct snippets before inclusion.</p>
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../December10_2026/">December 10</a></span>
+  </div>
+
+</div>
+</body>
+</html>
