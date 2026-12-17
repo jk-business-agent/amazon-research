@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-17",
   "window_days": 14,
   "products": [
     {
@@ -7,13 +7,13 @@
       "name": "Nature's Way Sambucus Elderberry Gummies",
       "category": "Health & Household",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
         "2026-09-07","2026-09-10","2026-09-14","2026-09-17","2026-09-21","2026-09-24",
         "2026-09-28","2026-10-01","2026-10-05","2026-10-12","2026-10-15","2026-10-19",
         "2026-10-22","2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12",
         "2026-11-16","2026-11-19","2026-11-30","2026-12-03","2026-12-07","2026-12-10",
-        "2026-12-14"
+        "2026-12-14","2026-12-17"
       ]
     },
     {
@@ -21,12 +21,12 @@
       "name": "Apple AirPods Pro 3",
       "category": "Electronics",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
         "2026-10-01","2026-10-08","2026-10-12","2026-10-15","2026-10-19","2026-10-22",
         "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
         "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07","2026-12-10",
-        "2026-12-14"
+        "2026-12-14","2026-12-17"
       ]
     },
     {
@@ -34,11 +34,11 @@
       "name": "NatureWise Vitamin D3 5000IU Mini Softgels",
       "category": "Health & Household",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
         "2026-10-05","2026-10-12","2026-10-15","2026-10-19","2026-10-22","2026-10-26",
         "2026-10-29","2026-11-02","2026-11-05","2026-11-09","2026-11-12","2026-11-16",
-        "2026-11-19","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
+        "2026-11-19","2026-12-03","2026-12-07","2026-12-10","2026-12-14","2026-12-17"
       ]
     },
     {
@@ -46,11 +46,11 @@
       "name": "Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
         "2026-10-15","2026-10-19","2026-10-22","2026-10-26","2026-10-29","2026-11-02",
         "2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19","2026-11-26",
-        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14","2026-12-17"
       ]
     },
     {
@@ -58,10 +58,11 @@
       "name": "Pokémon TCG: 30th Celebration Elite Trainer Box",
       "category": "Toys & Games",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
         "2026-10-26","2026-11-05","2026-11-09","2026-11-12","2026-11-16","2026-11-19",
-        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07","2026-12-14"
+        "2026-11-23","2026-11-26","2026-11-30","2026-12-03","2026-12-07","2026-12-14",
+        "2026-12-17"
       ]
     },
     {
@@ -101,10 +102,10 @@
       "name": "LEGO Pokémon SMART Play Training House w/ Pikachu (72164)",
       "category": "Toys & Games",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
         "2026-11-09","2026-11-19","2026-11-23","2026-11-26","2026-11-30","2026-12-03",
-        "2026-12-07","2026-12-10","2026-12-14"
+        "2026-12-07","2026-12-10","2026-12-14","2026-12-17"
       ]
     },
     {
@@ -119,16 +120,6 @@
       ]
     },
     {
-      "key": "ring-indoor-cam-2k",
-      "name": "Ring Indoor Cam 2K Plug-In",
-      "category": "Electronics",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-30",
-      "seen_dates": [
-        "2026-11-12","2026-11-16","2026-11-30"
-      ]
-    },
-    {
       "key": "carhartt-rain-defender-jacket",
       "name": "Carhartt Rain Defender Relaxed Fit Jacket",
       "category": "Apparel",
@@ -139,23 +130,13 @@
       ]
     },
     {
-      "key": "apple-macbook-air-m5-13in",
-      "name": "Apple MacBook Air 13\" (M5 Chip)",
-      "category": "Electronics",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-30",
-      "seen_dates": [
-        "2026-11-23","2026-11-30"
-      ]
-    },
-    {
       "key": "oura-ring-5",
       "name": "Oura Ring 5",
       "category": "Electronics",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-17",
       "seen_dates": [
-        "2026-11-23","2026-11-26","2026-12-10"
+        "2026-11-23","2026-11-26","2026-12-10","2026-12-17"
       ]
     },
     {
@@ -183,59 +164,9 @@
       "name": "Nintendo Switch 2 + Mario Kart World Bundle",
       "category": "Electronics",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
-        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
-      ]
-    },
-    {
-      "key": "ecovacs-deebot-t90-pro-omni",
-      "name": "ECOVACS DEEBOT T90 Pro Omni Robot Vacuum & Mop",
-      "category": "Home & Kitchen",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "seen_dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "key": "dyson-airwrap-id",
-      "name": "Dyson Airwrap i.d.",
-      "category": "Beauty & Personal Care",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "seen_dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "key": "kindle-paperwhite-2026",
-      "name": "Amazon Kindle Paperwhite",
-      "category": "Electronics",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-14",
-      "seen_dates": [
-        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14"
-      ]
-    },
-    {
-      "key": "kindle-colorsoft-1gen",
-      "name": "Kindle Colorsoft 1st Gen (Color E-Ink Reader)",
-      "category": "Electronics",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "seen_dates": [
-        "2026-11-30"
-      ]
-    },
-    {
-      "key": "blink-outdoor-4",
-      "name": "Blink Outdoor 4 Security Camera",
-      "category": "Electronics",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "seen_dates": [
-        "2026-11-30"
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14","2026-12-17"
       ]
     },
     {
@@ -249,13 +180,23 @@
       ]
     },
     {
+      "key": "kindle-paperwhite-2026",
+      "name": "Amazon Kindle Paperwhite",
+      "category": "Electronics",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-11-30","2026-12-03","2026-12-07","2026-12-10","2026-12-14","2026-12-17"
+      ]
+    },
+    {
       "key": "nex-playground",
       "name": "Nex Playground Active Play System",
       "category": "Toys & Games",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
-        "2026-12-03","2026-12-07","2026-12-10","2026-12-14"
+        "2026-12-03","2026-12-07","2026-12-10","2026-12-14","2026-12-17"
       ]
     },
     {
@@ -333,9 +274,9 @@
       "name": "LANEIGE Lip Sleeping Mask",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
       "seen_dates": [
-        "2026-12-07","2026-12-10","2026-12-14"
+        "2026-12-07","2026-12-10","2026-12-14","2026-12-17"
       ]
     },
     {
@@ -416,6 +357,96 @@
       "last_seen": "2026-12-14",
       "seen_dates": [
         "2026-12-14"
+      ]
+    },
+    {
+      "key": "shashibo-magnetic-puzzle-cube",
+      "name": "Shashibo Magnetic Puzzle Cube",
+      "category": "Toys & Games",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "key": "hydrojug-traveler-tumbler",
+      "name": "HydroJug Traveler Tumbler",
+      "category": "Home & Kitchen",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "key": "ninja-creami",
+      "name": "Ninja CREAMi Ice Cream Maker",
+      "category": "Home & Kitchen",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "key": "cosrx-advanced-snail-96-mucin-essence",
+      "name": "COSRX Advanced Snail 96 Mucin Power Essence",
+      "category": "Beauty & Personal Care",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "key": "nespresso-vertuo-capsules",
+      "name": "Nespresso Vertuo Capsules Variety Pack",
+      "category": "Grocery",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "key": "candle-warmer-lamp",
+      "name": "Candle Warmer Lamp",
+      "category": "Home & Kitchen",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "key": "zipstring-aracna",
+      "name": "ZipString Aracna Web Shooter",
+      "category": "Toys & Games",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "key": "hanes-ecosmart-sweatshirt",
+      "name": "Hanes EcoSmart Men's Fleece Crewneck Sweatshirt",
+      "category": "Apparel",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
+      ]
+    },
+    {
+      "key": "philips-oneblade-first-shave",
+      "name": "Philips OneBlade First Shave",
+      "category": "Health & Household",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "seen_dates": [
+        "2026-12-17"
       ]
     }
   ]
