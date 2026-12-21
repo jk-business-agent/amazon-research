@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — December 21, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">December 21, 2026</div>
+    <span class="badge">Public web research · Cross-verified · 0 fetched (5 via search summaries) sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary"><strong>Heavily reduced-scope report.</strong> In today's unattended run, every page fetch failed at DNS (Amazon, aboutamazon.com, NBC, Today, BestReviews and third-party trackers all unreachable from this sandbox), so no page was actually opened. Everything below comes only from WebSearch result summaries, and no entry could be upgraded to VERIFIED. Six products are listed, all LOW-CONFIDENCE, with no ranks or sales figures reproduced. The recurring pattern is the same holiday story: Apple accessories and Pokémon/licensed toys dominate last-minute gifting, and a magnetic-puzzle product appears to be #1 in Toys &amp; Games per one tracker. Please treat this as a placeholder for the day rather than a reliable ranking.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">6</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">4</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">2</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">0</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">6</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">2</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+    <div class="card">
+  <div class="card-top"><h3 class="card-title">Apple AirPods Pro 3</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 4 of last 5 reports)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">Listed among the most-bought Amazon electronics in Webotee's December 2026 edition (data window Nov 24–30, i.e. Black Friday week). Earlier reports in this series tied the product to deep holiday discounts; no new driver was identified today.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Steady — Persistent presence across the holiday window; post-Christmas demand is not yet evidenced. Qualitative estimate, not a forecast.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.webotee.com/intelligence/most-bought-items-on-amazon">webotee.com</a> (via search result summary, 2026-12-21)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Apple AirTag (2nd Generation)</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">Appears in Webotee's most-bought electronics (Nov 24–30) and, as an Apple AirTag entry, in Trendlytic's November snapshot. Both are search-result summaries from stale windows, not pages I could open, so this is treated as unconfirmed for this week. Likely a stocking-stuffer item; no stated driver.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Small gift-priced accessory; demand typically tracks gifting season (qualitative estimate). Qualitative estimate, not a forecast.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.webotee.com/intelligence/most-bought-items-on-amazon">webotee.com</a> (via search result summary, 2026-12-21), <a href="https://www.trendlytic.io/blog/best-selling-items-on-amazon">trendlytic.io</a> (via search result summary, 2026-12-21)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Beats Studio Pro headphones</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">Named as a featured item on Amazon's 2026 last-minute Christmas gifts page, which points shoppers to its Top 100+ list of what customers are buying most. The page's ranking was not readable, so position is unknown.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Featured as a last-minute gift; demand likely fades after Christmas (qualitative estimate). Qualitative estimate, not a forecast.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/last-minute-christmas-gifts-amazon-2026">aboutamazon.com</a> (via search result summary, 2026-12-21)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Pokémon TCG: 30th Celebration Elite Trainer Box</h3><span class="pill" style="background:#f59e0b">Toys & Games</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 3 of last 5 reports)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">Cited among popular toys in a 2026 Amazon holiday gift guide, alongside LEGO Pokémon sets. The franchise's 30th-anniversary tie-in is the stated context in earlier reports; no new driver found today.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — Gift-driven demand peaks right before Christmas (qualitative estimate). Qualitative estimate, not a forecast.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.funwithkidsinla.com/post/amazon-top-toys-2026-holiday-gift-guide">funwithkidsinla.com</a> (via search result summary, 2026-12-21)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">KPop Demon Hunters dolls</h3><span class="pill" style="background:#f59e0b">Toys & Games</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">Listed among popular toys in a 2026 Amazon holiday gift guide. No specific sales data or driver beyond the franchise's popularity was available in what I could read.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — Holiday-gift-led licensed toy (qualitative estimate). Qualitative estimate, not a forecast.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.funwithkidsinla.com/post/amazon-top-toys-2026-holiday-gift-guide">funwithkidsinla.com</a> (via search result summary, 2026-12-21)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">TOSY magnetic pyramid puzzle</h3><span class="pill" style="background:#f59e0b">Toys & Games</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">ParseShelf's tracker logged it as the #1 Amazon Toys & Games seller on December 19, but the same tracker shows it moving sharply up and down the list in recent weeks, so the position is volatile. Possibly related to the Shashibo cube covered Dec 17 (similar magnetic-puzzle niche) — not confirmed to be the same product.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — Rank volatility suggests a fast-moving gift novelty (qualitative estimate). Qualitative estimate, not a forecast.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://parseshelf.com/best-sellers/toys-and-games/">parseshelf.com</a> (via search result summary, 2026-12-21)</div>
+</div>
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg width="100%" height="78" viewBox="0 0 700 78"><text x="0" y="22" font-size="13" fill="#1e293b">Electronics</text><rect x="160" y="8" width="300" height="18" rx="4" fill="#2563eb"/><text x="468" y="22" font-size="12" fill="#475569">3</text><text x="0" y="56" font-size="13" fill="#1e293b">Toys & Games</text><rect x="160" y="42" width="300" height="18" rx="4" fill="#f59e0b"/><text x="468" y="56" font-size="12" fill="#475569">3</text></svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <ul><li><strong>Apple AirTag (2nd Generation)</strong> — Appears in Webotee's most-bought electronics (Nov 24–30) and, as an Apple AirTag entry, in Trendlytic's November snapshot.</li><li><strong>Beats Studio Pro headphones</strong> — Named as a featured item on Amazon's 2026 last-minute Christmas gifts page, which points shoppers to its Top 100+ list of what customers are buying most.</li><li><strong>KPop Demon Hunters dolls</strong> — Listed among popular toys in a 2026 Amazon holiday gift guide.</li><li><strong>TOSY magnetic pyramid puzzle</strong> — ParseShelf's tracker logged it as the #1 Amazon Toys & Games seller on December 19, but the same tracker shows it moving sharply up and down the list in recent weeks, so the position is volatile.</li></ul>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    Checked: Amazon Movers &amp; Shakers (fetch failed: host not resolvable from sandbox; not retried since the failure is network-level), and WebFetch to aboutamazon.com, bestreviews.com, nbcnews.com, today.com, risingtrends.co and parseshelf.com all failed the same way. Fell back to 5 WebSearch queries; all claims rest on search-result summaries only (single source each), hence LOW-CONFIDENCE. VERIFIED requires 2 independent sources actually read; none met that bar. Judgment calls: no ranks, review counts or percentages were copied from summaries; AirTag has two search mentions but both are from November windows. Source domains: webotee.com, parseshelf.com, funwithkidsinla.com, trendlytic.io, aboutamazon.com (all via search summaries). Likely fix: allow these hosts in the environment's network settings.
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../December17_2026/">December 17</a></span>
+  </div>
+
+</div>
+</body>
+</html>
