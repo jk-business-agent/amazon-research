@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — December 24, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">December 24, 2026</div>
+    <span class="badge">Public web research · Cross-verified · 0 fetched; 4 cited via search sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary"><strong>Reduced-scope report — nothing today is VERIFIED.</strong> Amazon.com and every article page fetched today failed DNS resolution in this sandbox, so no Amazon Best Sellers or Movers &amp; Shakers data was read. The 13 products below come only from web-search result summaries of gift guides and trend roundups, each from a single source, so all are LOW-CONFIDENCE. These are curated gift and trend lists, not sales rankings; treat them as leads, not as "top sellers." The visible pattern is Christmas-Eve gifting — licensed toys, headphones and trackers — plus a handful of social-media-driven products from the past year. Search found no credible coverage of Amazon's 2026 holiday sales results, so no economy-level claim is made.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">13</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">10</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">3</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">0</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">13</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">6</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+    <div class="card">
+  <div class="card-top">
+    <h3 class="card-title">LEGO Disney Pixar Toy Story Alien with Pizza Planet Rocket Ride</h3>
+    <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Listed in a US roundup of Amazon&#x27;s 2026 toy picks as an Amazon exclusive. The roundup names no sales driver beyond its inclusion on Amazon&#x27;s curated toy list, so no clear driver was identified in available sources.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — gift-timed licensed LEGO set; demand likely fades after the holidays (qualitative estimate)</div>
+  <div class="card-meta">$59.99 (as listed in the roundup)</div>
+  <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Guess Who? Pokémon Edition</h3>
+    <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Named in roundups of Amazon&#x27;s 2026 toy picks. Pokémon is already a recurring theme in this archive (Pokémon TCG, LEGO Pokémon), but no sales driver for this specific game was stated in available sources.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — holiday gift item riding a licensed franchise (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">American Girl Elsa Doll</h3>
+    <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Described as a top pick on Amazon&#x27;s 2026 toy list. No sales figures or specific driver were found.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — character-doll gifting is concentrated around the holidays (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">NeeDoh Squeeze Toys</h3>
+    <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Named among trending Amazon products from Oct 2025 to Oct 2026 in a Netpeak roundup. The sensory-fidget category is also part of Amazon&#x27;s 2026 toy list framing. No unit figures were verified.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Steady — sensory toys listed as a continuing category by one source (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://netpeak.us/blog/which-products-went-viral-on-amazon-in-the-last-12-months/">netpeak.us</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Kodak PIXPRO FZ55 Digital Camera</h3>
+    <span class="pill" style="background:#2563eb">Electronics</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Listed among trending Amazon items from Oct 2025 to Oct 2026 by Netpeak. No driver or numbers were confirmed beyond that listing.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — single-source trend mention; durability unknown (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://netpeak.us/blog/which-products-went-viral-on-amazon-in-the-last-12-months/">netpeak.us</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Shark ChillPill 3-in-1 Fan</h3>
+    <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Included in the 2026 FOX Holiday Gift Guide, compiled from 100+ submitted products. A gift-guide pick, not an Amazon sales ranking.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — fan product in a winter gift guide; seasonality works against it (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.fox32chicago.com/news/gift-guide-viral-gifts">fox32chicago.com</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Ninja SLUSHi Frozen Drink Maker</h3>
+    <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Named among trending Amazon products from Oct 2025 to Oct 2026 by Netpeak. Ninja&#x27;s CREAMi has been a recurring entry here, so the brand&#x27;s frozen-treat appliances fit an existing pattern, but no SLUSHi-specific driver was sourced.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Steady — brand momentum in frozen-treat appliances (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://netpeak.us/blog/which-products-went-viral-on-amazon-in-the-last-12-months/">netpeak.us</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Dreame Pocket Cake Hair Dryer</h3>
+    <span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Highlighted in the 2026 FOX Holiday Gift Guide, which says Dreame made a big splash at CES 2026 and online throughout the year. Gift-guide mention only; no Amazon rank was found.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Steady — brand visibility since CES 2026 per the guide (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.fox32chicago.com/news/gift-guide-viral-gifts">fox32chicago.com</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">AquaSonic Electric Pink Vibe Toothbrush</h3>
+    <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Netpeak reports the clearest spike of its list: sales rising from a few dozen units a day to thousands after a creator&#x27;s February 2026 TikTok. That is the one source and the figures are as it states them (reported via search summary, not a fetched page).</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — viral-driven spikes often fade; one source (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://netpeak.us/blog/which-products-went-viral-on-amazon-in-the-last-12-months/">netpeak.us</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">ZELUS Weighted Vest</h3>
+    <span class="pill" style="background:#ea580c">Sports &amp; Outdoors</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Named among trending Amazon products from Oct 2025 to Oct 2026 by Netpeak. No driver was identified in available sources.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — single-source mention; no driver found (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://netpeak.us/blog/which-products-went-viral-on-amazon-in-the-last-12-months/">netpeak.us</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">KPop Demon Hunters Dolls</h3>
+    <span class="pill" style="background:#f59e0b">Toys &amp; Games</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-recurring">RECURRING (seen in 1 prior report: Dec 21)</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Named again in roundups of Amazon&#x27;s 2026 toy picks. The franchise tie-in is the apparent appeal; no sales numbers were found.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — second appearance in four days, but only gift-list evidence; no sales data (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/best-gifts-kids-amazon-toys-we-love-list-2026">aboutamazon.com</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Beats Studio Pro Headphones</h3>
+    <span class="pill" style="background:#2563eb">Electronics</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-recurring">RECURRING (seen in 1 prior report: Dec 21)</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">Featured on Amazon&#x27;s 2026 last-minute gifts page, which cites up to 40 hours of battery life. That page is Amazon&#x27;s own merchandising, not a sales ranking.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — last-minute gift placement implies a holiday-timed spike (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://www.aboutamazon.com/news/retail/last-minute-christmas-gifts-amazon-2026">aboutamazon.com</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Apple AirTag (2nd Generation)</h3>
+    <span class="pill" style="background:#2563eb">Electronics</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-recurring">RECURRING (seen in 1 prior report: Dec 21)</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">An AMZScout guide (updated Oct 12, 2026) says it sold more than 100,000 units in every month from April to September 2026. That is the only source, and it predates the holiday season.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Steady — consistent monthly volume through mid-2026 per one source (qualitative estimate)</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon">amzscout.net</a> (searched 2026-12-24; page not fetched, read via search summary only)</div>
+</div>
+
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg width="100%" height="214" viewBox="0 0 700 214"><text x="0" y="22" font-size="13" fill="#1e293b">Toys &amp; Games</text><rect x="160" y="8" width="350" height="18" rx="4" fill="#f59e0b"/><text x="518" y="22" font-size="12" fill="#475569">5</text><text x="0" y="56" font-size="13" fill="#1e293b">Electronics</text><rect x="160" y="42" width="210" height="18" rx="4" fill="#2563eb"/><text x="378" y="56" font-size="12" fill="#475569">3</text><text x="0" y="90" font-size="13" fill="#1e293b">Home &amp; Kitchen</text><rect x="160" y="76" width="140" height="18" rx="4" fill="#16a34a"/><text x="308" y="90" font-size="12" fill="#475569">2</text><text x="0" y="124" font-size="13" fill="#1e293b">Beauty &amp; Personal Care</text><rect x="160" y="110" width="70" height="18" rx="4" fill="#db2777"/><text x="238" y="124" font-size="12" fill="#475569">1</text><text x="0" y="158" font-size="13" fill="#1e293b">Health &amp; Household</text><rect x="160" y="144" width="70" height="18" rx="4" fill="#0d9488"/><text x="238" y="158" font-size="12" fill="#475569">1</text><text x="0" y="192" font-size="13" fill="#1e293b">Sports &amp; Outdoors</text><rect x="160" y="178" width="70" height="18" rx="4" fill="#ea580c"/><text x="238" y="192" font-size="12" fill="#475569">1</text></svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <ul><li><strong>LEGO Disney Pixar Toy Story Alien with Pizza Planet Rocket Ride</strong> — Listed in a US roundup of Amazon&#x27;s 2026 toy picks as an Amazon exclusive.</li><li><strong>Guess Who? Pokémon Edition</strong> — Named in roundups of Amazon&#x27;s 2026 toy picks.</li><li><strong>American Girl Elsa Doll</strong> — Described as a top pick on Amazon&#x27;s 2026 toy list.</li><li><strong>NeeDoh Squeeze Toys</strong> — Named among trending Amazon products from Oct 2025 to Oct 2026 in a Netpeak roundup.</li><li><strong>Kodak PIXPRO FZ55 Digital Camera</strong> — Listed among trending Amazon items from Oct 2025 to Oct 2026 by Netpeak.</li><li><strong>Shark ChillPill 3-in-1 Fan</strong> — Included in the 2026 FOX Holiday Gift Guide, compiled from 100+ submitted products.</li><li><strong>Ninja SLUSHi Frozen Drink Maker</strong> — Named among trending Amazon products from Oct 2025 to Oct 2026 by Netpeak.</li><li><strong>Dreame Pocket Cake Hair Dryer</strong> — Highlighted in the 2026 FOX Holiday Gift Guide, which says Dreame made a big splash at CES 2026 and online throughout the year.</li><li><strong>AquaSonic Electric Pink Vibe Toothbrush</strong> — Netpeak reports the clearest spike of its list: sales rising from a few dozen units a day to thousands after a creator&#x27;s February 2026 TikTok.</li><li><strong>ZELUS Weighted Vest</strong> — Named among trending Amazon products from Oct 2025 to Oct 2026 by Netpeak.</li></ul>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    Attempted: Amazon Movers &amp; Shakers and Best Sellers (WebFetch failed with DNS resolution errors, <code>getaddrinfo ENOTFOUND www.amazon.com</code>), plus aboutamazon.com, fox32chicago.com, netpeak.us, nbcnews.com and amzscout.net (same error). Because no page could be fetched, every fact here comes from WebSearch result summaries, and the "sources" are the URLs those summaries cited, not pages I read. The VERIFIED rule (2 independent sources) could not be met for any item, so none is marked VERIFIED. Judgment calls: I kept only products named with a specific 2026 context and omitted price figures except the one LEGO price the summary stated; I excluded search hits from unfamiliar sites carrying boilerplate "record Thanksgiving week" claims with no primary source. Likely fix: allow www.amazon.com and the major press domains in the session's network settings. Domains cited: aboutamazon.com, fox32chicago.com, netpeak.us, amzscout.net. Growth outlooks are qualitative estimates, not forecasts.
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../December21_2026/">December 21</a></span>
+  </div>
+
+</div>
+</body>
+</html>
