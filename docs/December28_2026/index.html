@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — December 28, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">December 28, 2026</div>
+    <span class="badge">Public web research · Cross-verified · 9 sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary">REDUCED SCOPE: direct access to Amazon (Movers &amp; Shakers, Best Sellers) and to most press sites failed at the network level (DNS resolution errors), so no Amazon rank pages were read. This report rests entirely on web-search result summaries, and none of its 13 products reaches the 2-independent-source bar for VERIFIED, so all are LOW-CONFIDENCE. The one real signal today is timing: the week after Christmas is Amazon's own device-clearance window, with Echo, Fire TV, Kindle and AirPods all discounted in the roundups found. Those are price cuts, not sales rankings, so they show promotion rather than proven demand. Several viral-product entries (NeeDoh, AquaSonic, Mighty Patch, HydroJug) come from older trackers dated February–October 2026 and are carried as background only. Treat this report as a lead list to confirm, not as a ranking.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">13</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">5</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">8</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">0</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">13</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">5</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+    <div class="card">
+  <div class="card-top"><h3 class="card-title">Amazon Echo Dot Max</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">9to5Toys lists the Echo Dot Max at $50 after a 57% drop from $120 (all-time low). Same driver as the Echo Dot: Amazon device clearance during the winter sale.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Likely Seasonal Dip — a deal-driven spike; no independent demand signal was found.</div>
+  <div class="card-meta">$50 (reg. $120) per 9to5Toys</div>
+  <div class="card-sources">Sources: <a href="https://9to5google.com/2026/12/09/deals-google-pixel-11-pro-echo-dot-max-omnibook-pc/">9to5google.com</a> (read via search summary, 2026-12-28), <a href="https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/">9to5toys.com</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Amazon Kindle Colorsoft</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">TechRadar&#x27;s winter-sale roundup lists the Kindle Colorsoft at $199.99 (was $249.99) and a standard Kindle at $89.99 (was $109.99). The only sourced driver is the sale discount.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Steady — an e-reader gift category with recurring promotions; this is a qualitative guess from one roundup.</div>
+  <div class="card-meta">$199.99 (was $249.99) per TechRadar</div>
+  <div class="card-sources">Sources: <a href="https://www.techradar.com/seasonal-sales/amazons-massive-winter-sale-is-still-live-up-to-50-percent-off-kindle-fitbit-ninja-and-shark">techradar.com</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Apple AirPods 4</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">TechRadar&#x27;s after-Christmas coverage lists AirPods 4 at $119 as a highlight of Amazon&#x27;s sale. No sales figures were found; the driver is the discount.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Steady — a mainstream Apple accessory with frequent discounting; no growth data was found.</div>
+  <div class="card-meta">$119 per TechRadar</div>
+  <div class="card-sources">Sources: <a href="https://www.techradar.com/seasonal-sales/amazon-launches-a-massive-after-christmas-sale-deals-from-fitbit-airpods-tvs-and-more">techradar.com</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Amazon Fire TV 50-inch Omni Series</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">TechRadar&#x27;s after-Christmas roundup lists Amazon&#x27;s 50-inch Omni Series TV at $299.99. The driver is the after-Christmas clearance on TVs; no sales rank was found.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Likely Seasonal Dip — clearance pricing in a TV category that peaks around holiday and Black Friday sales.</div>
+  <div class="card-meta">$299.99 per TechRadar</div>
+  <div class="card-sources">Sources: <a href="https://www.techradar.com/seasonal-sales/amazon-launches-a-massive-after-christmas-sale-deals-from-fitbit-airpods-tvs-and-more">techradar.com</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Microsoft Xbox Series X (Digital)</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-new">NEW</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">A Tom&#x27;s Guide roundup lists the Xbox Series X digital at $398, down from $449. Source is a search-result summary of a roundup that may not be dated to this year&#x27;s sale.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Possible Plateau — the sourced evidence is one price cut, with no demand data.</div>
+  <div class="card-meta">$398 (was $449) per Tom&#x27;s Guide</div>
+  <div class="card-sources">Sources: <a href="https://www.tomsguide.com/tech/amazon-after-christmas-deals-just-went-live-the-best-sales-id-shop-starting-at-just-usd9">tomsguide.com</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Amazon Echo Dot</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 1/4 reports in last 14 days)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">9to5Toys lists the Echo Dot at $50 (regularly $100) as an all-time low, and a 2026 Tom&#x27;s Guide guide calls the Echo Dot Amazon&#x27;s loss-leader in every after-Christmas sale. The driver appears to be Amazon&#x27;s own post-holiday discounting of its devices, not organic demand.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Likely Seasonal Dip — demand here tracks the sale window; the pricing is promotional.</div>
+  <div class="card-meta">$50 (reg. $100) per 9to5Toys; a separate listing shows a Deep Sea Blue model at $40 (reg. $80)</div>
+  <div class="card-sources">Sources: <a href="https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/">9to5toys.com</a> (read via search summary, 2026-12-28), <a href="https://www.tomsguide.com/tech/amazon-after-christmas-deals-just-went-live-the-best-sales-id-shop-starting-at-just-usd9">tomsguide.com</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Amazon Fire TV Stick 4K (2026)</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 1/4 reports in last 14 days)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">Discounted in Amazon&#x27;s winter sale. Sources disagree on the price: 9to5Toys lists the new 2026 model at $25 (was $60); TechRadar lists the Fire TV Stick 4K at $21.99 (was $49.99). These may be different listings or dates.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Likely Seasonal Dip — heavily promotional right now; the evidence is about discounts, not sustained sales.</div>
+  <div class="card-meta">$21.99–$25 depending on source (sources disagree)</div>
+  <div class="card-sources">Sources: <a href="https://9to5toys.com/2026/12/25/amazon-launches-giant-winter-sale/">9to5toys.com</a> (read via search summary, 2026-12-28), <a href="https://www.techradar.com/seasonal-sales/amazons-massive-winter-sale-is-still-live-up-to-50-percent-off-kindle-fitbit-ninja-and-shark">techradar.com</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Apple AirPods Pro 3</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 3/4 reports in last 14 days)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">9to5Toys lists AirPods Pro 3 at $149 (regularly $249) in a Dec 19 Super Saturday listing, so the price may have changed. They have appeared in our reports since October, which suggests sustained demand, though not by independent evidence today.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Steady — a long-running recurring entry in this report, but today&#x27;s sourcing is one dated deal listing.</div>
+  <div class="card-meta">$149 (reg. $249) as of Dec 19 per 9to5Toys</div>
+  <div class="card-sources">Sources: <a href="https://9to5toys.com/2026/12/19/super-saturday-now-live-amazon-last-sale-year/">9to5toys.com</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Apple AirTag (2nd Generation)</h3><span class="pill" style="background:#2563eb">Electronics</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 2/4 reports in last 14 days)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">AMZScout&#x27;s list (updated Oct 12, 2026) says the AirTag 2nd gen sold more than 100,000 units in every month from April to September 2026. This is old data and nothing more recent was found, so it shows a strong year but not what&#x27;s selling today.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Steady — consistent monthly volume through September per one tracker; no December data.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon">amzscout.net</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">NeeDoh Squeeze Toys</h3><span class="pill" style="background:#f59e0b">Toys &amp; Games</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 1/4 reports in last 14 days)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">Netpeak&#x27;s viral-products piece says NeeDoh&#x27;s maker sold through a full year&#x27;s inventory in nine weeks in early 2026. That&#x27;s a spring story, not this week&#x27;s, so it is background rather than a current ranking.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Possible Plateau — a viral fidget trend; viral toys often fade, but no current-week data was found.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://netpeak.us/blog/which-products-went-viral-on-amazon-in-the-last-12-months/">netpeak.us</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">AquaSonic Electric Pink Vibe Toothbrush</h3><span class="pill" style="background:#0d9488">Health &amp; Household</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 1/4 reports in last 14 days)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">Netpeak says a creator&#x27;s TikTok in February 2026 took sales from a few dozen units a day to thousands and cleared Amazon stock. It is a social-media story from earlier this year, and nothing more recent was found.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Possible Plateau — a viral spike months ago with no current evidence either way.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://netpeak.us/blog/which-products-went-viral-on-amazon-in-the-last-12-months/">netpeak.us</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">Mighty Patch Original Pimple Patches (Hero Cosmetics)</h3><span class="pill" style="background:#db2777">Beauty &amp; Personal Care</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 2/4 reports in last 14 days)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">AMZScout&#x27;s list (updated Oct 12, 2026) says Mighty Patch Original sold the most among the niche leaders it picked, about 178,963 units in the previous 30 days. AMZScout says this isn&#x27;t a ranking of Amazon&#x27;s top 50 overall, and the figure is more than two months old.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Steady — a long-running recurring entry in this report; the volume figure is dated.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon">amzscout.net</a> (read via search summary, 2026-12-28)</div>
+</div>
+<div class="card">
+  <div class="card-top"><h3 class="card-title">HydroJug Traveler Tumbler (32 oz)</h3><span class="pill" style="background:#16a34a">Home &amp; Kitchen</span></div>
+  <div class="badge-row"><span class="tag tag-recurring">RECURRING (streak: 1/4 reports in last 14 days)</span><span class="tag tag-lowconf">LOW-CONFIDENCE</span></div>
+  <div class="card-why">AMZScout&#x27;s list (updated Oct 12, 2026) says the HydroJug Traveler 32 oz ranked #1 in Tumblers &amp; Water Glasses on October 12, 2026. That rank is from October, so it does not show today&#x27;s position.</div>
+  <div class="card-meta"><strong>Growth outlook (qualitative estimate):</strong> Steady — a well-established category leader per one tracker; no December data.</div>
+  <div class="card-meta">price not confirmed</div>
+  <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon">amzscout.net</a> (read via search summary, 2026-12-28)</div>
+</div>
+
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg width="100%" height="180" viewBox="0 0 700 180"><text x="0" y="22" font-size="13" fill="#1e293b">Electronics</text><rect x="160" y="8" width="450" height="18" rx="4" fill="#2563eb"/><text x="618" y="22" font-size="12" fill="#475569">9</text><text x="0" y="56" font-size="13" fill="#1e293b">Toys &amp; Games</text><rect x="160" y="42" width="50" height="18" rx="4" fill="#f59e0b"/><text x="218" y="56" font-size="12" fill="#475569">1</text><text x="0" y="90" font-size="13" fill="#1e293b">Health &amp; Household</text><rect x="160" y="76" width="50" height="18" rx="4" fill="#0d9488"/><text x="218" y="90" font-size="12" fill="#475569">1</text><text x="0" y="124" font-size="13" fill="#1e293b">Beauty &amp; Personal Care</text><rect x="160" y="110" width="50" height="18" rx="4" fill="#db2777"/><text x="218" y="124" font-size="12" fill="#475569">1</text><text x="0" y="158" font-size="13" fill="#1e293b">Home &amp; Kitchen</text><rect x="160" y="144" width="50" height="18" rx="4" fill="#16a34a"/><text x="218" y="158" font-size="12" fill="#475569">1</text></svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <ul><li><strong>Amazon Echo Dot Max</strong> — first appearance in the last 14 days of reports; all sourcing is a single search-summary mention (LOW-CONFIDENCE).</li><li><strong>Amazon Kindle Colorsoft</strong> — first appearance in the last 14 days of reports; all sourcing is a single search-summary mention (LOW-CONFIDENCE).</li><li><strong>Apple AirPods 4</strong> — first appearance in the last 14 days of reports; all sourcing is a single search-summary mention (LOW-CONFIDENCE).</li><li><strong>Amazon Fire TV 50-inch Omni Series</strong> — first appearance in the last 14 days of reports; all sourcing is a single search-summary mention (LOW-CONFIDENCE).</li><li><strong>Microsoft Xbox Series X (Digital)</strong> — first appearance in the last 14 days of reports; all sourcing is a single search-summary mention (LOW-CONFIDENCE).</li></ul>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    <p><strong>Degraded run.</strong> WebFetch could not resolve amazon.com, nbcnews.com or aol.com (DNS failure; those hosts are not on this session's allowed network list), so Movers &amp; Shakers and Best Sellers pages were not checked, and no page was fetched or read in full. All facts come from WebSearch result summaries (five searches today). The numbers quoted (prices, 100,000+ units, 178,963 units, 57% drop) appear in those summaries, but I could not re-read them on the source pages. Because VERIFIED requires two independent sources actually read, <strong>no product is marked VERIFIED</strong>; a judgment call favoring under-claiming.</p><p>Price conflicts between sources (Fire TV Stick 4K) are shown as a range. Pricing in sale roundups may be time-limited or stale. Streaks count appearances among the 4 prior reports in the 14-day window (Dec 14, 17, 21, 24).</p><p>Distinct source URLs cited: 9. Domains: 9to5google.com, 9to5toys.com, amzscout.net, netpeak.us, techradar.com, tomsguide.com. Taxonomy mapping: the Fire TV Omni TV and the Xbox are mapped to Electronics. Also, the TV is listed as 'Amazon's 50-inch Omni Series'; the exact model name was not confirmed.</p>
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../December24_2026/">December 24</a></span>
+  </div>
+
+</div>
+</body>
+</html>

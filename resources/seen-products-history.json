@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-28",
   "window_days": 14,
   "products": [
     {
@@ -42,7 +42,7 @@
       "name": "Apple AirPods Pro 3",
       "category": "Electronics",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "seen_dates": [
         "2026-10-01",
         "2026-10-08",
@@ -64,7 +64,8 @@
         "2026-12-10",
         "2026-12-14",
         "2026-12-17",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-28"
       ]
     },
     {
@@ -99,7 +100,7 @@
       "name": "Mighty Patch Original Pimple Patches (Hero Cosmetics, 36-ct)",
       "category": "Beauty & Personal Care",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "seen_dates": [
         "2026-10-15",
         "2026-10-19",
@@ -118,7 +119,8 @@
         "2026-12-07",
         "2026-12-10",
         "2026-12-14",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-28"
       ]
     },
     {
@@ -165,7 +167,7 @@
       "name": "Amazon Fire TV Stick 4K (2026 / Base Model)",
       "category": "Electronics",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-28",
       "seen_dates": [
         "2026-11-05",
         "2026-11-09",
@@ -177,7 +179,8 @@
         "2026-12-03",
         "2026-12-07",
         "2026-12-10",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-28"
       ]
     },
     {
@@ -342,16 +345,6 @@
       ]
     },
     {
-      "key": "pikachu-puppetronic",
-      "name": "Pikachu Puppetronic",
-      "category": "Toys & Games",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "seen_dates": [
-        "2026-12-10"
-      ]
-    },
-    {
       "key": "apple-airpods-5",
       "name": "Apple AirPods 5",
       "category": "Electronics",
@@ -366,9 +359,10 @@
       "name": "Amazon Echo Dot (2026, with Smart Home Hub)",
       "category": "Electronics",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-28",
       "seen_dates": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-28"
       ]
     },
     {
@@ -386,9 +380,10 @@
       "name": "HydroJug Traveler Tumbler",
       "category": "Home & Kitchen",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "seen_dates": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-28"
       ]
     },
     {
@@ -466,10 +461,11 @@
       "name": "Apple AirTag (2nd Generation)",
       "category": "Electronics",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "seen_dates": [
         "2026-12-21",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28"
       ]
     },
     {
@@ -539,9 +535,10 @@
       "name": "NeeDoh Squeeze Toys",
       "category": "Toys & Games",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "seen_dates": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28"
       ]
     },
     {
@@ -589,9 +586,10 @@
       "name": "AquaSonic Electric Pink Vibe Toothbrush",
       "category": "Health & Household",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "seen_dates": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28"
       ]
     },
     {
@@ -602,6 +600,56 @@
       "last_seen": "2026-12-24",
       "seen_dates": [
         "2026-12-24"
+      ]
+    },
+    {
+      "key": "amazon-echo-dot-max",
+      "name": "Amazon Echo Dot Max",
+      "category": "Electronics",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "key": "amazon-kindle-colorsoft",
+      "name": "Amazon Kindle Colorsoft",
+      "category": "Electronics",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "key": "apple-airpods-4",
+      "name": "Apple AirPods 4",
+      "category": "Electronics",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "key": "amazon-50-inch-omni-series-tv",
+      "name": "Amazon Fire TV 50-inch Omni Series",
+      "category": "Electronics",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ]
+    },
+    {
+      "key": "xbox-series-x-digital",
+      "name": "Microsoft Xbox Series X (Digital)",
+      "category": "Electronics",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
       ]
     }
   ]
