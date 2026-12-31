@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Top Sellers — December 31, 2026</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --verified: #16a34a;
+    --verified-bg: #ecfdf3;
+    --lowconf: #d97706;
+    --lowconf-bg: #fffbeb;
+    --new: #2563eb;
+    --new-bg: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    background: #f1f5f9;
+    color: var(--ink);
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  /* 1. Header band */
+  .header-band {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .header-band h1 { margin: 0 0 6px; font-size: 26px; }
+  .header-band .date { color: #94a3b8; font-size: 15px; margin-bottom: 14px; }
+  .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #e2e8f0;
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 13px;
+  }
+
+  /* 2. Executive summary */
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  .panel h2 { margin: 0 0 10px; font-size: 17px; }
+  .exec-summary { font-size: 15px; line-height: 1.6; color: #1e293b; }
+
+  /* 3. Quick stats */
+  .stats-row { display: flex; gap: 14px; margin-bottom: 22px; flex-wrap: wrap; }
+  .stat-card {
+    flex: 1 1 150px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* 4. Top movers grid */
+  .section-title { font-size: 19px; margin: 30px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card-title { font-size: 16px; font-weight: 600; margin: 0; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .tag-new { background: var(--new-bg); color: var(--new); }
+  .tag-recurring { background: #f1f5f9; color: var(--muted); }
+  .tag-verified { background: var(--verified-bg); color: var(--verified); }
+  .tag-lowconf { background: var(--lowconf-bg); color: var(--lowconf); }
+  .card-why { font-size: 13.5px; line-height: 1.5; color: #334155; }
+  .card-meta { font-size: 12.5px; color: var(--muted); }
+  .card-sources { font-size: 11.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 4px; }
+  .card-sources a { color: #2563eb; text-decoration: none; }
+
+  /* 5. Category chart */
+  .chart-wrap { padding: 10px 6px; }
+
+  /* 6. New entrants spotlight */
+  .spotlight { background: var(--new-bg); border: 1px solid #bfdbfe; }
+
+  /* 7. Methodology footer */
+  .methodology { font-size: 13px; color: #475569; line-height: 1.6; }
+  .methodology h2 { color: #1e293b; }
+
+  /* 8. Footer nav */
+  .footer-nav { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .footer-nav a { color: #2563eb; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Header band -->
+  <div class="header-band">
+    <h1>Amazon Top Sellers &amp; Rising Movers</h1>
+    <div class="date">December 31, 2026</div>
+    <span class="badge">Public web research · Cross-verified · 11 sources checked</span>
+  </div>
+
+  <!-- 2. Executive summary -->
+  <div class="panel">
+    <h2>Executive Summary</h2>
+    <div class="exec-summary">REDUCED SCOPE: no verified-at-scale report today. Amazon.com and every press or tracker page we tried to open failed to load in this sandbox (DNS blocked), so this report rests only on WebSearch result summaries, covering 6 products. Only the Apple AirTag clears the two-source bar: AMZScout reports 100,000+ units a month from April to September 2026, and a Dec 24 snapshot lists it among top buyers. The rest is mostly after-Christmas clearance pricing (Fire TV Stick HD, Echo Spot, Stanley Quencher), which shows price cuts, not proven sales. For an economic-growth reader, the one forward-looking signal is creatine/protein-style wellness demand expected after the holidays, and that comes from a forecast, not sales data.</div>
+  </div>
+
+  <!-- 3. Quick stats -->
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">6</div><div class="label">Products Covered</div></div>
+    <div class="stat-card"><div class="num">4</div><div class="label">New Entrants</div></div>
+    <div class="stat-card"><div class="num">2</div><div class="label">Recurring</div></div>
+    <div class="stat-card"><div class="num">1</div><div class="label">Verified</div></div>
+    <div class="stat-card"><div class="num">5</div><div class="label">Low Confidence</div></div>
+    <div class="stat-card"><div class="num">3</div><div class="label">Categories</div></div>
+  </div>
+
+  <!-- 4. Top movers grid -->
+  <h2 class="section-title">Top Movers</h2>
+  <div class="grid">
+    <div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Apple AirTag (2nd Generation)</h3>
+    <span class="pill" style="background:#2563eb">Electronics</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-recurring">RECURRING (3 prior reports)</span>
+    <span class="tag tag-verified">VERIFIED</span>
+  </div>
+  <div class="card-why">AMZScout's 2026 best-seller list (dated Oct 12, 2026) reports the AirTag sold more than 100,000 units in every month from April to September 2026. A Dec 24 snapshot of Amazon sales ranks also lists AirTags among the items shoppers buy most going into the after-Christmas sales. No single trigger was identified; steady stocking-stuffer and travel-tracker demand is a plausible but unsourced reading.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Steady — Six straight months above 100,000 units/month per AMZScout, plus continued presence in the holiday snapshot. Qualitative estimate.</div>
+  <div class="card-meta">Price not confirmed (a 4-pack at $64.99 appeared in one unclear-dated snippet).</div>
+  <div class="card-sources">Sources: <a href="https://amzscout.net/blog/best-selling-products-on-amazon">amzscout.net</a> (2026-12-31), <a href="https://canadanewsmedia.ca/amazon-after-christmas-best-sellers-us">canadanewsmedia.ca</a> (2026-12-31)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Stanley Quencher Tumbler</h3>
+    <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">A Dec 24 roundup of Amazon sales ranks puts Stanley Quenchers at No. 1 in tumblers. Tom's Guide and MSN also cite Stanley Quencher deals in Amazon's after-Christmas sale. The rank itself rests on that one roundup, which is why it is low-confidence.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — Tumblers are a crowded category and this is a deal-driven snapshot, not a trend series. Qualitative estimate.</div>
+  <div class="card-meta">Price sources disagree: $35 (Prime-only, MSN) vs. $45 for the H2.0 Quencher (a 2026 deals piece).</div>
+  <div class="card-sources">Sources: <a href="https://canadanewsmedia.ca/amazon-after-christmas-best-sellers-us">canadanewsmedia.ca</a> (2026-12-31), <a href="https://www.msn.com/en-us/news/other/psst-only-amazon-prime-members-can-shop-these-exclusive-after-christmas-sale-deals-up-to-92-off/ar-AA2kpLd6">msn.com</a> (2026-12-31), <a href="https://www.tomsguide.com/sales-events/41-best-after-christmas-sales-walmart-amazon">tomsguide.com</a> (2026-12-31)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Amazon Fire TV Stick HD</h3>
+    <span class="pill" style="background:#2563eb">Electronics</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">A Dec 24 roundup says it was the biggest discount among best-selling devices at $17.99 against a $39.99 list price, with the deal ending Dec 31. Tom's Guide lists $17 and a Dec 21 9to5Toys roundup lists $18, so the sources roughly agree. These are price cuts, not confirmed sales ranks.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Likely Seasonal Dip — The deal reportedly ends Dec 31 and demand is tied to gift and clearance pricing. Qualitative estimate.</div>
+  <div class="card-meta">$17-$18 reported (list $39.99-$40); one undated source says $15.99.</div>
+  <div class="card-sources">Sources: <a href="https://canadanewsmedia.ca/amazon-after-christmas-best-sellers-us">canadanewsmedia.ca</a> (2026-12-31), <a href="https://tomsguide.com/sales-events/amazon-after-christmas-sales-2026">tomsguide.com (2026 roundup)</a> (2026-12-31), <a href="https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/">9to5toys.com (Dec 21)</a> (2026-12-31)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Amazon Echo Spot (2024 model)</h3>
+    <span class="pill" style="background:#2563eb">Electronics</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">9to5Toys reported on Dec 10, 2026 that Amazon had the Echo Spot at $44.99 shipped in all three colors. An undated Fox News roundup lists it at $45 (59% off a $110 original). Both sources show a discount; neither gives a sales rank, so no sales claim is made.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Possible Plateau — Deep discounts suggest promotional demand; no sourced evidence of rank growth. Qualitative estimate.</div>
+  <div class="card-meta">$44.99-$45 on sale (list $110 per Fox News).</div>
+  <div class="card-sources">Sources: <a href="https://9to5toys.com/2026/12/10/amazon-echo-spot-display-speaker-deal/">9to5toys.com (Dec 10)</a> (2026-12-31), <a href="https://www.foxnews.com/deals/amazons-devices-black-friday-deals">foxnews.com</a> (2026-12-31)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">HydroJug Traveler Tumbler</h3>
+    <span class="pill" style="background:#16a34a">Home &amp; Kitchen</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-recurring">RECURRING (2 prior reports)</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">A Jingletree roundup of Amazon after-Christmas deals highlights HydroJug among items under $30. Earlier reports in this archive cite AMZScout ranking it a top-earning Home &amp; Kitchen product, but that was not re-read today. Today's evidence is a single deals headline.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Steady — Resolution-season hydration demand is plausible but not sourced today. Qualitative estimate.</div>
+  <div class="card-meta">Under $30 for the deal items per the headline; exact HydroJug price not confirmed.</div>
+  <div class="card-sources">Sources: <a href="https://jingletree.com/17-amazon-after-christmas-deals-on-hydrojug-and-more-under-30-333081.html">jingletree.com</a> (2026-12-31)</div>
+</div>
+<div class="card">
+  <div class="card-top">
+    <h3 class="card-title">Creatine gummies (category)</h3>
+    <span class="pill" style="background:#0d9488">Health &amp; Household</span>
+  </div>
+  <div class="badge-row">
+    <span class="tag tag-new">NEW</span>
+    <span class="tag tag-lowconf">LOW-CONFIDENCE</span>
+  </div>
+  <div class="card-why">ASInsight's tracking page (July 2026) estimates the top creatine-gummy listing at 50,000 monthly sales; another of its pages gives 100K for a different listing. Netpeak's Q1 2027 guide names creatine as the top search term. Both are third-party estimates or forecasts, not Amazon data. Listed as a category because no single product was confirmed.</div>
+  <div class="card-meta"><strong>Growth outlook:</strong> Strong Growth — A Q1 2027 forecast points to post-holiday resolution demand. Qualitative estimate from a forecast.</div>
+  <div class="card-meta">Price not confirmed.</div>
+  <div class="card-sources">Sources: <a href="https://www.asinsight.com/report/US/creatine-gummies">asinsight.com</a> (2026-12-31), <a href="https://netpeak.us/blog/best-products-to-sell-on-amazon-in-q1-2027-trending-categories-demand-data-and-launch-tips/">netpeak.us</a> (2026-12-31)</div>
+</div>
+
+  </div>
+
+  <!-- 5. Category breakdown -->
+  <h2 class="section-title">Category Breakdown</h2>
+  <div class="panel chart-wrap">
+    <svg width="100%" height="112" viewBox="0 0 700 112"><text x="0" y="22" font-size="13" fill="#1e293b">Electronics</text><rect x="160" y="8" width="270" height="18" rx="4" fill="#2563eb"/><text x="438" y="22" font-size="12" fill="#475569">3</text><text x="0" y="56" font-size="13" fill="#1e293b">Home &amp; Kitchen</text><rect x="160" y="42" width="180" height="18" rx="4" fill="#16a34a"/><text x="348" y="56" font-size="12" fill="#475569">2</text><text x="0" y="90" font-size="13" fill="#1e293b">Health &amp; Household</text><rect x="160" y="76" width="90" height="18" rx="4" fill="#0d9488"/><text x="258" y="90" font-size="12" fill="#475569">1</text></svg>
+  </div>
+
+  <!-- 6. New entrants spotlight -->
+  <h2 class="section-title">New Entrants Spotlight</h2>
+  <div class="panel spotlight">
+    <ul><li><strong>Stanley Quencher Tumbler</strong> — No. 1 in tumblers in a Dec 24 sales-rank roundup (single source).</li><li><strong>Amazon Fire TV Stick HD</strong> — Heavily discounted device in the after-Christmas sale; deal reportedly ends Dec 31.</li><li><strong>Amazon Echo Spot (2024 model)</strong> — Discounted to $44.99 on Dec 10; price cut only, no rank data.</li><li><strong>Creatine gummies (category)</strong> — Category-level: creatine gummies flagged in a Q1 2027 forecast and a tracker estimate.</li></ul>
+  </div>
+
+  <!-- 7. Methodology footer -->
+  <div class="panel methodology">
+    <h2>Methodology &amp; Sources</h2>
+    Checked: Amazon Movers &amp; Shakers (failed: host would not resolve), then WebSearch for best-seller roundups, after-Christmas deals, and Q1 2027 trend pieces. Every WebFetch to Amazon, Today.com, TechRadar, Tom's Guide, Netpeak, BestReviews and CanadaNewsMedia failed with a DNS error, so no page was read in full; all claims come from search-result summaries. No Best Sellers category rotation or New Releases pass was possible. Verification rule: VERIFIED requires two independent sources; only AirTag meets it, and both of its sources were read as summaries. Judgment calls: deal listings were treated as price evidence, not sales evidence; where prices differed they are shown as ranges; a creatine item is listed at category level because no specific product was confirmed. Dec 28 report items not re-confirmed today were left out rather than carried over. Domains: amzscout.net, canadanewsmedia.ca, msn.com, tomsguide.com, 9to5toys.com, foxnews.com, jingletree.com, asinsight.com, netpeak.us, techradar.com.
+  </div>
+
+  <!-- 8. Footer nav -->
+  <div class="footer-nav">
+    <a href="../index.html">&larr; Archive</a>
+    <span>Previous report: <a href="../December28_2026/">December 28</a></span>
+  </div>
+
+</div>
+</body>
+</html>
